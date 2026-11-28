@@ -9,6 +9,13 @@
     '.content-section > .section-eyebrow',
     '.content-section > .section-headline',
     '.content-section > .section-desc',
+    '.ls-band-inner > .section-eyebrow',
+    '.ls-band-inner > .section-headline',
+    '.ls-band-inner > .section-desc',
+    '.ls-stat',
+    '.ls-elev',
+    '.ls-phone',
+    '.ls-cta-row',
     '#mata-air .telemetry-grid',
     '#retribusi > div > div',
     '#retribusi > .calc-card',
@@ -51,7 +58,7 @@
         el.removeAttribute('data-reveal');
         el.classList.remove('is-in');
         el.style.removeProperty('--d');
-      }, 1600);
+      }, 2400);
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
 

@@ -49,6 +49,15 @@
   transform: none;
 }
 
+/* Elevation profile: the slope line draws from the top of the hill downward */
+.has-reveal .ls-elev[data-reveal] .slope-line {
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.4s var(--ease-out) calc(var(--d, 0ms) + 200ms);
+}
+.has-reveal .ls-elev[data-reveal].is-in .slope-line {
+  stroke-dashoffset: 0;
+}
+
 /* Photographs settle into their frame as the tile appears */
 .has-reveal .ls-tile[data-reveal] img {
   transform: scale(1.06);
@@ -95,6 +104,7 @@
   }
   .has-reveal .ls-step[data-reveal]::before { transform: none; transition: none; }
   .has-reveal .ls-tile[data-reveal] img { transform: none; transition: none; }
+  .has-reveal .ls-elev[data-reveal] .slope-line { stroke-dashoffset: 0; transition: none; }
   .trend-bar-fill { animation-name: ls-fade; }
   .ls-faq details::details-content { transition: none; }
 }
