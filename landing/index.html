@@ -24,6 +24,7 @@
   <link rel="stylesheet" href="/assets/landing-motion.css">
 </head>
 <body class="page-standard">
+  <a class="ls-skip" href="#showcase">Langsung ke isi</a>
 
   <!-- ========================================================================
        Apple / Samara Frosted-Glass Main Navigation Bar & Mega Panel
@@ -261,26 +262,11 @@
     <!-- ========================================================================
          Band: angka dari fakta produk
          ======================================================================== -->
-    <section class="ls-band ls-band--dark ls-stats" id="angka" aria-label="Angka kunci BelikHub">
+    <section class="ls-band ls-band--dark ls-statement" id="angka" aria-label="Ringkasan">
       <div class="ls-band-inner">
-        <div class="ls-stat-grid">
-          <div class="ls-stat">
-            <span class="ls-stat-num num">5</span>
-            <span class="ls-stat-label">belik dipantau sensor debit dan kekeruhan</span>
-          </div>
-          <div class="ls-stat">
-            <span class="ls-stat-num num"><small>Rp</small>15.000</span>
-            <span class="ls-stat-label">iuran per sambungan rumah tangga tiap bulan</span>
-          </div>
-          <div class="ls-stat">
-            <span class="ls-stat-num num">70/30</span>
-            <span class="ls-stat-label">pembagian iuran: operasional jaringan dan konservasi hulu</span>
-          </div>
-          <div class="ls-stat">
-            <span class="ls-stat-num num"><small>Rp</small>25.000</span>
-            <span class="ls-stat-label">satu bibit beringin atau aren, sudah termasuk penanaman</span>
-          </div>
-        </div>
+        <p class="ls-statement-text">
+          Lima belik dipantau tiap 15 menit. Setiap rumah membayar <b>Rp 15.000</b> sebulan, dan iuran itu terbelah <b>70/30</b> antara pipa dan hutan. Satu bibit di hulu seharga <b>Rp 25.000</b>.
+        </p>
       </div>
     </section>
 
@@ -288,7 +274,6 @@
          Section 1: Data Telemetri 5 Mata Air Batang
          ======================================================================== -->
     <section class="content-section" id="mata-air">
-      <span class="section-eyebrow">Data Hidrologi Realtime</span>
       <h2 class="section-headline">Debit mata air terbuka. Tidak ada angka rahasia antara warga dan PDAM.</h2>
       <p class="section-desc">
         Sensor debit dan kekeruhan di hulu desa mengirimkan data tiap 15 menit untuk mendeteksi sedimentasi dan penurunan muka air sebelum kekeringan meluas.
@@ -322,7 +307,7 @@
               <div class="telemetry-name">Tuk Gunungsari</div>
               <div class="telemetry-sub">Desa Gunungsari · 1.020 mdpl (Waspada Kekeruhan)</div>
             </div>
-            <div class="telemetry-value num" style="color: #d97706;">2.1 <span>L/s</span></div>
+            <div class="telemetry-value num" style="color: #b45309;">2.1 <span>L/s</span></div>
           </button>
           <button type="button" class="telemetry-row" data-spring="wonokerto" role="listitem">
             <div>
@@ -361,7 +346,6 @@
          ======================================================================== -->
     <section class="ls-band ls-band--soft" id="lereng">
       <div class="ls-band-inner">
-        <span class="section-eyebrow">Penampang Lereng</span>
         <h2 class="section-headline">Lima belik, dari 1.020 sampai 310 meter di atas laut.</h2>
         <p class="section-desc">
           Air mengalir dari yang tertinggi ke yang terendah. Belik paling atas, Gunungsari, juga yang debitnya paling kecil dan sedang diawasi kekeruhannya.
@@ -377,38 +361,37 @@
          Section 2: Prinsip Transparansi Retribusi 70/30
          ======================================================================== -->
     <section class="content-section" id="retribusi">
-      <span class="section-eyebrow">Transparansi Keuangan Desa</span>
-      <h2 class="section-headline">Iuran air bukan sekadar bayar rekening. Ini investasi memulihkan hutan.</h2>
+      <h2 class="section-headline">Setiap iuran Rp 15.000 terbelah dua: sebagian untuk pipa, sebagian untuk hutan.</h2>
       <p class="section-desc">
         Setiap Rp 15.000 yang dibayarkan warga per bulan langsung terbelah secara otomatis dan transparan ke dalam dua pos terverifikasi.
       </p>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
-        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 40px; box-shadow: 0 4px 16px rgba(0,0,0,0.03);">
+        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 40px;">
           <div class="num" style="font-size: 3rem; font-family: var(--font-regular); color: var(--color-evergreen); line-height: 1;">70%</div>
           <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp 10.500 / sambungan rumah tangga</div>
           <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;">Operasional Jaringan &amp; Pipa BUMDes</h3>
           <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;">
             Memastikan air sampai ke dapur warga dengan lancar, higienis, dan tanpa gangguan pipa pecah berkepanjangan.
           </p>
-          <ul style="list-style: none; font-size: 0.875rem; color: var(--color-charcoal); display: flex; flex-direction: column; gap: 8px;">
-            <li>✓ Perawatan berkala 3 bak penampung sedimentasi desa</li>
-            <li>✓ Penanganan pipa bocor &lt; 24 jam dari tiket aduan warga</li>
-            <li>✓ Upah operasional pencatat meteran BUMDes</li>
+          <ul class="ls-checks" style="font-size: 0.875rem; color: var(--color-charcoal);">
+            <li>Perawatan berkala 3 bak penampung sedimentasi desa</li>
+            <li>Penanganan pipa bocor &lt; 24 jam dari tiket aduan warga</li>
+            <li>Upah operasional pencatat meteran BUMDes</li>
           </ul>
         </div>
 
-        <div style="background: var(--color-evergreen-soft); border: 1px solid var(--color-evergreen); border-radius: var(--radius-md); padding: 40px; box-shadow: 0 4px 16px rgba(0,0,0,0.03);">
+        <div style="background: var(--color-evergreen-soft); border: 1px solid var(--color-evergreen); border-radius: var(--radius-md); padding: 40px;">
           <div class="num" style="font-size: 3rem; font-family: var(--font-regular); color: var(--color-evergreen); line-height: 1;">30%</div>
           <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp 4.500 / sambungan rumah tangga</div>
           <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;">Dana Sabuk Hijau &amp; Konservasi Hulu</h3>
           <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;">
             Dana abadi konservasi yang dikelola bersama relawan untuk memulihkan resapan air di lereng hulu Batang.
           </p>
-          <ul style="list-style: none; font-size: 0.875rem; color: var(--color-charcoal); display: flex; flex-direction: column; gap: 8px;">
-            <li>✓ Pembelian bibit pohon aren &amp; beringin (Rp 25.000/pohon)</li>
-            <li>✓ Dukungan logistik patroli pemantauan hutan lindung Bismo</li>
-            <li>✓ Pembuatan parit rorak penahan erosi di jalur lintasan pipa</li>
+          <ul class="ls-checks" style="font-size: 0.875rem; color: var(--color-charcoal);">
+            <li>Pembelian bibit pohon aren &amp; beringin (Rp 25.000/pohon)</li>
+            <li>Dukungan logistik patroli pemantauan hutan lindung Bismo</li>
+            <li>Pembuatan parit rorak penahan erosi di jalur lintasan pipa</li>
           </ul>
         </div>
       </div>
@@ -417,7 +400,7 @@
       <div class="calc-card" style="margin-top: 32px;">
         <div class="calc-header">
           <div>
-            <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-evergreen); font-family: var(--font-regular);">Simulasi Dampak Iuran Desa</span>
+            
             <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-top: 4px;">Hitung aliran dana untuk <span id="calc-kk-label" class="num" style="color: var(--color-evergreen);">280 KK</span> per bulan</h3>
           </div>
           <div style="font-size: 0.875rem; color: var(--color-muted-gray);">Iuran Rp 15.000 / KK / bulan</div>
@@ -449,7 +432,6 @@
          Section: Alur satu bulan
          ======================================================================== -->
     <section class="content-section ls-section" id="alur">
-      <span class="section-eyebrow">Satu Bulan di Desa</span>
       <h2 class="section-headline">Dari sensor di hulu sampai pohon yang ditanam, satu catatan yang sama.</h2>
       <p class="section-desc">
         Setiap bulan berjalan dalam empat langkah. Tiap langkah meninggalkan catatan yang bisa dibuka warga, BUMDes, dan PDAM.
@@ -484,7 +466,6 @@
          ======================================================================== -->
     <section class="ls-band ls-band--soft" id="tampilan">
       <div class="ls-band-inner">
-        <span class="section-eyebrow">Tampilan Aplikasi</span>
         <h2 class="section-headline">Kartu pelanggan, struk, sertifikat: tiga layar yang akan dipegang warga dan donatur.</h2>
         <p class="section-desc">
           Disusun ulang dari versi peragaan. Ketuk salah satu layar untuk membuka aplikasinya dan mencoba semua alurnya.
@@ -517,7 +498,6 @@
             </div>
             </div></div>
           </a>
-          <figcaption><span class="ls-phone-role">Warga</span><span class="ls-phone-title">Beranda dan kartu pelanggan</span></figcaption>
         </figure>
         <figure class="ls-phone ls-phone--main">
           <a class="ls-phone-link" href="/app" aria-label="Buka aplikasi: Struk digital dengan alokasi dana">
@@ -553,7 +533,6 @@
             </div>
             </div></div>
           </a>
-          <figcaption><span class="ls-phone-role">Warga</span><span class="ls-phone-title">Struk digital dengan alokasi dana</span></figcaption>
         </figure>
         <figure class="ls-phone ls-phone--side">
           <a class="ls-phone-link" href="/app" aria-label="Buka aplikasi: Sertifikat bibit">
@@ -580,7 +559,6 @@
             </div>
             </div></div>
           </a>
-          <figcaption><span class="ls-phone-role">Donatur</span><span class="ls-phone-title">Sertifikat bibit</span></figcaption>
         </figure>
         </div>
       </div>
@@ -590,130 +568,106 @@
          Section 3: 5 Peran Komunitas
          ======================================================================== -->
     <section class="content-section" id="peran">
-      <span class="section-eyebrow">Arsitektur Multi-Peran</span>
       <h2 class="section-headline">Satu ekosistem desa, lima peran yang saling mengunci.</h2>
       <p class="section-desc">
         Setiap pengguna masuk dengan otentikasi peran yang tepat untuk menghindari tumpang tindih wewenang di lapangan.
       </p>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;">
-        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 24px;">
-          <h4 style="font-family: var(--font-regular); font-size: 1.15rem; margin-bottom: 6px;">Warga Batang</h4>
-          <p style="font-size: 0.875rem; color: var(--color-muted-gray); line-height: 1.5; margin-bottom: 16px;">Kartu pelanggan digital, pembayaran QRIS instan, struk transparan, dan lapor pipa bocor dengan foto.</p>
-          <a href="/app" style="font-size: 0.8125rem; font-family: var(--font-regular); color: var(--color-evergreen);">Buka Layar Warga &rarr;</a>
-        </div>
-
-        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 24px;">
-          <h4 style="font-family: var(--font-regular); font-size: 1.15rem; margin-bottom: 6px;">Pengelola BUMDes</h4>
-          <p style="font-size: 0.875rem; color: var(--color-muted-gray); line-height: 1.5; margin-bottom: 16px;">Ring progress penagihan per RT, catat angka meteran kubikasi m³, dan terima pembayaran kas tunai.</p>
-          <a href="/app" style="font-size: 0.8125rem; font-family: var(--font-regular); color: var(--color-evergreen);">Buka Layar BUMDes &rarr;</a>
-        </div>
-
-        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 24px;">
-          <h4 style="font-family: var(--font-regular); font-size: 1.15rem; margin-bottom: 6px;">Relawan Konservasi</h4>
-          <p style="font-size: 0.875rem; color: var(--color-muted-gray); line-height: 1.5; margin-bottom: 16px;">Peta patroli radius proteksi Tuk Bismo, lapor insiden longsor/sampah, dan log inventarisasi bibit.</p>
-          <a href="/app" style="font-size: 0.8125rem; font-family: var(--font-regular); color: var(--color-evergreen);">Buka Layar Relawan &rarr;</a>
-        </div>
-
-        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 24px;">
-          <h4 style="font-family: var(--font-regular); font-size: 1.15rem; margin-bottom: 6px;">Donatur Hijau</h4>
-          <p style="font-size: 0.875rem; color: var(--color-muted-gray); line-height: 1.5; margin-bottom: 16px;">Danai bibit pohon sabuk hijau (Rp 25.000/pohon), terima sertifikat digital, dan pantau dokumentasi.</p>
-          <a href="/app" style="font-size: 0.8125rem; font-family: var(--font-regular); color: var(--color-evergreen);">Buka Layar Donatur &rarr;</a>
-        </div>
-
-        <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 24px;">
-          <h4 style="font-family: var(--font-regular); font-size: 1.15rem; margin-bottom: 6px;">Admin PDAM</h4>
-          <p style="font-size: 0.875rem; color: var(--color-muted-gray); line-height: 1.5; margin-bottom: 16px;">Monitor debit agregat Batang, validasi aduan pipa rusak, dan sinkronisasi neraca hidrologi regional.</p>
-          <a href="/app" style="font-size: 0.8125rem; font-family: var(--font-regular); color: var(--color-evergreen);">Buka Layar PDAM &rarr;</a>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ========================================================================
-         Section: Fitur aplikasi
-         ======================================================================== -->
-    <section class="content-section ls-section" id="fitur">
-      <span class="section-eyebrow">Di Dalam Aplikasi</span>
-      <h2 class="section-headline">Delapan pekerjaan yang bisa diselesaikan dari satu aplikasi.</h2>
-      <p class="section-desc">
-        Semuanya sudah ada di versi peragaan. Buka aplikasinya dan coba sebagai warga, petugas BUMDes, relawan, donatur, atau admin PDAM.
-      </p>
-      <div class="ls-features">
-        <article class="ls-feature">
-          <span class="ls-feature-tag">Warga</span>
-          <h3>Bayar dengan QRIS</h3>
-          <p>Kode berlaku 15 menit. Setelah dibayar, struk terbit tanpa menunggu petugas.</p>
+      <div class="ls-roles">
+        <article class="ls-role">
+          <div class="ls-role-head">
+            <h3>Warga Batang</h3>
+            <a class="ls-role-link" href="/app">Buka layar warga &rarr;</a>
+          </div>
+          <div class="ls-role-body">
+            <p class="ls-role-lead">Kartu pelanggan digital, pembayaran QRIS instan, struk transparan, dan lapor pipa bocor dengan foto.</p>
+            <ul class="ls-role-list">
+            <li><strong>QRIS 15 menit.</strong> Setelah dibayar, struk terbit tanpa menunggu petugas.</li>
+            <li><strong>Struk digital.</strong> Memuat pembagian 70/30. Bisa dibagikan lewat WhatsApp atau dicetak ke printer termal Bluetooth.</li>
+            <li><strong>Lapor kerusakan.</strong> Foto pipa bocor, pilih jenis kerusakannya, dan tiket masuk ke antrean PDAM.</li>
+            </ul>
+          </div>
         </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">Warga</span>
-          <h3>Struk digital</h3>
-          <p>Rincian iuran dan pembagian 70/30 tercetak di struk. Bisa dibagikan lewat WhatsApp atau dicetak ke printer termal Bluetooth.</p>
+        <article class="ls-role">
+          <div class="ls-role-head">
+            <h3>Pengelola BUMDes</h3>
+            <a class="ls-role-link" href="/app">Buka layar BUMDes &rarr;</a>
+          </div>
+          <div class="ls-role-body">
+            <p class="ls-role-lead">Ring progress penagihan per RT, catat angka meteran kubikasi, dan terima pembayaran kas tunai.</p>
+            <ul class="ls-role-list">
+            <li><strong>Catat meteran.</strong> Foto meteran dan angka kubikasi. Angka yang lebih kecil dari bulan lalu ditolak otomatis.</li>
+            <li><strong>Terima bayar tunai.</strong> Pilih pelanggan, masukkan uang yang diterima, lalu kirim struk ke warga.</li>
+            </ul>
+          </div>
         </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">Warga</span>
-          <h3>Lapor kerusakan</h3>
-          <p>Warga memotret pipa bocor, memilih jenis kerusakan, dan tiketnya masuk ke antrean PDAM.</p>
+        <article class="ls-role">
+          <div class="ls-role-head">
+            <h3>Relawan Konservasi</h3>
+            <a class="ls-role-link" href="/app">Buka layar relawan &rarr;</a>
+          </div>
+          <div class="ls-role-body">
+            <p class="ls-role-lead">Peta patroli radius proteksi Tuk Bismo, lapor insiden longsor atau sampah, dan log inventarisasi bibit.</p>
+            <ul class="ls-role-list">
+            <li><strong>Patroli dengan geofence.</strong> Tombol mulai patroli baru aktif saat relawan berada di area hutan lindung.</li>
+            </ul>
+          </div>
         </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">BUMDes</span>
-          <h3>Catat meteran</h3>
-          <p>Foto meteran, angka kubikasi, dan penolakan otomatis untuk angka yang tidak masuk akal.</p>
+        <article class="ls-role">
+          <div class="ls-role-head">
+            <h3>Donatur Hijau</h3>
+            <a class="ls-role-link" href="/app">Buka layar donatur &rarr;</a>
+          </div>
+          <div class="ls-role-body">
+            <p class="ls-role-lead">Danai bibit pohon sabuk hijau, terima sertifikat digital, dan pantau dokumentasinya.</p>
+            <ul class="ls-role-list">
+            <li><strong>Adopsi bibit.</strong> Pilih beringin atau aren, bayar lewat QRIS, dan sertifikat langsung terbit.</li>
+            </ul>
+          </div>
         </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">BUMDes</span>
-          <h3>Terima bayar tunai</h3>
-          <p>Petugas memilih pelanggan, memasukkan uang yang diterima, lalu mengirim struk ke warga.</p>
-        </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">Relawan</span>
-          <h3>Patroli dengan geofence</h3>
-          <p>Tombol mulai patroli baru aktif saat relawan berada di area hutan lindung. Insiden dilaporkan bersama lokasinya.</p>
-        </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">Donatur</span>
-          <h3>Adopsi bibit</h3>
-          <p>Pilih beringin atau aren, Rp 25.000 per bibit. Bayar lewat QRIS dan sertifikat digital langsung terbit.</p>
-        </article>
-        <article class="ls-feature">
-          <span class="ls-feature-tag">Admin PDAM</span>
-          <h3>Antrean validasi</h3>
-          <p>Admin memeriksa laporan warga dan insiden relawan, lalu menyetujui pencairan dana pemeliharaan berdasarkan RAB.</p>
+        <article class="ls-role">
+          <div class="ls-role-head">
+            <h3>Admin PDAM</h3>
+            <a class="ls-role-link" href="/app">Buka layar PDAM &rarr;</a>
+          </div>
+          <div class="ls-role-body">
+            <p class="ls-role-lead">Monitor debit agregat Batang, validasi aduan pipa rusak, dan sinkronisasi neraca hidrologi regional.</p>
+            <ul class="ls-role-list">
+            <li><strong>Antrean validasi.</strong> Laporan warga dan insiden relawan masuk ke satu antrean. Pencairan dana disetujui setelah RAB-nya ditinjau.</li>
+            </ul>
+          </div>
         </article>
       </div>
       <p class="ls-note">Data di versi peragaan adalah data contoh. Tidak ada pembayaran sungguhan yang diproses.</p>
     </section>
 
+
     <!-- ========================================================================
          Section: Sabuk hijau
          ======================================================================== -->
     <section class="content-section ls-section" id="sabuk-hijau">
-      <span class="section-eyebrow">Sabuk Hijau Hulu</span>
       <h2 class="section-headline">Air di keran ditentukan oleh pohon di lereng.</h2>
       <p class="section-desc">
         Dana 30% dan donasi bibit dipakai di hulu untuk tiga pekerjaan yang hasilnya bisa dicek siapa saja.
       </p>
-      <div class="ls-mosaic">
-        <div class="ls-tile">
-          <img src="/images/galeri-hutan.jpg" alt="Hutan lindung di hulu tangkapan air" loading="lazy">
-          <div class="ls-tile-text">
+      <div class="ls-green">
+        <ol class="ls-pillars">
+          <li>
             <h3>Menanam</h3>
             <p>Bibit beringin dan aren, Rp 25.000 per bibit. Harga itu sudah termasuk penanaman dan pemantauan berkala.</p>
-          </div>
-        </div>
-        <div class="ls-tile">
-          <img src="/images/galeri-lanskap.jpg" alt="Lereng dan lanskap di atas desa" loading="lazy">
-          <div class="ls-tile-text">
+          </li>
+          <li>
             <h3>Menahan erosi</h3>
             <p>Parit rorak di sepanjang jalur pipa dan lereng, supaya air meresap dan tidak membawa tanah.</p>
-          </div>
-        </div>
-        <div class="ls-tile">
-          <img src="/images/galeri-hulu.jpg" alt="Mata air Tuk Bismo di hulu desa" loading="lazy">
-          <div class="ls-tile-text">
+          </li>
+          <li>
             <h3>Berpatroli</h3>
             <p>Relawan memeriksa longsor dan sampah di hutan lindung Bismo, lalu melapor lewat aplikasi dengan foto dan lokasi.</p>
-          </div>
+          </li>
+        </ol>
+        <div class="ls-photos">
+          <div class="ls-photo-frame ls-photo-frame--tall"><img src="/images/galeri-hutan.jpg" alt="Hutan lindung di hulu tangkapan air" loading="lazy"></div>
+          <div class="ls-photo-frame"><img src="/images/galeri-lanskap.jpg" alt="Lereng dan lanskap di atas desa" loading="lazy"></div>
+          <div class="ls-photo-frame"><img src="/images/galeri-hulu.jpg" alt="Mata air Tuk Bismo di hulu desa" loading="lazy"></div>
         </div>
       </div>
     </section>
@@ -723,7 +677,6 @@
          ======================================================================== -->
     <section class="ls-band ls-band--dark" id="akses">
       <div class="ls-band-inner">
-      <span class="section-eyebrow">Akses &amp; Keamanan</span>
       <h2 class="section-headline">Setiap peran masuk dengan cara yang sesuai tanggung jawabnya.</h2>
       <p class="section-desc">
         Petugas yang memegang kas dan admin yang memvalidasi dana mendapat lapisan pengaman lebih ketat daripada warga yang hanya membayar iuran.
@@ -757,7 +710,6 @@
          Section: Tanya jawab
          ======================================================================== -->
     <section class="content-section ls-section" id="tanya">
-      <span class="section-eyebrow">Tanya Jawab</span>
       <h2 class="section-headline">Hal-hal yang biasanya ditanyakan lebih dulu.</h2>
       <div class="ls-faq">
         <details>
@@ -796,7 +748,6 @@
          ======================================================================== -->
     <section class="ls-band ls-band--dark" id="dampak">
       <div class="ls-band-inner ls-close">
-        <span class="section-eyebrow">Inovasi Sosial &amp; Lingkungan</span>
         <h2 class="section-headline">Dari kearifan lokal Belik menuju tata kelola hidrologi modern.</h2>
         <p class="section-desc">
           BelikHub menghubungkan tradisi gotong royong perawatan mata air pegunungan dengan akuntansi hidrologi digital yang dapat diuji dan direplikasi.
@@ -821,7 +772,7 @@
         <p class="ls-footer-tag">Mata air terjaga, iuran transparan. Kabupaten Batang, bersama PDAM Batang.</p>
       </div>
       <div>
-        <h4>Halaman</h4>
+        <h3>Halaman</h3>
         <ul>
           <li><a href="#mata-air">Data mata air</a></li>
           <li><a href="#retribusi">Retribusi 70/30</a></li>
@@ -830,16 +781,15 @@
         </ul>
       </div>
       <div>
-        <h4>Aplikasi</h4>
+        <h3>Aplikasi</h3>
         <ul>
           <li><a href="/app">Buka web app</a></li>
           <li><a href="/board">Design board</a></li>
-          <li><a href="#fitur">Fitur</a></li>
           <li><a href="#akses">Akses &amp; keamanan</a></li>
         </ul>
       </div>
       <div>
-        <h4>Bantuan</h4>
+        <h3>Bantuan</h3>
         <ul>
           <li><a href="#tanya">Tanya jawab</a></li>
           <li><a href="#sabuk-hijau">Sabuk hijau</a></li>

@@ -50,97 +50,104 @@
   max-width: 34ch;
 }
 
-/* ---------- Fitur: ruled grid, no boxes ---------- */
-.ls-features {
+/* ---------- Peran: a ruled list, one row per role ---------- */
+.ls-roles { border-top: 1px solid var(--color-charcoal); }
+.ls-role {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-top: 1px solid var(--color-border);
-  border-left: 1px solid var(--color-border);
-}
-.ls-feature {
-  padding: 28px 24px 32px;
-  border-right: 1px solid var(--color-border);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 24px 56px;
+  padding: 32px 0 34px;
   border-bottom: 1px solid var(--color-border);
-  background: #ffffff;
-  transition: background 0.25s ease;
+}
+.ls-role-head h3 {
+  font-family: var(--font-regular);
+  font-size: 1.6rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--color-black);
+  margin-bottom: 10px;
+}
+.ls-role-link {
+  font-family: var(--font-regular);
+  font-size: 0.9375rem;
+  color: var(--color-evergreen);
+  display: inline-block;
+  padding: 6px 0;
+  background: linear-gradient(currentColor, currentColor) left 100% / 0 1px no-repeat;
+  transition: background-size 0.3s cubic-bezier(0.23, 1, 0.32, 1);
 }
 @media (hover: hover) and (pointer: fine) {
-  .ls-feature:hover { background: var(--color-evergreen-soft); }
+  .ls-role-link:hover { background-size: 100% 1px; }
 }
-.ls-feature-tag {
-  display: block;
-  font-family: var(--font-regular);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--color-evergreen);
-  margin-bottom: 36px;
-}
-.ls-feature h3 {
-  font-family: var(--font-regular);
-  font-size: 1.15rem;
-  line-height: 1.25;
-  margin-bottom: 8px;
-  color: var(--color-black);
-}
-.ls-feature p {
-  font-size: 0.875rem;
+.ls-role-lead {
+  font-size: 1.125rem;
   line-height: 1.6;
-  color: var(--color-muted-gray);
+  color: var(--color-charcoal);
+  max-width: 62ch;
 }
+.ls-role-list { list-style: none; margin-top: 16px; display: flex; flex-direction: column; gap: 10px; max-width: 62ch; }
+.ls-role-list li { font-size: 0.9375rem; line-height: 1.6; color: var(--color-muted-gray); }
+.ls-role-list strong { font-family: var(--font-regular); font-weight: 500; color: var(--color-black); }
 .ls-note {
   margin-top: 20px;
   font-size: 0.8125rem;
   color: var(--color-muted-gray);
 }
 
-/* ---------- Sabuk hijau: three photographs with a line each ---------- */
-.ls-mosaic {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
-  gap: 16px;
+/* Check marks drawn with a mask instead of a text glyph */
+.ls-checks { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.ls-checks li { display: flex; gap: 10px; align-items: flex-start; }
+.ls-checks li::before {
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 3px;
+  background: var(--color-evergreen);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7'/%3E%3C/svg%3E") center / contain no-repeat;
 }
-.ls-tile {
-  position: relative;
-  min-height: 460px;
+
+/* ---------- Sabuk hijau: three jobs on the left, clean photographs on the right ---------- */
+.ls-green {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 64px;
+  align-items: start;
+}
+.ls-pillars { list-style: none; border-top: 1px solid var(--color-charcoal); }
+.ls-pillars li { padding: 28px 0; border-bottom: 1px solid var(--color-border); }
+.ls-pillars h3 {
+  font-family: var(--font-regular);
+  font-size: 1.6rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+  color: var(--color-black);
+}
+.ls-pillars p { font-size: 1rem; line-height: 1.65; color: var(--color-muted-gray); max-width: 44ch; }
+.ls-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  height: 600px;
+}
+.ls-photo-frame {
   border-radius: var(--radius-md);
   overflow: hidden;
   background: var(--color-dark-bronze);
-  display: flex;
-  align-items: flex-end;
-  isolation: isolate;
 }
-.ls-tile img {
-  position: absolute;
-  inset: 0;
+.ls-photo-frame--tall { grid-row: 1 / span 2; }
+.ls-photo-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: -2;
-  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-.ls-tile::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: linear-gradient(to top, rgba(10, 24, 18, 0.82) 0%, rgba(10, 24, 18, 0.15) 55%, rgba(10, 24, 18, 0) 100%);
+  display: block;
+  transition: transform 0.45s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 @media (hover: hover) and (pointer: fine) {
-  .ls-tile:hover img { transform: scale(1.03); }
-}
-.ls-tile-text { padding: 24px; color: #ffffff; }
-.ls-tile-text h3 {
-  font-family: var(--font-regular);
-  font-size: 1.5rem;
-  line-height: 1.15;
-  margin-bottom: 8px;
-}
-.ls-tile-text p {
-  font-size: 0.9375rem;
-  line-height: 1.55;
-  color: rgba(255, 255, 255, 0.78);
-  max-width: 38ch;
+  .ls-photo-frame:hover img { transform: scale(1.03); }
 }
 
 /* ---------- Akses: a plain ruled table ---------- */
@@ -189,7 +196,7 @@
   font-size: 1.6rem;
   font-family: var(--font-light);
   color: var(--color-evergreen);
-  transition: transform 0.25s ease;
+  transition: transform 0.25s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 .ls-faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
 .ls-faq details p {
@@ -221,7 +228,7 @@
   margin-bottom: 12px;
 }
 .ls-footer-tag { font-size: 0.9375rem; color: rgba(255, 255, 255, 0.7); max-width: 32ch; line-height: 1.55; }
-.ls-footer h4 {
+.ls-footer h3 {
   font-family: var(--font-regular);
   font-size: 0.75rem;
   letter-spacing: 0.08em;
@@ -230,8 +237,8 @@
   margin-bottom: 14px;
   font-weight: 500;
 }
-.ls-footer ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
-.ls-footer a { color: rgba(255, 255, 255, 0.88); font-size: 0.9375rem; transition: color 0.2s ease; }
+.ls-footer ul { list-style: none; display: flex; flex-direction: column; gap: 0; }
+.ls-footer a { display: inline-block; padding: 8px 0; color: rgba(255, 255, 255, 0.88); font-size: 0.9375rem; transition: color 0.2s ease; }
 @media (hover: hover) and (pointer: fine) {
   .ls-footer a:hover { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
 }
@@ -251,23 +258,20 @@
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
   .ls-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 32px; }
-  .ls-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ls-mosaic { grid-template-columns: 1fr 1fr; }
-  .ls-mosaic .ls-tile:first-child { grid-column: 1 / -1; min-height: 380px; }
+  .ls-green { grid-template-columns: 1fr; gap: 40px; }
+  .ls-photos { height: 520px; }
   .ls-footer-inner { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 720px) {
   .ls-section { padding-top: 64px; padding-bottom: 64px; }
   .ls-steps { grid-template-columns: 1fr; }
-  .ls-features { grid-template-columns: 1fr; }
-  .ls-feature-tag { margin-bottom: 20px; }
-  .ls-mosaic { grid-template-columns: 1fr; }
-  .ls-tile { min-height: 340px; }
+  .ls-role { grid-template-columns: 1fr; gap: 12px; padding: 26px 0 28px; }
+  .ls-photos { height: 420px; gap: 10px; }
   .ls-access-row { grid-template-columns: 1fr; gap: 6px; padding: 18px 0; }
   .ls-faq summary { font-size: 1.05rem; }
   .ls-footer { padding: 56px 20px 28px; }
   .ls-footer-inner { grid-template-columns: 1fr; gap: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ls-tile img, .ls-feature, .ls-faq summary::after { transition: none; }
+  .ls-photo-frame img, .ls-faq summary::after { transition: none; }
 }

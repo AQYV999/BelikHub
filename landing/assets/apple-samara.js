@@ -33,10 +33,8 @@ document.addEventListener('DOMContentLoaded', () => {
       track.style.transform = `translateX(calc(-50% + ${targetX}px))`;
     }
 
-    if (userAction && autoTimer) {
-      clearInterval(autoTimer);
-      startAuto();
-    }
+    // Once a visitor steers the slider themselves, it stays where they put it
+    if (userAction) stopAuto();
   }
 
   setTimeout(() => updateDoorway(0), 100);
@@ -90,11 +88,39 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let autoStopped = reduceMotion;
+
+  function stopAuto() {
+    autoStopped = true;
+    if (autoTimer) clearInterval(autoTimer);
+    autoTimer = null;
+  }
+
   function startAuto() {
+    if (autoStopped || autoTimer) return;
     autoTimer = setInterval(() => {
       updateDoorway(currentSlideIndex + 1);
     }, 6000);
   }
+
+  function pauseAuto() {
+    if (autoTimer) clearInterval(autoTimer);
+    autoTimer = null;
+  }
+
+  // Pause while the pointer or keyboard focus is on the slider, and while the tab is hidden
+  const showcase = document.querySelector('.doorway-slideshow');
+  if (showcase) {
+    showcase.addEventListener('pointerenter', pauseAuto);
+    showcase.addEventListener('pointerleave', startAuto);
+    showcase.addEventListener('focusin', pauseAuto);
+    showcase.addEventListener('focusout', startAuto);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) pauseAuto();
+    else startAuto();
+  });
 
   startAuto();
 

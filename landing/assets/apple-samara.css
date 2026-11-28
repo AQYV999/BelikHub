@@ -189,7 +189,7 @@ button {
   background: #ffffff;
   border-radius: var(--radius-full);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: left 0.25s cubic-bezier(0.16, 1, 0.3, 1), width 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   pointer-events: none;
 }
 
@@ -204,8 +204,10 @@ button {
   transition: color 0.15s;
 }
 
-.main-navigation-menu-link:hover {
-  color: var(--color-evergreen);
+@media (hover: hover) and (pointer: fine) {
+  .main-navigation-menu-link:hover {
+    color: var(--color-evergreen);
+  }
 }
 
 .main-navigation-actions {
@@ -227,9 +229,11 @@ button {
   transition: background-color 0.2s, transform 0.15s;
 }
 
-.main-navigation-primary-cta:hover {
-  background-color: var(--color-evergreen-light);
-  transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+  .main-navigation-primary-cta:hover {
+    background-color: var(--color-evergreen-light);
+    transform: translateY(-1px);
+  }
 }
 
 /* Mega Panel */
@@ -331,8 +335,10 @@ button {
   transition: color 0.15s;
 }
 
-.main-navigation-panel-list a:hover {
-  color: var(--color-evergreen);
+@media (hover: hover) and (pointer: fine) {
+  .main-navigation-panel-list a:hover {
+    color: var(--color-evergreen);
+  }
 }
 
 /* ==========================================================================
@@ -450,7 +456,7 @@ button {
 .doorway-slide-caption {
   display: inline-block;
   border-radius: 12px;
-  background-color: rgba(0, 0, 0, 0.45);
+  background-color: rgba(10, 22, 16, 0.66);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   padding: 10px 18px 12px;
@@ -461,7 +467,7 @@ button {
 }
 
 .doorway-slide-caption .color-white-60 {
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(255, 255, 255, 0.88);
   margin-left: 6px;
 }
 
@@ -479,13 +485,15 @@ button {
   font-family: var(--font-regular);
   font-size: 0.8125rem;
   white-space: nowrap;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 
-.doorway-slide-learn-more:hover {
-  color: var(--color-evergreen);
-  background-color: #ffffff;
-  transform: translateY(-1px);
+@media (hover: hover) and (pointer: fine) {
+  .doorway-slide-learn-more:hover {
+    color: var(--color-evergreen);
+    background-color: #ffffff;
+    transform: translateY(-1px);
+  }
 }
 
 /* Statement Slide */
@@ -544,13 +552,15 @@ button {
   justify-content: center;
   font-size: 1.1rem;
   color: var(--color-black);
-  transition: all 0.15s ease;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
 }
 
-.doorway-nav-arrow:hover {
-  background: #ffffff;
-  transform: scale(1.05);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+@media (hover: hover) and (pointer: fine) {
+  .doorway-nav-arrow:hover {
+    background: #ffffff;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
 }
 
 .doorway-dots {
@@ -564,7 +574,7 @@ button {
   height: 3px;
   background: rgba(0, 0, 0, 0.15);
   border-radius: 2px;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: background-color 0.3s ease, width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .doorway-dot.active {
@@ -585,8 +595,10 @@ button {
   z-index: 20;
 }
 
-.doorway-bottom-tag a:hover {
-  color: var(--color-evergreen);
+@media (hover: hover) and (pointer: fine) {
+  .doorway-bottom-tag a:hover {
+    color: var(--color-evergreen);
+  }
 }
 
 /* ==========================================================================
@@ -656,8 +668,10 @@ button {
   border-bottom: none;
 }
 
-.telemetry-row:hover {
-  background-color: var(--color-biege-darker);
+@media (hover: hover) and (pointer: fine) {
+  .telemetry-row:hover {
+    background-color: var(--color-biege-darker);
+  }
 }
 
 .telemetry-name {
@@ -788,7 +802,6 @@ button {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   padding: 32px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
 }
 .calc-header {
   display: flex;
@@ -826,3 +839,12 @@ button {
   font-size: 1.25rem;
   color: var(--color-black);
 }
+
+/* Browser surfaces take the palette too */
+::selection { background: var(--color-evergreen); color: #ffffff; }
+html { scrollbar-color: rgba(18, 71, 52, 0.45) transparent; }
+
+/* Press feedback: the controls answer the finger and the mouse button */
+.main-navigation-primary-cta:active,
+.doorway-slide-learn-more:active { transform: scale(0.97); }
+.doorway-nav-arrow:active { transform: scale(0.94); }

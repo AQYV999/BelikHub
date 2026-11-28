@@ -1,7 +1,11 @@
 /* ==========================================================================
    Landing motion
-   Frequency tier: seen once per visit (rare), so entrance motion is allowed.
-   Only transform and opacity move. Curves are the strong ease-out; nothing is ease-in.
+   Seen once per visit, so there is room for motion, but it is dealt, not sprinkled:
+   - the hero enters once on load
+   - two moments inside their own sections: the step rules draw, the slope line draws
+   - hover and press answer the pointer; FAQ answers open smoothly
+   Nothing else moves because the page scrolled. Only transform and opacity change
+   (plus the SVG stroke offset for the drawn line). No ease-in anywhere.
    ========================================================================== */
 
 :root {
@@ -18,7 +22,7 @@
   from { transform: scaleY(0.12); }
 }
 
-/* ---------- Hero: stage rises in, controls follow ---------- */
+/* ---------- Hero: stage rises in once, controls follow ---------- */
 .doorway-stage {
   animation: ls-rise 0.8s var(--ease-out) both;
 }
@@ -27,44 +31,23 @@
   animation: ls-fade 0.6s var(--ease-out) 0.35s both;
 }
 
-/* ---------- Scroll reveal (class is added by landing-motion.js; no JS = no hiding) ---------- */
-.has-reveal [data-reveal] {
-  opacity: 0;
-  transform: translateY(14px);
-  transition:
-    opacity 0.55s var(--ease-out) var(--d, 0ms),
-    transform 0.55s var(--ease-out) var(--d, 0ms);
+/* ---------- Moment 1: the rule above each step draws left to right ---------- */
+.has-moment .ls-step::before {
+  transition: transform 0.8s var(--ease-out) calc(var(--n, 0) * 90ms);
 }
-.has-reveal [data-reveal].is-in {
-  opacity: 1;
-  transform: none;
-}
-
-/* Steps: the rule above each step draws left to right */
-.has-reveal .ls-step[data-reveal]::before {
+.has-moment .ls-steps:not(.is-in) .ls-step::before {
   transform: scaleX(0);
-  transition: transform 0.8s var(--ease-out) calc(var(--d, 0ms) + 120ms);
 }
-.has-reveal .ls-step[data-reveal].is-in::before {
-  transform: none;
-}
+.ls-step:nth-child(2) { --n: 1; }
+.ls-step:nth-child(3) { --n: 2; }
+.ls-step:nth-child(4) { --n: 3; }
 
-/* Elevation profile: the slope line draws from the top of the hill downward */
-.has-reveal .ls-elev[data-reveal] .slope-line {
+/* ---------- Moment 2: the slope line draws from the top of the hill down ---------- */
+.has-moment .ls-elev .slope-line {
+  transition: stroke-dashoffset 1.6s var(--ease-out) 0.15s;
+}
+.has-moment .ls-elev:not(.is-in) .slope-line {
   stroke-dashoffset: 1;
-  transition: stroke-dashoffset 1.4s var(--ease-out) calc(var(--d, 0ms) + 200ms);
-}
-.has-reveal .ls-elev[data-reveal].is-in .slope-line {
-  stroke-dashoffset: 0;
-}
-
-/* Photographs settle into their frame as the tile appears */
-.has-reveal .ls-tile[data-reveal] img {
-  transform: scale(1.06);
-  transition: transform 1.2s var(--ease-out) var(--d, 0ms);
-}
-.has-reveal .ls-tile[data-reveal].is-in img {
-  transform: none;
 }
 
 /* ---------- Telemetry: new bars grow from the baseline when a spring is picked ---------- */
@@ -98,13 +81,15 @@
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .doorway-stage { animation-name: ls-fade; }
-  .has-reveal [data-reveal] {
-    transform: none;
-    transition: opacity 0.3s ease var(--d, 0ms);
-  }
-  .has-reveal .ls-step[data-reveal]::before { transform: none; transition: none; }
-  .has-reveal .ls-tile[data-reveal] img { transform: none; transition: none; }
-  .has-reveal .ls-elev[data-reveal] .slope-line { stroke-dashoffset: 0; transition: none; }
+  .has-moment .ls-step::before,
+  .has-moment .ls-elev .slope-line { transition: none; }
+  .has-moment .ls-steps:not(.is-in) .ls-step::before { transform: none; }
+  .has-moment .ls-elev:not(.is-in) .slope-line { stroke-dashoffset: 0; }
   .trend-bar-fill { animation-name: ls-fade; }
   .ls-faq details::details-content { transition: none; }
+  /* the hero slider crossfades instead of sliding and scaling */
+  .doorway-track { transition: none; }
+  .doorway-slide { transform: none; transition: opacity 0.3s ease; }
+  .doorway-slide.current { transform: none; }
+  .main-navigation-menu-indicator { transition: none; }
 }
