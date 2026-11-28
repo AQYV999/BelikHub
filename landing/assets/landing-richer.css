@@ -440,3 +440,65 @@ h1, h2, h3 { text-wrap: balance; }
   .mobile-navigation-hamburger.is-open span:first-child { transform: translateY(4px) rotate(45deg); }
   .mobile-navigation-hamburger.is-open span:last-child { transform: translateY(-4px) rotate(-45deg); }
 }
+
+/* ==========================================================================
+   Two looping graphic videos (#gerak)
+   ========================================================================== */
+.ls-motion {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px 48px;
+  align-items: start;
+}
+.ls-motion-item h3 {
+  font-family: var(--font-regular);
+  font-size: 1.6rem;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--color-black);
+  margin-bottom: 10px;
+}
+.ls-motion-item p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-muted-gray);
+  max-width: 52ch;
+  margin-bottom: 24px;
+}
+.ls-video {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-evergreen);
+  aspect-ratio: 1120 / 700;
+}
+.ls-video video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ls-video-toggle {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: rgba(14, 58, 42, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background-color 0.15s ease, transform 0.15s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+@media (hover: hover) and (pointer: fine) {
+  .ls-video-toggle:hover { background: rgba(14, 58, 42, 0.92); }
+}
+.ls-video-toggle:active { transform: scale(0.94); }
+.ls-video-toggle:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+.ls-video-toggle .ico-play { display: none; }
+.ls-video-toggle[data-playing="false"] .ico-pause { display: none; }
+.ls-video-toggle[data-playing="false"] .ico-play { display: block; }
+
+@media (max-width: 860px) {
+  .ls-motion { grid-template-columns: 1fr; gap: 48px; }
+}

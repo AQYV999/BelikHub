@@ -16,6 +16,7 @@ OUT="${1:-.nine-dist}"
 rm -rf "$OUT" && mkdir -p "$OUT/images"
 cp -r landing/index.html landing/404.html landing/robots.txt landing/assets landing/board "$OUT"/
 cp landing/images/*.webp "$OUT/images/"   # landing/images/src (the JPEG originals) is not deployed
+mkdir -p "$OUT/videos" && cp landing/videos/* "$OUT/videos/"
 cp -r app "$OUT"/app
 cp share.jpg "$OUT"/ 2>/dev/null || true
 python3 - "$OUT" <<'PY'
@@ -41,7 +42,7 @@ for name in ('index.html', '404.html'):
 missing = []
 for name in ('index.html', '404.html', 'board/index.html'):
     html = open(os.path.join(out, name), encoding='utf-8').read()
-    for ref in re.findall(r'(?:src|href)="(/[^"#?]*)', html):
+    for ref in re.findall(r'(?:src|href|poster)="(/[^"#?]*)', html):
         if ref in ('/', '/app'):
             continue
         if not os.path.exists(os.path.join(out, ref.lstrip('/'))):

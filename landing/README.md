@@ -20,6 +20,15 @@ The site on https://deploytovercel-nine.vercel.app is assembled from:
 `scripts/optimize-landing-images.cjs` (needs `sharp`: `npm i --no-save sharp`). Every `<img>` carries `width` and `height`;
 the first hero slide is the only eager one (`fetchpriority="high"`), the rest load lazily.
 
+## Videos
+
+`videos/` holds two short loops (MP4, WebM and a WebP poster each) used in the `#gerak` section: water flowing from the five springs
+(speed and thickness follow each spring's debit) and the Rp 15.000 fee splitting into ten dots, seven to the pipe and three to the green belt.
+They contain no text and no sound; the labels are HTML. They are drawn from code by `scripts/render-landing-videos.cjs`
+(needs `sharp` and `@ffmpeg-installer/ffmpeg`: `npm i --no-save sharp @ffmpeg-installer/ffmpeg`; `--preview` writes PNG frames to look at first).
+Change a debit or a split in that script, not in a video editor, then render again. Each loop closes exactly: distance = speed x length = a whole number of spacings.
+On the page the videos start only when on screen, start paused under `prefers-reduced-motion`, and each has a pause button.
+
 ## Third-party code
 
 `board/vendor/` holds React 18.3.1, ReactDOM 18.3.1 and htm 3.1.1 (copied from unpkg at those exact versions), so no page loads script from a CDN.
