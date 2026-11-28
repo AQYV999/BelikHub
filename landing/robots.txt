@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Single-page site: the landing, the web app (/app) and the design board (/board).

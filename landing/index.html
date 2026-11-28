@@ -11,11 +11,23 @@
   <meta property="og:title" content="BelikHub — Dari Hulu Sampai ke Keran Desa">
   <meta property="og:description" content="Pemantauan debit mata air, transparansi iuran BUMDes 70/30, dan aksi sabuk hijau Kabupaten Batang.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="/images/bg-hero-mist.jpg">
+  <meta property="og:url" content="https://deploytovercel-nine.vercel.app/">
+  <meta property="og:site_name" content="BelikHub">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:image" content="https://deploytovercel-nine.vercel.app/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://deploytovercel-nine.vercel.app/share.jpg">
+  <link rel="canonical" href="https://deploytovercel-nine.vercel.app/">
+  <meta name="color-scheme" content="light">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23124734'/%3E%3Cpath d='M16 6C16 6 8 16 8 20a8 8 0 0 0 16 0c0-4-8-14-8-14z' fill='%23E2ECE9'/%3E%3Cpath d='M16 11c0 0-5 7-5 10a5 5 0 0 0 10 0c0-3-5-10-5-10z' fill='%23124734'/%3E%3C/svg%3E">
+
+  <!-- The two faces used above the fold start downloading before the stylesheet is parsed -->
+  <link rel="preload" href="/assets/fonts/regola/regola-book.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/regola/regola-regular.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Apple / Samara Design System Stylesheet -->
   <link rel="stylesheet" href="/assets/apple-samara.css">
@@ -29,7 +41,7 @@
   <!-- ========================================================================
        Apple / Samara Frosted-Glass Main Navigation Bar & Mega Panel
        ======================================================================== -->
-  <nav class="main-navigation" id="main-navigation">
+  <nav class="main-navigation" id="main-navigation" aria-label="Menu Utama">
     
     <!-- Mega Dropdown Panel -->
     <div class="main-navigation-panel mobile-hidden" id="nav-dropdown-panel" aria-hidden="true">
@@ -39,7 +51,7 @@
         <div class="main-navigation-panel-inner">
           <a class="main-navigation-panel-blurb" href="#mata-air">
             <div class="main-navigation-panel-media">
-              <img src="/images/galeri-hulu.jpg" alt="Tuk Bismo Hulu Batang">
+              <img src="/images/galeri-hulu.webp" alt="Tuk Bismo Hulu Batang" width="1100" height="655" loading="lazy" decoding="async">
             </div>
             <h2><span class="type-alt">5 Mata Air</span> Batang</h2>
             <p>Pemantauan telemetri debit &amp; kekeruhan<br> hulu lereng pegunungan secara terbuka.</p>
@@ -49,11 +61,11 @@
           <div class="main-navigation-panel-main-column">
             <div class="main-navigation-panel-list">
               <p class="panel-list-title">Mata Air Utama</p>
-              <a href="#mata-air">Tuk Bismo (Desa Bismo) · 4.8 L/s</a>
-              <a href="#mata-air">Tuk Kalisari (Desa Kalisari) · 6.1 L/s</a>
-              <a href="#mata-air">Tuk Pandansari · 3.7 L/s</a>
-              <a href="#mata-air">Tuk Gunungsari · 2.1 L/s (Waspada)</a>
-              <a href="#mata-air">Tuk Wonokerto · 4.7 L/s</a>
+              <a href="#mata-air">Tuk Bismo (Desa Bismo) · 4,8 L/s</a>
+              <a href="#mata-air">Tuk Kalisari (Desa Kalisari) · 6,1 L/s</a>
+              <a href="#mata-air">Tuk Pandansari · 3,7 L/s</a>
+              <a href="#mata-air">Tuk Gunungsari · 2,1 L/s (Waspada)</a>
+              <a href="#mata-air">Tuk Wonokerto · 4,7 L/s</a>
             </div>
             <div class="main-navigation-panel-list">
               <p class="panel-list-title">Parameter IoT</p>
@@ -77,18 +89,18 @@
         <div class="main-navigation-panel-inner">
           <a class="main-navigation-panel-blurb" href="#retribusi">
             <div class="main-navigation-panel-media">
-              <img src="/images/galeri-lanskap.jpg" alt="Transparansi Kas Retribusi">
+              <img src="/images/galeri-lanskap.webp" alt="Transparansi Kas Retribusi" width="1100" height="619" loading="lazy" decoding="async">
             </div>
             <h2><span class="type-alt">Model Retribusi</span> 70/30</h2>
-            <p>Iuran Rp 15.000 terbagi akuntabel<br> untuk perbaikan pipa &amp; sabuk hijau.</p>
+            <p>Iuran Rp&nbsp;15.000 terbagi akuntabel<br> untuk perbaikan pipa &amp; sabuk hijau.</p>
             <span class="main-navigation-panel-blurb-link">Pelajari Alokasi &rarr;</span>
           </a>
 
           <div class="main-navigation-panel-main-column">
             <div class="main-navigation-panel-list">
               <p class="panel-list-title">Pos Alokasi</p>
-              <a href="#retribusi">70% (Rp 10.500) Operasional &amp; Pipa</a>
-              <a href="#retribusi">30% (Rp 4.500) Kas Konservasi Hulu</a>
+              <a href="#retribusi">70% (Rp&nbsp;10.500) Operasional &amp; Pipa</a>
+              <a href="#retribusi">30% (Rp&nbsp;4.500) Kas Konservasi Hulu</a>
             </div>
             <div class="main-navigation-panel-list">
               <p class="panel-list-title">Metode Pembayaran</p>
@@ -110,7 +122,7 @@
         <div class="main-navigation-panel-inner">
           <a class="main-navigation-panel-blurb" href="#peran">
             <div class="main-navigation-panel-media">
-              <img src="/images/galeri-hutan.jpg" alt="5 Peran Komunitas Batang">
+              <img src="/images/galeri-hutan.webp" alt="5 Peran Komunitas Batang" width="1200" height="799" loading="lazy" decoding="async">
             </div>
             <h2><span class="type-alt">5 Peran</span> Terintegrasi</h2>
             <p>Satu platform desa, setiap aktor<br> masuk sesuai tugas dan wewenangnya.</p>
@@ -150,11 +162,11 @@
             <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
           </svg>
         </div>
-        <span><span class="type-alt">Belik</span>Hub</span>
+        <span translate="no"><span class="type-alt">Belik</span>Hub</span>
       </a>
 
       <!-- Center: Menu Pills -->
-      <div class="main-navigation-menu mobile-hidden" role="navigation" aria-label="Menu Utama">
+      <div class="main-navigation-menu mobile-hidden">
         <div class="main-navigation-menu-indicator" id="nav-indicator" aria-hidden="true"></div>
         <a class="main-navigation-menu-link active" href="#showcase" data-nav-target="panel-mata-air">Mata Air</a>
         <a class="main-navigation-menu-link" href="#retribusi" data-nav-target="panel-retribusi">Retribusi 70/30</a>
@@ -167,11 +179,22 @@
         <a class="main-navigation-primary-cta" href="/app">
           Buka Mobile App &rarr;
         </a>
-        <button class="mobile-navigation-hamburger" id="mobile-nav-toggle" aria-label="Buka menu">
+        <button class="mobile-navigation-hamburger" id="mobile-nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span>
           <span></span>
         </button>
       </div>
+    </div>
+
+    <!-- Phone menu: opened by the hamburger above -->
+    <div class="ls-mobile-menu" id="mobile-menu">
+      <a href="#mata-air">Mata Air</a>
+      <a href="#retribusi">Retribusi 70/30</a>
+      <a href="#alur">Alur</a>
+      <a href="#peran">5 Peran</a>
+      <a href="#sabuk-hijau">Sabuk Hijau</a>
+      <a href="#tanya">Tanya Jawab</a>
+      <a class="ls-mobile-menu-cta" href="/app">Buka Mobile App &rarr;</a>
     </div>
   </nav>
 
@@ -179,6 +202,7 @@
        Hero Section: Apple / Samara Doorway Horizontal Showcase
        ======================================================================== -->
   <main id="showcase">
+    <h1 class="ls-sr-only">BelikHub: pemantauan mata air dan tata kelola iuran air desa di Kabupaten Batang</h1>
     <div class="doorway-container">
       <div class="doorway-slideshow">
         <div class="doorway-stage">
@@ -187,12 +211,12 @@
             <!-- Slide 0: Tuk Bismo (Wide Showcase) -->
             <div class="doorway-slide doorway-slide-image doorway-slide-wide current" data-slide-index="0">
               <a class="doorway-slide-image-link" href="/app">
-                <img class="doorway-slide-background" src="/images/galeri-hulu.jpg" alt="Tuk Bismo Mata Air Utama Desa Bismo Batang">
+                <img class="doorway-slide-background" src="/images/galeri-hulu.webp" alt="Tuk Bismo Mata Air Utama Desa Bismo Batang" width="1100" height="655" fetchpriority="high">
               </a>
               <div class="doorway-slide-footer">
                 <span class="doorway-slide-caption">
                   <span class="type-alt">Tuk Bismo</span>.
-                  <span class="color-white-60">Debit 4.8 L/s · Sumber hidup 280 kepala keluarga Desa Bismo.</span>
+                  <span class="color-white-60">Debit 4,8 L/s · Sumber hidup 280 kepala keluarga Desa Bismo.</span>
                 </span>
                 <a class="doorway-slide-learn-more" href="/app">Akses Data &rarr;</a>
               </div>
@@ -201,12 +225,12 @@
             <!-- Slide 1: Retribusi 70/30 (Medium Showcase) -->
             <div class="doorway-slide doorway-slide-image doorway-slide-medium" data-slide-index="1">
               <a class="doorway-slide-image-link" href="/app">
-                <img class="doorway-slide-background" src="/images/galeri-lanskap.jpg" alt="Bentang Alam dan Lereng Hutan Batang">
+                <img class="doorway-slide-background" src="/images/galeri-lanskap.webp" alt="Bentang Alam dan Lereng Hutan Batang" width="1100" height="619" loading="lazy" decoding="async">
               </a>
               <div class="doorway-slide-footer">
                 <span class="doorway-slide-caption">
                   <span class="type-alt">Retribusi 70/30</span>.
-                  <span class="color-white-60">Iuran Rp 15.000: 70% pipa BUMDes, 30% sabuk hijau hulu.</span>
+                  <span class="color-white-60">Iuran Rp&nbsp;15.000: 70% pipa BUMDes, 30% sabuk hijau hulu.</span>
                 </span>
                 <a class="doorway-slide-learn-more" href="/app">Simulasi &rarr;</a>
               </div>
@@ -215,7 +239,7 @@
             <!-- Slide 2: Relawan & Patroli Hutan (Narrow Showcase) -->
             <div class="doorway-slide doorway-slide-image doorway-slide-narrow" data-slide-index="2">
               <a class="doorway-slide-image-link" href="/app">
-                <img class="doorway-slide-background" src="/images/galeri-hutan.jpg" alt="Hutan Lindung Sabuk Hijau Tangkapan Air">
+                <img class="doorway-slide-background" src="/images/galeri-hutan.webp" alt="Hutan Lindung Sabuk Hijau Tangkapan Air" width="1200" height="799" loading="lazy" decoding="async">
               </a>
               <div class="doorway-slide-footer">
                 <span class="doorway-slide-caption">
@@ -246,6 +270,10 @@
             <button class="doorway-dot" data-index="3" aria-label="Slide 4"></button>
           </div>
           <button class="doorway-nav-arrow" id="doorway-next" aria-label="Slide berikutnya">&#8594;</button>
+          <button class="doorway-nav-arrow doorway-toggle" id="doorway-toggle" type="button" aria-label="Jeda putar otomatis" data-playing="true">
+            <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
+            <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+          </button>
         </div>
 
         <!-- Bottom Tag -->
@@ -265,7 +293,7 @@
     <section class="ls-band ls-band--dark ls-statement" id="angka" aria-label="Ringkasan">
       <div class="ls-band-inner">
         <p class="ls-statement-text">
-          Lima belik dipantau tiap 15 menit. Setiap rumah membayar <b>Rp 15.000</b> sebulan, dan iuran itu terbelah <b>70/30</b> antara pipa dan hutan. Satu bibit di hulu seharga <b>Rp 25.000</b>.
+          Lima belik dipantau tiap 15 menit. Setiap rumah membayar <b>Rp&nbsp;15.000</b> sebulan, dan iuran itu terbelah <b>70/30</b> antara pipa dan hutan. Satu bibit di hulu seharga <b>Rp&nbsp;25.000</b>.
         </p>
       </div>
     </section>
@@ -280,41 +308,41 @@
       </p>
 
       <div class="telemetry-grid">
-        <div class="telemetry-table" role="list" aria-label="Daftar Mata Air Batang">
-          <button type="button" class="telemetry-row is-active" data-spring="bismo" role="listitem">
+        <div class="telemetry-table" role="group" aria-label="Pilih mata air">
+          <button type="button" class="telemetry-row is-active" data-spring="bismo" aria-pressed="true">
             <div>
               <div class="telemetry-name">Tuk Bismo</div>
               <div class="telemetry-sub">Desa Bismo, Kec. Blado · 940 mdpl</div>
             </div>
-            <div class="telemetry-value num">4.8 <span>L/s</span></div>
+            <div class="telemetry-value num">4,8 <span>L/s</span></div>
           </button>
-          <button type="button" class="telemetry-row" data-spring="kalisari" role="listitem">
+          <button type="button" class="telemetry-row" data-spring="kalisari" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Kalisari</div>
               <div class="telemetry-sub">Desa Kalisari, Kec. Reban · 720 mdpl</div>
             </div>
-            <div class="telemetry-value num">6.1 <span>L/s</span></div>
+            <div class="telemetry-value num">6,1 <span>L/s</span></div>
           </button>
-          <button type="button" class="telemetry-row" data-spring="pandan" role="listitem">
+          <button type="button" class="telemetry-row" data-spring="pandan" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Pandansari</div>
               <div class="telemetry-sub">Desa Pandansari · 310 mdpl</div>
             </div>
-            <div class="telemetry-value num">3.7 <span>L/s</span></div>
+            <div class="telemetry-value num">3,7 <span>L/s</span></div>
           </button>
-          <button type="button" class="telemetry-row" data-spring="gunung" role="listitem">
+          <button type="button" class="telemetry-row" data-spring="gunung" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Gunungsari</div>
               <div class="telemetry-sub">Desa Gunungsari · 1.020 mdpl (Waspada Kekeruhan)</div>
             </div>
-            <div class="telemetry-value num" style="color: #b45309;">2.1 <span>L/s</span></div>
+            <div class="telemetry-value num" style="color: #b45309;">2,1 <span>L/s</span></div>
           </button>
-          <button type="button" class="telemetry-row" data-spring="wonokerto" role="listitem">
+          <button type="button" class="telemetry-row" data-spring="wonokerto" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Wonokerto</div>
               <div class="telemetry-sub">Desa Wonokerto, Kec. Bandar · 510 mdpl</div>
             </div>
-            <div class="telemetry-value num">4.7 <span>L/s</span></div>
+            <div class="telemetry-value num">4,7 <span>L/s</span></div>
           </button>
         </div>
 
@@ -322,10 +350,10 @@
           <div>
             <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
               <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted-gray);">Tuk Bismo · 940 mdpl</span>
-              <span id="spring-badge" class="status-pill status-ok">Normal · 1.2 NTU</span>
+              <span id="spring-badge" class="status-pill status-ok">Normal · 1,2 NTU</span>
             </div>
             <div class="num" style="font-family: var(--font-regular); font-size: 3.25rem; color: var(--color-evergreen); line-height: 1.1; margin: 10px 0 12px;">
-              <span id="spring-lps">4.8</span> <span style="font-size: 1.2rem; color: var(--color-muted-gray);">L/detik</span>
+              <span id="spring-lps">4,8</span> <span style="font-size: 1.2rem; color: var(--color-muted-gray);">L/detik</span>
             </div>
             <p id="spring-desc" style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.55; margin-bottom: 18px;">
               Mata air utama pengisi 3 tandon gravitasi BUMDes Tirta Bismo. Menyuplai 280 sambungan rumah tangga di RT 01–04.
@@ -333,7 +361,7 @@
             <div id="spring-trend" class="trend-bars" aria-label="Tren debit 7 hari"></div>
           </div>
           <div style="padding-top: 20px; border-top: 1px solid var(--color-border-subtle); display: flex; align-items: center; justify-content: space-between; margin-top: 20px;">
-            <span style="font-size: 0.8125rem; color: var(--color-muted-gray);">Akumulasi 5 Belik: <strong class="num" id="total-lps">21.4</strong> L/s</span>
+            <span style="font-size: 0.8125rem; color: var(--color-muted-gray);">Akumulasi 5 Belik: <strong class="num" id="total-lps">21,4</strong> L/s</span>
             <a href="/app" class="main-navigation-primary-cta" style="font-size: 0.8125rem; padding: 6px 16px;">Buka Dasbor &rarr;</a>
           </div>
         </div>
@@ -361,15 +389,15 @@
          Section 2: Prinsip Transparansi Retribusi 70/30
          ======================================================================== -->
     <section class="content-section" id="retribusi">
-      <h2 class="section-headline">Setiap iuran Rp 15.000 terbelah dua: sebagian untuk pipa, sebagian untuk hutan.</h2>
+      <h2 class="section-headline">Setiap iuran Rp&nbsp;15.000 terbelah dua: sebagian untuk pipa, sebagian untuk hutan.</h2>
       <p class="section-desc">
-        Setiap Rp 15.000 yang dibayarkan warga per bulan langsung terbelah secara otomatis dan transparan ke dalam dua pos terverifikasi.
+        Setiap Rp&nbsp;15.000 yang dibayarkan warga per bulan langsung terbelah secara otomatis dan transparan ke dalam dua pos terverifikasi.
       </p>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
         <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 40px;">
           <div class="num" style="font-size: 3rem; font-family: var(--font-regular); color: var(--color-evergreen); line-height: 1;">70%</div>
-          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp 10.500 / sambungan rumah tangga</div>
+          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp&nbsp;10.500 / sambungan rumah tangga</div>
           <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;">Operasional Jaringan &amp; Pipa BUMDes</h3>
           <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;">
             Memastikan air sampai ke dapur warga dengan lancar, higienis, dan tanpa gangguan pipa pecah berkepanjangan.
@@ -383,13 +411,13 @@
 
         <div style="background: var(--color-evergreen-soft); border: 1px solid var(--color-evergreen); border-radius: var(--radius-md); padding: 40px;">
           <div class="num" style="font-size: 3rem; font-family: var(--font-regular); color: var(--color-evergreen); line-height: 1;">30%</div>
-          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp 4.500 / sambungan rumah tangga</div>
+          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp&nbsp;4.500 / sambungan rumah tangga</div>
           <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;">Dana Sabuk Hijau &amp; Konservasi Hulu</h3>
           <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;">
             Dana abadi konservasi yang dikelola bersama relawan untuk memulihkan resapan air di lereng hulu Batang.
           </p>
           <ul class="ls-checks" style="font-size: 0.875rem; color: var(--color-charcoal);">
-            <li>Pembelian bibit pohon aren &amp; beringin (Rp 25.000/pohon)</li>
+            <li>Pembelian bibit pohon aren &amp; beringin (Rp&nbsp;25.000/pohon)</li>
             <li>Dukungan logistik patroli pemantauan hutan lindung Bismo</li>
             <li>Pembuatan parit rorak penahan erosi di jalur lintasan pipa</li>
           </ul>
@@ -403,21 +431,21 @@
             
             <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-top: 4px;">Hitung aliran dana untuk <span id="calc-kk-label" class="num" style="color: var(--color-evergreen);">280 KK</span> per bulan</h3>
           </div>
-          <div style="font-size: 0.875rem; color: var(--color-muted-gray);">Iuran Rp 15.000 / KK / bulan</div>
+          <div style="font-size: 0.875rem; color: var(--color-muted-gray);">Iuran Rp&nbsp;15.000 / KK / bulan</div>
         </div>
         <input id="calc-kk-slider" class="calc-slider" type="range" min="50" max="1000" step="10" value="280" aria-label="Jumlah sambungan rumah tangga">
         <div class="calc-results">
           <div class="calc-stat">
             <span class="calc-stat-lbl">Total Kas Terkumpul</span>
-            <strong id="calc-total" class="calc-stat-val num">Rp 4.200.000</strong>
+            <strong id="calc-total" class="calc-stat-val num">Rp&nbsp;4.200.000</strong>
           </div>
           <div class="calc-stat">
             <span class="calc-stat-lbl">70% Operasional Pipa BUMDes</span>
-            <strong id="calc-bumdes" class="calc-stat-val num">Rp 2.940.000</strong>
+            <strong id="calc-bumdes" class="calc-stat-val num">Rp&nbsp;2.940.000</strong>
           </div>
           <div class="calc-stat">
             <span class="calc-stat-lbl">30% Kas Konservasi Hulu</span>
-            <strong id="calc-konservasi" class="calc-stat-val num">Rp 1.260.000</strong>
+            <strong id="calc-konservasi" class="calc-stat-val num">Rp&nbsp;1.260.000</strong>
           </div>
           <div class="calc-stat">
             <span class="calc-stat-lbl">Setara Bibit Aren/Beringin</span>
@@ -450,7 +478,7 @@
         <li class="ls-step">
           <span class="ls-step-no num">03</span>
           <h3>Warga membayar</h3>
-          <p>Iuran Rp 15.000 dibayar lewat QRIS atau tunai ke petugas. Struk digital langsung terbit lengkap dengan pembagian 70/30.</p>
+          <p>Iuran Rp&nbsp;15.000 dibayar lewat QRIS atau tunai ke petugas. Struk digital langsung terbit lengkap dengan pembagian 70/30.</p>
         </li>
         <li class="ls-step">
           <span class="ls-step-no num">04</span>
@@ -492,8 +520,8 @@
                 </div>
               </div>
               <div class="sc-gh"><span>Tagihan bulan ini</span></div>
-              <div class="sc-g"><div class="sc-r"><span class="col"><span class="sc-rt">Iuran Air November 2026</span><span class="sc-rs">jatuh tempo 28 Nov</span></span><span class="sc-rv"><span class="sc-amount">Rp 15.000</span><span class="sc-pill warn">Belum lunas</span></span></div></div>
-              <div class="sc-btn">Bayar Rp 15.000</div>
+              <div class="sc-g"><div class="sc-r"><span class="col"><span class="sc-rt">Iuran Air November 2026</span><span class="sc-rs">jatuh tempo 28 Nov</span></span><span class="sc-rv"><span class="sc-amount">Rp&nbsp;15.000</span><span class="sc-pill warn">Belum lunas</span></span></div></div>
+              <div class="sc-btn">Bayar Rp&nbsp;15.000</div>
               <div class="sc-tabbar"><span class="sc-tab on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-9H5a2 2 0 0 1-2-2z"/><circle cx="16" cy="14.5" r="1"/></svg><span>Bayar</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Struk</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span>Lapor</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profil</span></span><i class="sc-home"></i></div>
             </div>
             </div></div>
@@ -517,14 +545,14 @@
                 <hr>
                 <div class="ln"><span>Periode</span><span>November 2026</span></div>
                 <div class="ln"><span>Pemakaian</span><span>12 m³</span></div>
-                <div class="ln"><span>Iuran tetap</span><span>Rp 15.000</span></div>
+                <div class="ln"><span>Iuran tetap</span><span>Rp&nbsp;15.000</span></div>
                 <hr>
-                <div class="ln total"><span>TOTAL</span><span>Rp 15.000</span></div>
+                <div class="ln total"><span>TOTAL</span><span>Rp&nbsp;15.000</span></div>
                 <hr>
                 <div style="font-weight:500;margin-bottom:3px">ALOKASI DANA</div>
                 <div class="sc-split"><i style="width:70%;background:#124734"></i><i style="width:30%;background:#D97706"></i></div>
-                <div class="ln"><span><span style="color:#124734">■</span> Operasional BUMDes 70%</span><span>Rp 10.500</span></div>
-                <div class="ln"><span><span style="color:#D97706">■</span> Kas Konservasi Belik 30%</span><span>Rp 4.500</span></div>
+                <div class="ln"><span><span style="color:#124734">■</span> Operasional BUMDes 70%</span><span>Rp&nbsp;10.500</span></div>
+                <div class="ln"><span><span style="color:#D97706">■</span> Kas Konservasi Belik 30%</span><span>Rp&nbsp;4.500</span></div>
                 <hr>
                 <div class="sc-stamp-row"><div class="sc-stamp">LUNAS ✓</div><div class="sc-verify"><img src="/assets/qr-b.svg" alt="">Verifikasi</div></div>
                 <div class="c" style="margin-top:10px;font-size:10.5px">Terima kasih telah menjaga<br>mata air Tuk Bismo.</div>
@@ -551,7 +579,7 @@
               </div></div>
               <div class="sc-gh"><span>Donasi Anda</span></div>
               <div class="sc-g">
-                <div class="sc-r"><span class="col"><span class="sc-rt">Bibit Beringin × 4</span><span class="sc-rs">Rp 25.000 per bibit</span></span><span class="sc-rv"><span class="sc-amount">Rp 100.000</span></span></div>
+                <div class="sc-r"><span class="col"><span class="sc-rt">Bibit Beringin × 4</span><span class="sc-rs">Rp&nbsp;25.000 per bibit</span></span><span class="sc-rv"><span class="sc-amount">Rp&nbsp;100.000</span></span></div>
                 <div class="sc-r"><span class="col"><span class="sc-rt">Pembayaran</span><span class="sc-rs">QRIS · diterima</span></span><span class="sc-rv"><span class="sc-pill ok">Lunas</span></span></div>
               </div>
               <div class="sc-btn sage">Bagikan sertifikat</div>
@@ -653,7 +681,7 @@
         <ol class="ls-pillars">
           <li>
             <h3>Menanam</h3>
-            <p>Bibit beringin dan aren, Rp 25.000 per bibit. Harga itu sudah termasuk penanaman dan pemantauan berkala.</p>
+            <p>Bibit beringin dan aren, Rp&nbsp;25.000 per bibit. Harga itu sudah termasuk penanaman dan pemantauan berkala.</p>
           </li>
           <li>
             <h3>Menahan erosi</h3>
@@ -665,9 +693,9 @@
           </li>
         </ol>
         <div class="ls-photos">
-          <div class="ls-photo-frame ls-photo-frame--tall"><img src="/images/galeri-hutan.jpg" alt="Hutan lindung di hulu tangkapan air" loading="lazy"></div>
-          <div class="ls-photo-frame"><img src="/images/galeri-lanskap.jpg" alt="Lereng dan lanskap di atas desa" loading="lazy"></div>
-          <div class="ls-photo-frame"><img src="/images/galeri-hulu.jpg" alt="Mata air Tuk Bismo di hulu desa" loading="lazy"></div>
+          <div class="ls-photo-frame ls-photo-frame--tall"><img src="/images/galeri-hutan.webp" alt="Hutan lindung di hulu tangkapan air" width="1200" height="799" loading="lazy" decoding="async"></div>
+          <div class="ls-photo-frame"><img src="/images/galeri-lanskap.webp" alt="Lereng dan lanskap di atas desa" width="1100" height="619" loading="lazy" decoding="async"></div>
+          <div class="ls-photo-frame"><img src="/images/galeri-hulu.webp" alt="Mata air Tuk Bismo di hulu desa" width="1100" height="655" loading="lazy" decoding="async"></div>
         </div>
       </div>
     </section>
@@ -714,7 +742,7 @@
       <div class="ls-faq">
         <details>
           <summary>Berapa iuran yang harus dibayar warga?</summary>
-          <p>Rp 15.000 per sambungan rumah tangga setiap bulan. Dari jumlah itu, Rp 10.500 untuk operasional jaringan dan pipa BUMDes, dan Rp 4.500 untuk kas konservasi hulu.</p>
+          <p>Rp&nbsp;15.000 per sambungan rumah tangga setiap bulan. Dari jumlah itu, Rp&nbsp;10.500 untuk operasional jaringan dan pipa BUMDes, dan Rp&nbsp;4.500 untuk kas konservasi hulu.</p>
         </details>
         <details>
           <summary>Bagaimana kalau saya tidak memakai QRIS?</summary>
@@ -726,7 +754,7 @@
         </details>
         <details>
           <summary>Berapa nilai satu bibit dan kapan sertifikatnya terbit?</summary>
-          <p>Satu bibit beringin atau aren bernilai Rp 25.000, sudah termasuk penanaman dan pemantauan berkala. Sertifikat digital terbit langsung setelah pembayaran QRIS diterima.</p>
+          <p>Satu bibit beringin atau aren bernilai Rp&nbsp;25.000, sudah termasuk penanaman dan pemantauan berkala. Sertifikat digital terbit langsung setelah pembayaran QRIS diterima.</p>
         </details>
         <details>
           <summary>Bagaimana donatur tahu bibitnya tumbuh?</summary>

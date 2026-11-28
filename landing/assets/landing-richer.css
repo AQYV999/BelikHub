@@ -349,3 +349,94 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   transition: transform 0.2s cubic-bezier(0.23, 1, 0.32, 1);
 }
 .ls-skip:focus-visible { transform: none; outline-color: #ffffff; }
+
+/* ==========================================================================
+   Pre-launch pass: structure, phone menu, slider pause, touch targets
+   ========================================================================== */
+
+/* Fixed header: anchors land below it, not under it */
+html { scroll-padding-top: calc(var(--header-height) + 16px); }
+
+/* Tapping controls never waits for a double-tap zoom */
+a, button, summary, input[type="range"] { touch-action: manipulation; }
+
+/* Headings break evenly instead of leaving a lone word */
+h1, h2, h3 { text-wrap: balance; }
+
+/* The one h1 sits in the markup for screen readers and search; the slides carry the visible headline */
+.ls-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Slider dots: 3px bar to look at, 44px to hit */
+.doorway-dot {
+  height: 44px;
+  padding: 20.5px 0;
+  background-clip: content-box;
+  box-sizing: border-box;
+}
+
+/* Slider pause / play */
+.doorway-toggle .ico-play { display: none; }
+.doorway-toggle[data-playing="false"] .ico-pause { display: none; }
+.doorway-toggle[data-playing="false"] .ico-play { display: block; }
+
+/* Phone menu */
+.ls-mobile-menu { display: none; }
+.mobile-navigation-hamburger { min-width: 44px; min-height: 44px; margin-right: -6px; align-items: center; }
+.mobile-navigation-hamburger span { transition: transform 0.2s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)); }
+.mobile-navigation-hamburger.is-open span:first-child { transform: translateY(4px) rotate(45deg); }
+.mobile-navigation-hamburger.is-open span:last-child { transform: translateY(-4px) rotate(-45deg); }
+
+@media (max-width: 860px) {
+  .ls-mobile-menu {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    padding: 8px 20px 20px;
+    background: var(--color-biege);
+    border-bottom: 1px solid var(--color-border);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 0.2s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), transform 0.2s var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), visibility 0.2s;
+  }
+  .ls-mobile-menu.is-open { opacity: 1; visibility: visible; transform: none; }
+  .ls-mobile-menu a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    font-family: var(--font-regular);
+    font-size: 1.0625rem;
+    color: var(--color-black);
+    border-bottom: 1px solid var(--color-border);
+  }
+  .ls-mobile-menu .ls-mobile-menu-cta {
+    margin-top: 16px;
+    justify-content: center;
+    border: 0;
+    border-radius: var(--radius-full);
+    background: var(--color-evergreen);
+    color: #ffffff;
+  }
+  .ls-mobile-menu a:active { background: rgba(18, 71, 52, 0.06); }
+  .ls-mobile-menu .ls-mobile-menu-cta:active { background: var(--color-evergreen); transform: scale(0.98); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ls-mobile-menu, .mobile-navigation-hamburger span { transition: none; transform: none; }
+  .mobile-navigation-hamburger.is-open span:first-child { transform: translateY(4px) rotate(45deg); }
+  .mobile-navigation-hamburger.is-open span:last-child { transform: translateY(-4px) rotate(-45deg); }
+}

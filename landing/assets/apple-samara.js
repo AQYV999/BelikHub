@@ -91,10 +91,19 @@ document.addEventListener('DOMContentLoaded', () => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let autoStopped = reduceMotion;
 
+  // Visible pause/play control: autoplay that lasts longer than 5 seconds needs one
+  const toggleBtn = document.getElementById('doorway-toggle');
+  function syncToggle() {
+    if (!toggleBtn) return;
+    toggleBtn.dataset.playing = autoStopped ? 'false' : 'true';
+    toggleBtn.setAttribute('aria-label', autoStopped ? 'Putar otomatis' : 'Jeda putar otomatis');
+  }
+
   function stopAuto() {
     autoStopped = true;
     if (autoTimer) clearInterval(autoTimer);
     autoTimer = null;
+    syncToggle();
   }
 
   function startAuto() {
@@ -103,6 +112,19 @@ document.addEventListener('DOMContentLoaded', () => {
       updateDoorway(currentSlideIndex + 1);
     }, 6000);
   }
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      if (autoStopped) {
+        autoStopped = false;
+        syncToggle();
+        startAuto();
+      } else {
+        stopAuto();
+      }
+    });
+  }
+  syncToggle();
 
   function pauseAuto() {
     if (autoTimer) clearInterval(autoTimer);
@@ -164,6 +186,32 @@ document.addEventListener('DOMContentLoaded', () => {
       if (curActive) moveIndicator(curActive);
     });
   }
+
+  // ========================================================================
+  // 2b. Phone menu (hamburger). Closes on a link, on Escape and when the window grows past the phone layout.
+  // ========================================================================
+  const menuBtn = document.getElementById('mobile-nav-toggle');
+  const menu = document.getElementById('mobile-menu');
+
+  function setMenu(open) {
+    if (!menuBtn || !menu) return;
+    menu.classList.toggle('is-open', open);
+    menuBtn.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  }
+
+  if (menuBtn && menu) {
+    menuBtn.addEventListener('click', () => setMenu(!menu.classList.contains('is-open')));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.classList.contains('is-open')) {
+        setMenu(false);
+        menuBtn.focus();
+      }
+    });
+    window.matchMedia('(min-width: 861px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+  }
 });
 
 // ==========================================================================
@@ -173,45 +221,48 @@ document.addEventListener('DOMContentLoaded', () => {
   const SPRINGS = {
     bismo: {
       meta: 'Tuk Bismo · 940 mdpl',
-      lps: '4.8',
-      badge: 'Normal · 1.2 NTU',
+      lps: '4,8',
+      badge: 'Normal · 1,2 NTU',
       warn: false,
       desc: 'Mata air utama pengisi 3 tandon gravitasi BUMDes Tirta Bismo. Menyuplai 280 sambungan rumah tangga di RT 01–04.',
       history: [4.6, 4.7, 4.9, 4.8, 4.8, 4.7, 4.8]
     },
     kalisari: {
       meta: 'Tuk Kalisari · 720 mdpl',
-      lps: '6.1',
-      badge: 'Optimal · 0.9 NTU',
+      lps: '6,1',
+      badge: 'Optimal · 0,9 NTU',
       warn: false,
       desc: 'Debit stabil bersumber dari cekungan mata air hutan lindung Kalisari. Kekeruhan sangat rendah memenuhi baku mutu air minum.',
       history: [6.0, 6.1, 6.2, 6.0, 6.1, 6.2, 6.1]
     },
     pandan: {
       meta: 'Tuk Pandansari · 310 mdpl',
-      lps: '3.7',
-      badge: 'Normal · 3.6 NTU',
+      lps: '3,7',
+      badge: 'Normal · 3,6 NTU',
       warn: false,
       desc: 'Melayani area permukiman hilir. Sedimentasi sedikit meningkat saat hujan lebat, filter ijuk rutin dibersihkan relawan.',
       history: [3.9, 3.8, 3.7, 3.6, 3.7, 3.8, 3.7]
     },
     gunung: {
       meta: 'Tuk Gunungsari · 1.020 mdpl',
-      lps: '2.1',
-      badge: 'Waspada · 14.6 NTU',
+      lps: '2,1',
+      badge: 'Waspada · 14,6 NTU',
       warn: true,
-      desc: 'Peringatan otomatis aktif: kekeruhan 14.6 NTU akibat longsor mikro di bibir saluran transmisi 200m di atas bak tangkapan.',
+      desc: 'Peringatan otomatis aktif: kekeruhan 14,6 NTU akibat longsor mikro di bibir saluran transmisi 200m di atas bak tangkapan.',
       history: [3.2, 3.0, 2.8, 2.5, 2.3, 2.2, 2.1]
     },
     wonokerto: {
       meta: 'Tuk Wonokerto · 510 mdpl',
-      lps: '4.7',
-      badge: 'Normal · 1.5 NTU',
+      lps: '4,7',
+      badge: 'Normal · 1,5 NTU',
       warn: false,
       desc: 'Daerah tangkapan air terlindungi vegetasi aren dan bambu. Pasokan air stabil untuk konsumsi dan pertanian organik warga.',
       history: [4.6, 4.6, 4.7, 4.8, 4.7, 4.7, 4.7]
     }
   };
+
+  // Indonesian decimals use a comma ("4,8"); the dot is the thousands separator
+  const fmtDec = (v) => Number(v).toFixed(1).replace('.', ',');
 
   const rows = document.querySelectorAll('[data-spring]');
   const card = document.getElementById('spring-detail-card');
@@ -236,15 +287,19 @@ document.addEventListener('DOMContentLoaded', () => {
       trendEl.innerHTML = s.history.map((val, idx) => {
         const h = Math.max(18, Math.round((val / 7.0) * 100));
         const op = (0.45 + idx * 0.09).toFixed(2);
-        return `<div class="trend-bar-col"><div class="trend-bar-fill" style="height:${h}%;opacity:${op};${s.warn ? 'background:#d97706;' : ''}"></div><span class="trend-bar-val num">${val}</span></div>`;
+        return `<div class="trend-bar-col"><div class="trend-bar-fill" style="height:${h}%;opacity:${op};${s.warn ? 'background:#d97706;' : ''}"></div><span class="trend-bar-val num">${fmtDec(val)}</span></div>`;
       }).join('');
     }
   }
 
   rows.forEach((btn) => {
     btn.addEventListener('click', () => {
-      rows.forEach((r) => r.classList.remove('is-active'));
+      rows.forEach((r) => {
+        r.classList.remove('is-active');
+        r.setAttribute('aria-pressed', 'false');
+      });
       btn.classList.add('is-active');
+      btn.setAttribute('aria-pressed', 'true');
       renderSpring(btn.getAttribute('data-spring'));
     });
   });
@@ -259,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const konsEl = document.getElementById('calc-konservasi');
   const treesEl = document.getElementById('calc-trees');
 
-  const fmtRp = (n) => 'Rp ' + n.toLocaleString('id-ID');
+  const fmtRp = (n) => 'Rp ' + n.toLocaleString('id-ID');
 
   function updateCalc() {
     if (!slider) return;
