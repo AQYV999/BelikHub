@@ -14,11 +14,21 @@ The site on https://deploytovercel-nine.vercel.app is assembled from:
 - Landing CSS and JS get `?v=<content hash>` in the deployed HTML. Files under `/assets` are cached for a year as `immutable`, so a changed file must have a new URL.
 - The assemble step stops if a page references a local file that is not in the folder.
 
+## Structure
+
+A hero and four scenes, each one headline, one short line and one strong visual (see `DESIGN.md`):
+
+1. Hero: a drawn picture of a spring, the village and the fee returning upstream.
+2. `#innovation`: the eight-step loop as a ring diagram, then the 70/30 fee (loop video and calculator).
+3. `#journey` (How it works): the interactive water journey, then the five springs (elevation chart, telemetry, flow video).
+4. `#proof`: four evidence lanes, test counts, app screens, five roles, roadmap; limits and the comparison table sit in closed `<details>`.
+5. `#impact`: green belt, beneficiaries, indicators, mission, FAQ. References are in the footer.
+
+`assets/showcase.css` and `assets/showcase.js` hold this layer (loaded last). The older stylesheets still style the parts kept from earlier versions (journey, telemetry, calculator, phones, video).
+
 ## Photographs
 
-`images/src/*.jpg` are the originals and are never deployed. The page uses `images/*.webp`, produced by
-`scripts/optimize-landing-images.cjs` (needs `sharp`: `npm i --no-save sharp`). Every `<img>` carries `width` and `height`;
-the first hero slide is the only eager one (`fetchpriority="high"`), the rest load lazily.
+None. The three stock landscapes that used to be here (`images/galeri-*.webp`, originals in `images/src/`) were captioned as Tuk Bismo and Batang but are generic stock, so the page no longer uses them. Put real photographs of the springs and of field work here (with `scripts/optimize-landing-images.cjs`) before showing any photograph as the place.
 
 ## Languages (English default, Indonesian on request)
 
@@ -32,7 +42,7 @@ the first hero slide is the only eager one (`fetchpriority="high"`), the rest lo
 
 Four kinds of statement are kept apart (see `#validation`): built and checked, design targets, simulated (sample data), pending validation.
 Nothing here says the water is safe to drink, that upstream work raises spring discharge, or that BelikHub is the first of its kind.
-Numbers in the text (87 backend tests, 31 mobile tests) were run on 29 November 2026; re-run `npm run test:backend` and `cd mobile && npm test` before changing them.
+Numbers in the text (87 backend tests, 31 mobile tests) were run on 30 November 2026; re-run `npm run test:backend` and `cd mobile && npm test` before changing them.
 
 ## Videos
 

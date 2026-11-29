@@ -4,23 +4,20 @@ Decisions locked while running the ui-ux-pro-max, taste-skill, impeccable and Em
 Source of truth for the look is the CSS in `assets/`; this file records the rules behind it.
 
 ## Identity
-- Warm beige page (`--color-biege` #fdfdf7), evergreen #124734 as the one brand colour, amber #b45309 only for a warning state (text) and #d97706 for fills.
-- Type: Regola (light, book, regular, medium), self-hosted. Display max 6rem, tracking no tighter than -0.04em, body measure 65 to 75ch.
-- Topographic contours (`contours.svg`, `contours-dark.svg`) are the only texture; they come from the subject (springs on a slope).
-- Not used: the blue/navy palette and Libre Bodoni the search suggested, purple or pink gradients, glass as decoration.
+- Deep forest teal #0e4a43 (`--color-evergreen`), water green #2c9e8a, soft mint #d6ece3, warm off-white #f8f5ee. Amber (#f0b35a on dark, #b45309 as text) only for "watch" and for money returning upstream.
+- Type: Regola. Display text is the light cut, large, tracking about -0.04em; body text is the book cut.
+- The visuals are drawn from the subject: contours, the hero scene, the loop ring, the journey map, the elevation chart, two videos rendered from code. No stock imagery, no glass, no decorative cards.
 
 ## Structure
-- Rhythm of full-bleed bands: dark statement band, soft bands for the elevation profile and app screens, dark access band, dark closing band, deeper footer.
-- No kicker or eyebrow above headings. Headings carry their own weight.
-- Roles are a ruled list, not a grid of equal cards. No caption under any image or phone screen.
-- Facts come from the product only (5 springs, Rp 15.000, 70/30, Rp 25.000). No invented statistics, quotes or customers. The FAQ says the app is a demo with sample data.
+- Hero plus four scenes: innovation, how it works, proof, impact and team. One headline and a short line per scene, then the visual.
+- Rhythm: off-white, mint, forest (proof), off-white, forest (closing). Detail that is not the point (limits, the comparison table, references, FAQ) sits in closed disclosures.
+- Facts come from the product only (5 springs, Rp 15.000, 70/30, Rp 25.000, 87 and 31 tests). No invented statistics, quotes or customers. Built, target, simulated and pending stay apart in `#proof`.
 
 ## Motion
-- Hero enters once on load. Two moments inside their own sections: step rules draw, slope line draws. Nothing else moves because the page scrolled.
+- The hero draws itself once (spring, water, the fee returning upstream). The loop ring draws once when it arrives, the slope line draws once, blocks rise softly as they enter. Nothing loops except the two labelled videos and the water on the journey map.
 - Ease-out curve `cubic-bezier(0.23, 1, 0.32, 1)`, no ease-in, no `transition: all`.
 - Hover effects only under `(hover: hover) and (pointer: fine)`; pressable controls scale to 0.97 on `:active`.
-- Reduced motion: fade instead of move; the hero slider stops autoplaying and stops for good once the visitor steers it.
+- Reduced motion: fade instead of move; the hero and blocks are simply there, and the loop line is drawn.
 
 ## Known, accepted
 - Detector flags `cramped-padding` on the phone windows (they clip a picture of a screen) and `cream-palette` (the beige is the brand).
-- Slide captions sit on a dark translucent pill; the detector cannot composite that over the photo.
