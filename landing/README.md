@@ -20,6 +20,20 @@ The site on https://deploytovercel-nine.vercel.app is assembled from:
 `scripts/optimize-landing-images.cjs` (needs `sharp`: `npm i --no-save sharp`). Every `<img>` carries `width` and `height`;
 the first hero slide is the only eager one (`fetchpriority="high"`), the rest load lazily.
 
+## Languages (English default, Indonesian on request)
+
+- English is the text written in `index.html`. Every translatable element carries `data-i18n="key"` (its inner HTML) or `data-i18n-attr="attr:key;..."` (alt, aria-label, meta content).
+- Indonesian is one file, `assets/i18n-id.js` (`window.BH_ID`), keyed by the same names. Text the scripts write at run time (spring details, calculator, button labels) is in the `DYN` table at the top of `assets/i18n.js`, both languages.
+- `assets/i18n.js` is the switcher: EN | ID in the header and the phone menu, `?lang=id` deep link, choice kept in `localStorage`, text rewritten in place so the scroll position and navigation survive. Scripts re-render their own text on the `bh:lang` event.
+- Add or change text: edit the English in `index.html`, add the same key to `i18n-id.js`, then run `node scripts/i18n-check.cjs`. `assemble-nine.sh` runs it first and stops on any missing key.
+- The phone mock-ups in `#tampilan` are screenshots of the Indonesian-only app and are deliberately not translated.
+
+## Claims policy for this page
+
+Four kinds of statement are kept apart (see `#validation`): built and checked, design targets, simulated (sample data), pending validation.
+Nothing here says the water is safe to drink, that upstream work raises spring discharge, or that BelikHub is the first of its kind.
+Numbers in the text (87 backend tests, 31 mobile tests) were run on 29 November 2026; re-run `npm run test:backend` and `cd mobile && npm test` before changing them.
+
 ## Videos
 
 `videos/` holds two short loops (MP4, WebM and a WebP poster each) used in the `#gerak` section: water flowing from the five springs

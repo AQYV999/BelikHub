@@ -1,3 +1,6 @@
+// Text the scripts write comes from i18n.js (window.BH), so it follows the language switch.
+const T = (key, vars) => (window.BH ? window.BH.t(key, vars) : key);
+
 document.addEventListener('DOMContentLoaded', () => {
   // ========================================================================
   // 1. Apple / Samara Doorway Horizontal Slider
@@ -96,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function syncToggle() {
     if (!toggleBtn) return;
     toggleBtn.dataset.playing = autoStopped ? 'false' : 'true';
-    toggleBtn.setAttribute('aria-label', autoStopped ? 'Putar otomatis' : 'Jeda putar otomatis');
+    toggleBtn.setAttribute('aria-label', T(autoStopped ? 'js.slider.play' : 'js.slider.pause'));
   }
 
   function stopAuto() {
@@ -125,6 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
   syncToggle();
+  window.addEventListener('bh:lang', syncToggle);
 
   function pauseAuto() {
     if (autoTimer) clearInterval(autoTimer);
@@ -198,7 +202,7 @@ document.addEventListener('DOMContentLoaded', () => {
     menu.classList.toggle('is-open', open);
     menuBtn.classList.toggle('is-open', open);
     menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+    menuBtn.setAttribute('aria-label', T(open ? 'js.menu.close' : 'js.menu.open'));
   }
 
   if (menuBtn && menu) {
@@ -210,7 +214,8 @@ document.addEventListener('DOMContentLoaded', () => {
         menuBtn.focus();
       }
     });
-    window.matchMedia('(min-width: 861px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+    window.matchMedia('(min-width: 1101px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+    window.addEventListener('bh:lang', () => setMenu(menu.classList.contains('is-open')));
   }
 });
 
@@ -218,78 +223,47 @@ document.addEventListener('DOMContentLoaded', () => {
 // 3. Interactive Telemetry Detail & 70/30 Retribution Calculator
 // ==========================================================================
 document.addEventListener('DOMContentLoaded', () => {
+  // Sample values only (see the "Sample data" label on the page). Text comes from i18n.js, numbers are formatted per language.
   const SPRINGS = {
-    bismo: {
-      meta: 'Tuk Bismo · 940 mdpl',
-      lps: '4,8',
-      badge: 'Normal · 1,2 NTU',
-      warn: false,
-      desc: 'Mata air utama pengisi 3 tandon gravitasi BUMDes Tirta Bismo. Menyuplai 280 sambungan rumah tangga di RT 01–04.',
-      history: [4.6, 4.7, 4.9, 4.8, 4.8, 4.7, 4.8]
-    },
-    kalisari: {
-      meta: 'Tuk Kalisari · 720 mdpl',
-      lps: '6,1',
-      badge: 'Optimal · 0,9 NTU',
-      warn: false,
-      desc: 'Debit stabil bersumber dari cekungan mata air hutan lindung Kalisari. Kekeruhan sangat rendah memenuhi baku mutu air minum.',
-      history: [6.0, 6.1, 6.2, 6.0, 6.1, 6.2, 6.1]
-    },
-    pandan: {
-      meta: 'Tuk Pandansari · 310 mdpl',
-      lps: '3,7',
-      badge: 'Normal · 3,6 NTU',
-      warn: false,
-      desc: 'Melayani area permukiman hilir. Sedimentasi sedikit meningkat saat hujan lebat, filter ijuk rutin dibersihkan relawan.',
-      history: [3.9, 3.8, 3.7, 3.6, 3.7, 3.8, 3.7]
-    },
-    gunung: {
-      meta: 'Tuk Gunungsari · 1.020 mdpl',
-      lps: '2,1',
-      badge: 'Waspada · 14,6 NTU',
-      warn: true,
-      desc: 'Peringatan otomatis aktif: kekeruhan 14,6 NTU akibat longsor mikro di bibir saluran transmisi 200m di atas bak tangkapan.',
-      history: [3.2, 3.0, 2.8, 2.5, 2.3, 2.2, 2.1]
-    },
-    wonokerto: {
-      meta: 'Tuk Wonokerto · 510 mdpl',
-      lps: '4,7',
-      badge: 'Normal · 1,5 NTU',
-      warn: false,
-      desc: 'Daerah tangkapan air terlindungi vegetasi aren dan bambu. Pasokan air stabil untuk konsumsi dan pertanian organik warga.',
-      history: [4.6, 4.6, 4.7, 4.8, 4.7, 4.7, 4.7]
-    }
+    bismo:     { name: 'Tuk Bismo',      alt: 940,  lps: 4.8, ntu: 1.2,  state: 'normal',  warn: false, history: [4.6, 4.7, 4.9, 4.8, 4.8, 4.7, 4.8] },
+    kalisari:  { name: 'Tuk Kalisari',   alt: 720,  lps: 6.1, ntu: 0.9,  state: 'optimal', warn: false, history: [6.0, 6.1, 6.2, 6.0, 6.1, 6.2, 6.1] },
+    pandan:    { name: 'Tuk Pandansari', alt: 310,  lps: 3.7, ntu: 3.6,  state: 'normal',  warn: false, history: [3.9, 3.8, 3.7, 3.6, 3.7, 3.8, 3.7] },
+    gunung:    { name: 'Tuk Gunungsari', alt: 1020, lps: 2.1, ntu: 14.6, state: 'watch',   warn: true,  history: [3.2, 3.0, 2.8, 2.5, 2.3, 2.2, 2.1] },
+    wonokerto: { name: 'Tuk Wonokerto',  alt: 510,  lps: 4.7, ntu: 1.5,  state: 'normal',  warn: false, history: [4.6, 4.6, 4.7, 4.8, 4.7, 4.7, 4.7] }
   };
-
-  // Indonesian decimals use a comma ("4,8"); the dot is the thousands separator
-  const fmtDec = (v) => Number(v).toFixed(1).replace('.', ',');
+  const NUM = (v, d) => (window.BH ? window.BH.num(v, d) : String(v));
+  const RP = (n) => (window.BH ? window.BH.rp(n) : 'Rp ' + n);
 
   const rows = document.querySelectorAll('[data-spring]');
   const card = document.getElementById('spring-detail-card');
+  let currentSpring = 'bismo';
 
   function renderSpring(id) {
     const s = SPRINGS[id];
     if (!s || !card) return;
+    currentSpring = id;
     const metaEl = card.querySelector('span');
     const badgeEl = document.getElementById('spring-badge');
     const lpsEl = document.getElementById('spring-lps');
     const descEl = document.getElementById('spring-desc');
     const trendEl = document.getElementById('spring-trend');
 
-    if (metaEl) metaEl.textContent = s.meta;
+    if (metaEl) metaEl.textContent = T('js.spring.meta', { name: s.name, alt: NUM(s.alt) });
     if (badgeEl) {
-      badgeEl.textContent = s.badge;
+      badgeEl.textContent = T('js.state.' + s.state) + ' · ' + NUM(s.ntu, 1) + ' NTU';
       badgeEl.className = 'status-pill ' + (s.warn ? 'status-warn' : 'status-ok');
     }
-    if (lpsEl) lpsEl.textContent = s.lps;
-    if (descEl) descEl.textContent = s.desc;
+    if (lpsEl) lpsEl.textContent = NUM(s.lps, 1);
+    if (descEl) descEl.textContent = T('js.spring.' + id + '.desc');
     if (trendEl) {
       trendEl.innerHTML = s.history.map((val, idx) => {
         const h = Math.max(18, Math.round((val / 7.0) * 100));
         const op = (0.45 + idx * 0.09).toFixed(2);
-        return `<div class="trend-bar-col"><div class="trend-bar-fill" style="height:${h}%;opacity:${op};${s.warn ? 'background:#d97706;' : ''}"></div><span class="trend-bar-val num">${fmtDec(val)}</span></div>`;
+        return `<div class="trend-bar-col"><div class="trend-bar-fill" style="height:${h}%;opacity:${op};${s.warn ? 'background:#d97706;' : ''}"></div><span class="trend-bar-val num">${NUM(val, 1)}</span></div>`;
       }).join('');
     }
+    const totalEl = document.getElementById('total-lps');
+    if (totalEl) totalEl.textContent = NUM(Object.values(SPRINGS).reduce((a, x) => a + x.lps, 0), 1);
   }
 
   rows.forEach((btn) => {
@@ -304,8 +278,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  renderSpring('bismo');
-
   // 70/30 Retribution Impact Calculator
   const slider = document.getElementById('calc-kk-slider');
   const kkLabel = document.getElementById('calc-kk-label');
@@ -313,8 +285,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const bumdesEl = document.getElementById('calc-bumdes');
   const konsEl = document.getElementById('calc-konservasi');
   const treesEl = document.getElementById('calc-trees');
-
-  const fmtRp = (n) => 'Rp ' + n.toLocaleString('id-ID');
 
   function updateCalc() {
     if (!slider) return;
@@ -324,15 +294,16 @@ document.addEventListener('DOMContentLoaded', () => {
     const kons = total - bumdes;
     const trees = Math.floor(kons / 25000);
 
-    if (kkLabel) kkLabel.textContent = `${kk} KK`;
-    if (totalEl) totalEl.textContent = fmtRp(total);
-    if (bumdesEl) bumdesEl.textContent = fmtRp(bumdes);
-    if (konsEl) konsEl.textContent = fmtRp(kons);
-    if (treesEl) treesEl.textContent = `${trees} pohon / bln`;
+    if (kkLabel) kkLabel.textContent = T('js.calc.hh', { n: NUM(kk) });
+    if (totalEl) totalEl.textContent = RP(total);
+    if (bumdesEl) bumdesEl.textContent = RP(bumdes);
+    if (konsEl) konsEl.textContent = RP(kons);
+    if (treesEl) treesEl.textContent = T('js.calc.trees', { n: NUM(trees) });
   }
 
-  if (slider) {
-    slider.addEventListener('input', updateCalc);
-    updateCalc();
-  }
+  if (slider) slider.addEventListener('input', updateCalc);
+
+  renderSpring(currentSpring);
+  updateCalc();
+  window.addEventListener('bh:lang', () => { renderSpring(currentSpring); updateCalc(); });
 });

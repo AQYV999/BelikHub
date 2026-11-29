@@ -32,13 +32,14 @@
     var button = box.querySelector('.ls-video-toggle');
     if (!video || !button) return;
 
-    var label = button.getAttribute('data-label') || 'animasi';
+    var which = button.getAttribute('data-video') || 'flow';
+    var T = function (k) { return window.BH ? window.BH.t(k) : k; };
     var userPaused = reduce;
     var inView = !canObserve;
 
     function sync() {
       button.setAttribute('data-playing', userPaused ? 'false' : 'true');
-      button.setAttribute('aria-label', (userPaused ? 'Putar animasi ' : 'Jeda animasi ') + label);
+      button.setAttribute('aria-label', T('js.video.' + which + (userPaused ? '.play' : '.pause')));
     }
     function apply() {
       if (inView && !userPaused) {
@@ -62,6 +63,7 @@
       }, { threshold: 0.25 }).observe(box);
     }
 
+    window.addEventListener('bh:lang', sync);
     sync();
     apply();
   });

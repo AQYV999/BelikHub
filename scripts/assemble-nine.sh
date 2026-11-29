@@ -11,7 +11,9 @@
 #   - landing CSS/JS get a content hash in the URL (?v=...), so the one-year immutable cache can never serve a stale file
 #   - /app/_expo and /board/vendor are cached for a year (their file names already carry the version)
 #   - unknown paths return the real 404.html instead of the landing page with status 200
+#   - the translation check (scripts/i18n-check.cjs) runs first
 set -euo pipefail
+node scripts/i18n-check.cjs   # every key in index.html needs an Indonesian string; stops here if not
 OUT="${1:-.nine-dist}"
 rm -rf "$OUT" && mkdir -p "$OUT/images"
 cp -r landing/index.html landing/404.html landing/robots.txt landing/assets landing/board "$OUT"/

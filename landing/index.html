@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BelikHub — Konservasi Mata Air &amp; Tata Kelola Retribusi Batang</title>
-  <meta name="description" content="Platform integrasi pemantauan debit 5 mata air Batang, transparansi retribusi iuran BUMDes Rp 15.000/bulan, dan aksi sabuk hijau hulu bersama relawan dan PDAM Batang.">
+  <title data-i18n="meta.belikhub-accountable-spring-care">BelikHub: Accountable Spring Care for Village Water in Batang</title>
+  <meta name="description" content="A demonstrator that links spring-condition records, village water-fee accounting (BUMDes Rp 15,000/month) and green-belt action in Batang, with the data shown as clearly labelled sample data." data-i18n-attr="content:meta.a-demonstrator-that-links">
   <meta name="theme-color" content="#124734">
 
   <!-- OpenGraph Metadata -->
-  <meta property="og:title" content="BelikHub — Dari Hulu Sampai ke Keran Desa">
-  <meta property="og:description" content="Pemantauan debit mata air, transparansi iuran BUMDes 70/30, dan aksi sabuk hijau Kabupaten Batang.">
+  <meta property="og:title" content="BelikHub: Accountable Spring Care, From Upstream to the Village Tap" data-i18n-attr="content:meta.belikhub-accountable-spring-care-2">
+  <meta property="og:description" content="Spring monitoring, a transparent 70/30 BUMDes water fee and green-belt action for Kabupaten Batang. Demonstrator with sample data." data-i18n-attr="content:meta.spring-monitoring-a-transparent">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://deploytovercel-nine.vercel.app/">
   <meta property="og:site_name" content="BelikHub">
@@ -20,6 +20,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://deploytovercel-nine.vercel.app/share.jpg">
   <link rel="canonical" href="https://deploytovercel-nine.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://deploytovercel-nine.vercel.app/">
+  <link rel="alternate" hreflang="id" href="https://deploytovercel-nine.vercel.app/?lang=id">
+  <link rel="alternate" hreflang="x-default" href="https://deploytovercel-nine.vercel.app/">
   <meta name="color-scheme" content="light">
 
   <!-- Favicon -->
@@ -36,12 +39,12 @@
   <link rel="stylesheet" href="/assets/landing-motion.css">
 </head>
 <body class="page-standard">
-  <a class="ls-skip" href="#showcase">Langsung ke isi</a>
+  <a class="ls-skip" href="#showcase" data-i18n="page.skip-to-content">Skip to content</a>
 
   <!-- ========================================================================
        Apple / Samara Frosted-Glass Main Navigation Bar & Mega Panel
        ======================================================================== -->
-  <nav class="main-navigation" id="main-navigation" aria-label="Menu Utama">
+  <nav class="main-navigation" id="main-navigation" aria-label="Main menu" data-i18n-attr="aria-label:main-navigation.main-menu">
     
     <!-- Mega Dropdown Panel -->
     <div class="main-navigation-panel mobile-hidden" id="nav-dropdown-panel" aria-hidden="true">
@@ -51,34 +54,34 @@
         <div class="main-navigation-panel-inner">
           <a class="main-navigation-panel-blurb" href="#mata-air">
             <div class="main-navigation-panel-media">
-              <img src="/images/galeri-hulu.webp" alt="Tuk Bismo Hulu Batang" width="1100" height="655" loading="lazy" decoding="async">
+              <img src="/images/galeri-hulu.webp" alt="Tuk Bismo spring in the upper catchment, Batang" width="1100" height="655" loading="lazy" decoding="async" data-i18n-attr="alt:nav.tuk-bismo-spring-in">
             </div>
-            <h2><span class="type-alt">5 Mata Air</span> Batang</h2>
-            <p>Pemantauan telemetri debit &amp; kekeruhan<br> hulu lereng pegunungan secara terbuka.</p>
-            <span class="main-navigation-panel-blurb-link">Lihat Telemetri &rarr;</span>
+            <h2 data-i18n="nav.5-springs-in-batang"><span class="type-alt">5 Springs</span> in Batang</h2>
+            <p data-i18n="nav.open-telemetry-of-discharge">Open telemetry of discharge and turbidity<br> in the upland catchment (sample data).</p>
+            <span class="main-navigation-panel-blurb-link" data-i18n="nav.see-the-telemetry">See the telemetry →</span>
           </a>
 
           <div class="main-navigation-panel-main-column">
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Mata Air Utama</p>
-              <a href="#mata-air">Tuk Bismo (Desa Bismo) · 4,8 L/s</a>
-              <a href="#mata-air">Tuk Kalisari (Desa Kalisari) · 6,1 L/s</a>
-              <a href="#mata-air">Tuk Pandansari · 3,7 L/s</a>
-              <a href="#mata-air">Tuk Gunungsari · 2,1 L/s (Waspada)</a>
-              <a href="#mata-air">Tuk Wonokerto · 4,7 L/s</a>
+              <p class="panel-list-title" data-i18n="nav.main-springs">Main springs</p>
+              <a href="#mata-air" data-i18n="nav.spring-bismo">Tuk Bismo (Bismo village) · 4.8 L/s</a>
+              <a href="#mata-air" data-i18n="nav.spring-kalisari">Tuk Kalisari (Kalisari village) · 6.1 L/s</a>
+              <a href="#mata-air" data-i18n="nav.tuk-pandansari-3-7">Tuk Pandansari · 3.7 L/s</a>
+              <a href="#mata-air" data-i18n="nav.tuk-gunungsari-2-1">Tuk Gunungsari · 2.1 L/s (turbidity watch)</a>
+              <a href="#mata-air" data-i18n="nav.tuk-wonokerto-4-7">Tuk Wonokerto · 4.7 L/s</a>
             </div>
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Parameter IoT</p>
-              <a href="#mata-air">Debit Air (L/detik)</a>
-              <a href="#mata-air">Indeks Kekeruhan (NTU)</a>
-              <a href="#mata-air">Kapasitas Tandon Gravitasi</a>
-              <a href="#mata-air">Sensor Bertenaga Surya</a>
+              <p class="panel-list-title" data-i18n="nav.planned-sensor-readings">Planned sensor readings</p>
+              <a href="#mata-air" data-i18n="nav.discharge-l-s">Discharge (L/s)</a>
+              <a href="#mata-air" data-i18n="nav.turbidity-ntu">Turbidity (NTU)</a>
+              <a href="#mata-air" data-i18n="nav.gravity-tank-capacity">Gravity tank capacity</a>
+              <a href="#mata-air" data-i18n="nav.solar-powered-node-design">Solar-powered node (design)</a>
             </div>
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Integrasi</p>
-              <a href="#mata-air">PDAM Kabupaten Batang</a>
-              <a href="#mata-air">BUMDes Tirta Bismo</a>
-              <a href="#mata-air">Komunitas Relawan Belik</a>
+              <p class="panel-list-title" data-i18n="nav.roles-in-the-design">Roles in the design</p>
+              <a href="#mata-air" data-i18n="nav.pdam-batang-validating-role">PDAM Batang (validating role)</a>
+              <a href="#mata-air" data-i18n="nav.village-enterprise-bumdes-sample">Village enterprise, BUMDes (sample: Tirta Bismo)</a>
+              <a href="#mata-air" data-i18n="nav.volunteer-community">Volunteer community</a>
             </div>
           </div>
         </div>
@@ -89,29 +92,29 @@
         <div class="main-navigation-panel-inner">
           <a class="main-navigation-panel-blurb" href="#retribusi">
             <div class="main-navigation-panel-media">
-              <img src="/images/galeri-lanskap.webp" alt="Transparansi Kas Retribusi" width="1100" height="619" loading="lazy" decoding="async">
+              <img src="/images/galeri-lanskap.webp" alt="A landscape standing for the transparent fee ledger" width="1100" height="619" loading="lazy" decoding="async" data-i18n-attr="alt:nav.a-landscape-standing-for">
             </div>
-            <h2><span class="type-alt">Model Retribusi</span> 70/30</h2>
-            <p>Iuran Rp&nbsp;15.000 terbagi akuntabel<br> untuk perbaikan pipa &amp; sabuk hijau.</p>
-            <span class="main-navigation-panel-blurb-link">Pelajari Alokasi &rarr;</span>
+            <h2 data-i18n="nav.fee-model-70-30"><span class="type-alt">Fee Model</span> 70/30</h2>
+            <p data-i18n="nav.a-rp-15-000">A Rp&nbsp;15,000 fee, split in the open<br> between the pipes and the green belt.</p>
+            <span class="main-navigation-panel-blurb-link" data-i18n="nav.see-the-allocation">See the allocation →</span>
           </a>
 
           <div class="main-navigation-panel-main-column">
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Pos Alokasi</p>
-              <a href="#retribusi">70% (Rp&nbsp;10.500) Operasional &amp; Pipa</a>
-              <a href="#retribusi">30% (Rp&nbsp;4.500) Kas Konservasi Hulu</a>
+              <p class="panel-list-title" data-i18n="nav.allocation">Allocation</p>
+              <a href="#retribusi" data-i18n="nav.70-rp-10-500">70% (Rp&nbsp;10,500) Operations &amp; pipes</a>
+              <a href="#retribusi" data-i18n="nav.30-rp-4-500">30% (Rp&nbsp;4,500) Upland conservation fund</a>
             </div>
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Metode Pembayaran</p>
-              <a href="/app">QRIS Dinamis 15 Menit</a>
-              <a href="/app">Pencatatan Kasir Tunai BUMDes</a>
-              <a href="/app">Struk Digital Cetak Termal</a>
+              <p class="panel-list-title" data-i18n="nav.payment-methods">Payment methods</p>
+              <a href="/app" data-i18n="nav.dynamic-qris-15-minute">Dynamic QRIS, 15-minute validity</a>
+              <a href="/app" data-i18n="nav.bumdes-cash-desk-records">BUMDes cash desk records</a>
+              <a href="/app" data-i18n="nav.digital-receipt-thermal-print">Digital receipt, thermal print</a>
             </div>
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Dampak</p>
-              <a href="#dampak">Respon Bocor &lt; 24 Jam</a>
-              <a href="#dampak">Target 2.400 Bibit Aren</a>
+              <p class="panel-list-title" data-i18n="nav.impact">Impact</p>
+              <a href="#dampak" data-i18n="nav.leak-response-target-24">Leak response target: 24 h</a>
+              <a href="#dampak" data-i18n="nav.target-2-400-palm">Target: 2,400 palm seedlings</a>
             </div>
           </div>
         </div>
@@ -122,30 +125,30 @@
         <div class="main-navigation-panel-inner">
           <a class="main-navigation-panel-blurb" href="#peran">
             <div class="main-navigation-panel-media">
-              <img src="/images/galeri-hutan.webp" alt="5 Peran Komunitas Batang" width="1200" height="799" loading="lazy" decoding="async">
+              <img src="/images/galeri-hutan.webp" alt="Forest and hills standing for the 5 community roles in Batang" width="1200" height="799" loading="lazy" decoding="async" data-i18n-attr="alt:nav.forest-and-hills-standing">
             </div>
-            <h2><span class="type-alt">5 Peran</span> Terintegrasi</h2>
-            <p>Satu platform desa, setiap aktor<br> masuk sesuai tugas dan wewenangnya.</p>
-            <span class="main-navigation-panel-blurb-link">Lihat Alur Kerja &rarr;</span>
+            <h2 data-i18n="nav.5-roles-in-one"><span class="type-alt">5 Roles</span> in one system</h2>
+            <p data-i18n="nav.one-village-platform-each">One village platform, each actor<br> enters with the duties and authority they hold.</p>
+            <span class="main-navigation-panel-blurb-link" data-i18n="nav.see-the-workflow">See the workflow →</span>
           </a>
 
           <div class="main-navigation-panel-main-column">
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Aktor Desa</p>
-              <a href="/app">Warga (Kartu Air &amp; Lapor Pipa)</a>
-              <a href="/app">Pengelola BUMDes (Meteran &amp; Kas)</a>
-              <a href="/app">Relawan (Patroli Geofence)</a>
+              <p class="panel-list-title" data-i18n="nav.village-actors">Village actors</p>
+              <a href="/app" data-i18n="nav.resident-water-card-pipe">Resident (water card &amp; pipe reports)</a>
+              <a href="/app" data-i18n="nav.bumdes-manager-meters-cash">BUMDes manager (meters &amp; cash)</a>
+              <a href="/app" data-i18n="nav.volunteer-geofenced-patrol">Volunteer (geofenced patrol)</a>
             </div>
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Aktor Luar &amp; Regulator</p>
-              <a href="/app">Donatur Hijau (Adopsi Bibit)</a>
-              <a href="/app">Admin PDAM (Audit &amp; Agregat)</a>
+              <p class="panel-list-title" data-i18n="nav.external-actors-regulator">External actors &amp; regulator</p>
+              <a href="/app" data-i18n="nav.green-donor-seedling-adoption">Green donor (seedling adoption)</a>
+              <a href="/app" data-i18n="nav.pdam-admin-audit-aggregates">PDAM admin (audit &amp; aggregates)</a>
             </div>
             <div class="main-navigation-panel-list">
-              <p class="panel-list-title">Autentikasi</p>
-              <a href="/app">WhatsApp OTP Warga</a>
-              <a href="/app">PIN 6-Digit Petugas</a>
-              <a href="/app">NIP 2FA Petugas PDAM</a>
+              <p class="panel-list-title" data-i18n="nav.sign-in">Sign-in</p>
+              <a href="/app" data-i18n="nav.whatsapp-otp-for-residents">WhatsApp OTP for residents</a>
+              <a href="/app" data-i18n="nav.6-digit-pin-for">6-digit PIN for officers</a>
+              <a href="/app" data-i18n="nav.staff-id-2fa-for">Staff ID + 2FA for PDAM</a>
             </div>
           </div>
         </div>
@@ -156,7 +159,7 @@
     <!-- Navigation Header Bar -->
     <div class="main-navigation-bar">
       <!-- Left: Logo -->
-      <a class="main-navigation-brand" href="/" aria-label="BelikHub Beranda">
+      <a class="main-navigation-brand" href="/" aria-label="BelikHub home" data-i18n-attr="aria-label:main-navigation.belikhub-home">
         <div class="main-navigation-brand-badge" aria-hidden="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
@@ -168,18 +171,19 @@
       <!-- Center: Menu Pills -->
       <div class="main-navigation-menu mobile-hidden">
         <div class="main-navigation-menu-indicator" id="nav-indicator" aria-hidden="true"></div>
-        <a class="main-navigation-menu-link active" href="#showcase" data-nav-target="panel-mata-air">Mata Air</a>
-        <a class="main-navigation-menu-link" href="#retribusi" data-nav-target="panel-retribusi">Retribusi 70/30</a>
-        <a class="main-navigation-menu-link" href="#peran" data-nav-target="panel-peran">5 Peran</a>
-        <a class="main-navigation-menu-link" href="#dampak">Dampak</a>
+        <a class="main-navigation-menu-link active" href="#problem" data-i18n="nav.problem">Problem</a>
+        <a class="main-navigation-menu-link" href="#journey" data-nav-target="panel-mata-air" data-i18n="nav.how">How it works</a>
+        <a class="main-navigation-menu-link" href="#retribusi" data-nav-target="panel-retribusi" data-i18n="main-navigation.70-30-fee">70/30 fee</a>
+        <a class="main-navigation-menu-link" href="#peran" data-nav-target="panel-peran" data-i18n="main-navigation.5-roles">5 roles</a>
+        <a class="main-navigation-menu-link" href="#validation" data-i18n="nav.validation">Validation</a>
+        <a class="main-navigation-menu-link" href="#impact" data-i18n="nav.impact">Impact</a>
       </div>
 
       <!-- Right: Action CTA -->
       <div class="main-navigation-actions">
-        <a class="main-navigation-primary-cta" href="/app">
-          Buka Mobile App &rarr;
-        </a>
-        <button class="mobile-navigation-hamburger" id="mobile-nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu">
+        <div class="ls-lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label"><button type="button" class="ls-lang-btn" data-lang="en" lang="en" aria-pressed="true">EN</button><span class="ls-lang-sep" aria-hidden="true">|</span><button type="button" class="ls-lang-btn" data-lang="id" lang="id" aria-pressed="false">ID</button></div>
+        <a class="main-navigation-primary-cta" href="/app" data-i18n="main-navigation.open-the-app">Open the app →</a>
+        <button class="mobile-navigation-hamburger" id="mobile-nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label:nav.open-menu">
           <span></span>
           <span></span>
         </button>
@@ -188,13 +192,19 @@
 
     <!-- Phone menu: opened by the hamburger above -->
     <div class="ls-mobile-menu" id="mobile-menu">
-      <a href="#mata-air">Mata Air</a>
-      <a href="#retribusi">Retribusi 70/30</a>
-      <a href="#alur">Alur</a>
-      <a href="#peran">5 Peran</a>
-      <a href="#sabuk-hijau">Sabuk Hijau</a>
-      <a href="#tanya">Tanya Jawab</a>
-      <a class="ls-mobile-menu-cta" href="/app">Buka Mobile App &rarr;</a>
+      <div class="ls-lang ls-lang--menu" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label"><button type="button" class="ls-lang-btn" data-lang="en" lang="en" aria-pressed="true">EN</button><span class="ls-lang-sep" aria-hidden="true">|</span><button type="button" class="ls-lang-btn" data-lang="id" lang="id" aria-pressed="false">ID</button></div>
+      <a href="#problem" data-i18n="nav.problem">Problem</a>
+      <a href="#journey" data-i18n="nav.how">How it works</a>
+      <a href="#mata-air" data-i18n="main-navigation.springs">Springs</a>
+      <a href="#retribusi" data-i18n="main-navigation.70-30-fee">70/30 fee</a>
+      <a href="#alur" data-i18n="nav.workflow">Workflow</a>
+      <a href="#peran" data-i18n="main-navigation.5-roles">5 roles</a>
+      <a href="#validation" data-i18n="nav.validation">Validation</a>
+      <a href="#impact" data-i18n="nav.impact">Impact</a>
+      <a href="#sabuk-hijau" data-i18n="nav.green-belt">Green belt</a>
+      <a href="#roadmap" data-i18n="nav.roadmap">Roadmap</a>
+      <a href="#tanya" data-i18n="nav.faq">FAQ</a>
+      <a class="ls-mobile-menu-cta" href="/app" data-i18n="main-navigation.open-the-app">Open the app →</a>
     </div>
   </nav>
 
@@ -202,7 +212,6 @@
        Hero Section: Apple / Samara Doorway Horizontal Showcase
        ======================================================================== -->
   <main id="showcase">
-    <h1 class="ls-sr-only">BelikHub: pemantauan mata air dan tata kelola iuran air desa di Kabupaten Batang</h1>
     <div class="doorway-container">
       <div class="doorway-slideshow">
         <div class="doorway-stage">
@@ -211,50 +220,30 @@
             <!-- Slide 0: Tuk Bismo (Wide Showcase) -->
             <div class="doorway-slide doorway-slide-image doorway-slide-wide current" data-slide-index="0">
               <a class="doorway-slide-image-link" href="/app">
-                <img class="doorway-slide-background" src="/images/galeri-hulu.webp" alt="Tuk Bismo Mata Air Utama Desa Bismo Batang" width="1100" height="655" fetchpriority="high">
+                <img class="doorway-slide-background" src="/images/galeri-hulu.webp" alt="Tuk Bismo, the main spring of Bismo village, Batang" width="1100" height="655" fetchpriority="high" data-i18n-attr="alt:page.tuk-bismo-the-main">
               </a>
-              <div class="doorway-slide-footer">
-                <span class="doorway-slide-caption">
-                  <span class="type-alt">Tuk Bismo</span>.
-                  <span class="color-white-60">Debit 4,8 L/s · Sumber hidup 280 kepala keluarga Desa Bismo.</span>
-                </span>
-                <a class="doorway-slide-learn-more" href="/app">Akses Data &rarr;</a>
-              </div>
+              <div class="doorway-slide-footer" data-i18n="page.tuk-bismo-discharge-4"><span class="doorway-slide-caption"> <span class="type-alt">Tuk Bismo</span>. <span class="color-white-60">Discharge 4.8 L/s (sample) · the spring that would serve 280 households in Bismo village.</span> </span> <a class="doorway-slide-learn-more" href="/app">See the data →</a></div>
             </div>
 
             <!-- Slide 1: Retribusi 70/30 (Medium Showcase) -->
             <div class="doorway-slide doorway-slide-image doorway-slide-medium" data-slide-index="1">
               <a class="doorway-slide-image-link" href="/app">
-                <img class="doorway-slide-background" src="/images/galeri-lanskap.webp" alt="Bentang Alam dan Lereng Hutan Batang" width="1100" height="619" loading="lazy" decoding="async">
+                <img class="doorway-slide-background" src="/images/galeri-lanskap.webp" alt="Landscape and forested slopes of Batang" width="1100" height="619" loading="lazy" decoding="async" data-i18n-attr="alt:page.landscape-and-forested-slopes">
               </a>
-              <div class="doorway-slide-footer">
-                <span class="doorway-slide-caption">
-                  <span class="type-alt">Retribusi 70/30</span>.
-                  <span class="color-white-60">Iuran Rp&nbsp;15.000: 70% pipa BUMDes, 30% sabuk hijau hulu.</span>
-                </span>
-                <a class="doorway-slide-learn-more" href="/app">Simulasi &rarr;</a>
-              </div>
+              <div class="doorway-slide-footer" data-i18n="page.70-30-fee-a"><span class="doorway-slide-caption"> <span class="type-alt">70/30 fee</span>. <span class="color-white-60">A Rp&nbsp;15,000 fee: 70% to the BUMDes pipes, 30% to the upland green belt.</span> </span> <a class="doorway-slide-learn-more" href="/app">Try the split →</a></div>
             </div>
 
             <!-- Slide 2: Relawan & Patroli Hutan (Narrow Showcase) -->
             <div class="doorway-slide doorway-slide-image doorway-slide-narrow" data-slide-index="2">
               <a class="doorway-slide-image-link" href="/app">
-                <img class="doorway-slide-background" src="/images/galeri-hutan.webp" alt="Hutan Lindung Sabuk Hijau Tangkapan Air" width="1200" height="799" loading="lazy" decoding="async">
+                <img class="doorway-slide-background" src="/images/galeri-hutan.webp" alt="Protected forest of the green belt, a water catchment" width="1200" height="799" loading="lazy" decoding="async" data-i18n-attr="alt:page.protected-forest-of-the">
               </a>
-              <div class="doorway-slide-footer">
-                <span class="doorway-slide-caption">
-                  <span class="type-alt">Patroli Geofence</span>.
-                  <span class="color-white-60">Menjaga resapan air hulu bersama relawan &amp; PDAM Batang.</span>
-                </span>
-                <a class="doorway-slide-learn-more" href="/app">Patroli &rarr;</a>
-              </div>
+              <div class="doorway-slide-footer" data-i18n="page.geofenced-patrol-guarding-the"><span class="doorway-slide-caption"> <span class="type-alt">Geofenced patrol</span>. <span class="color-white-60">Guarding the upland recharge area: volunteers report, PDAM Batang validates (as designed).</span> </span> <a class="doorway-slide-learn-more" href="/app">Patrol →</a></div>
             </div>
 
             <!-- Slide 3: Samara-Style Statement Slide -->
             <div class="doorway-slide doorway-slide-text" data-slide-index="3">
-              <p class="doorway-slide-statement">
-                <span class="statement-bold">BelikHub</span> menyatukan <a href="#mata-air" class="statement-link">pemantauan mata air</a>, <a href="#retribusi" class="statement-link">iuran warga desa</a>, dan <a href="#peran" class="statement-link">aksi sabuk hijau</a>.
-              </p>
+              <p class="doorway-slide-statement" data-i18n="page.belikhub-brings-together-spring"><span class="statement-bold">BelikHub</span> brings together <a href="#mata-air" class="statement-link">spring monitoring</a>, <a href="#retribusi" class="statement-link">village water fees</a>, and <a href="#peran" class="statement-link">green-belt action</a>.</p>
             </div>
 
           </div>
@@ -262,85 +251,218 @@
 
         <!-- Controls: Navigation Arrows & Dots -->
         <div class="doorway-controls">
-          <button class="doorway-nav-arrow" id="doorway-prev" aria-label="Slide sebelumnya">&#8592;</button>
+          <button class="doorway-nav-arrow" id="doorway-prev" aria-label="Previous slide" data-i18n-attr="aria-label:page.previous-slide">&#8592;</button>
           <div class="doorway-dots" id="doorway-dots">
             <button class="doorway-dot active" data-index="0" aria-label="Slide 1"></button>
             <button class="doorway-dot" data-index="1" aria-label="Slide 2"></button>
             <button class="doorway-dot" data-index="2" aria-label="Slide 3"></button>
             <button class="doorway-dot" data-index="3" aria-label="Slide 4"></button>
           </div>
-          <button class="doorway-nav-arrow" id="doorway-next" aria-label="Slide berikutnya">&#8594;</button>
-          <button class="doorway-nav-arrow doorway-toggle" id="doorway-toggle" type="button" aria-label="Jeda putar otomatis" data-playing="true">
+          <button class="doorway-nav-arrow" id="doorway-next" aria-label="Next slide" data-i18n-attr="aria-label:page.next-slide">&#8594;</button>
+          <button class="doorway-nav-arrow doorway-toggle" id="doorway-toggle" type="button" aria-label="Pause autoplay" data-playing="true" data-i18n-attr="aria-label:page.pause-autoplay">
             <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
             <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
           </button>
         </div>
 
         <!-- Bottom Tag -->
-        <div class="doorway-bottom-tag">
-          <span>&copy; 2026 BelikHub Batang</span>
-          <a href="#mata-air">5 Titik Belik</a>
-          <a href="#retribusi">Iuran 70/30</a>
-          <a href="/app">Aplikasi Mobile</a>
-        </div>
+        <div class="doorway-bottom-tag" data-i18n="showcase.2026-belikhub-batang-5"><span>© 2026 BelikHub Batang</span> <a href="#mata-air">5 springs</a> <a href="#retribusi">70/30 fee</a> <a href="/app">Mobile app</a></div>
       </div>
     </div>
 
 
     <!-- ========================================================================
-         Band: angka dari fakta produk
+         Intro: what BelikHub is, in one screen of words
          ======================================================================== -->
-    <section class="ls-band ls-band--dark ls-statement" id="angka" aria-label="Ringkasan">
+    <section class="ls-band ls-band--dark ls-intro" id="intro" aria-labelledby="intro-title">
       <div class="ls-band-inner">
-        <p class="ls-statement-text">
-          Lima belik dipantau tiap 15 menit. Setiap rumah membayar <b>Rp&nbsp;15.000</b> sebulan, dan iuran itu terbelah <b>70/30</b> antara pipa dan hutan. Satu bibit di hulu seharga <b>Rp&nbsp;25.000</b>.
-        </p>
+        <h1 class="ls-intro-title" id="intro-title" data-i18n="intro.title">Spring care that leaves a record anyone can check.</h1>
+        <p class="ls-intro-lead" data-i18n="intro.lead">BelikHub links the condition of a community spring, the work needed to keep it healthy, the money spent and the proof the work was done, in one traceable workflow. This site shows a working demonstrator and says plainly what is still design.</p>
+        <div class="ls-cta-row ls-intro-cta">
+          <a class="ls-btn ls-btn--light" href="#journey" data-i18n="intro.cta-tech">Explore the technology</a>
+          <a class="ls-btn ls-btn--ghost" href="#problem" data-i18n="intro.cta-project">Understand the project</a>
+        </div>
+        <p class="ls-statement-text ls-intro-model" data-i18n="angka.the-design-reads-five">The design reads five springs every 15 minutes. In the demonstrator each household pays <b>Rp&nbsp;15,000</b> a month, split <b>70/30</b> between the pipes and the forest, and one seedling is priced at <b>Rp&nbsp;25,000</b>.</p>
       </div>
     </section>
+
+    <!-- ========================================================================
+         The problem
+         ======================================================================== -->
+    <section class="content-section ls-section" id="problem">
+      <h2 class="section-headline" data-i18n="problem.title">Village springs run on goodwill, and little of it leaves a record.</h2>
+      <p class="section-desc" data-i18n="problem.desc">In many Indonesian villages, piped water starts at a spring that the community manages itself, through a village enterprise (BUMDes) with help from residents and volunteers. We frame the problem from our own desk research. Interviews with the water utility, village managers and residents are still to come.</p>
+      <div class="ls-problem">
+        <div>
+          <h3 data-i18n="problem.pains-h">Pain points the five roles are designed around</h3>
+          <ul class="ls-pains">
+            <li><p data-i18n="problem.pain-residents"><strong>Residents.</strong> Pay a monthly fee and rarely see what it paid for.</p></li>
+            <li><p data-i18n="problem.pain-officers"><strong>BUMDes officers.</strong> Meter readings and cash are written by hand, which is slow to check and easy to get wrong.</p></li>
+            <li><p data-i18n="problem.pain-utility"><strong>The water utility (PDAM).</strong> Leak complaints, field findings and fund requests arrive through different channels.</p></li>
+            <li><p data-i18n="problem.pain-volunteers"><strong>Volunteers.</strong> A landslide or litter found upstream has no single place to be reported, and the signal there is weak.</p></li>
+            <li><p data-i18n="problem.pain-donors"><strong>Donors.</strong> A donated seedling is hard to follow from payment to planting to survival.</p></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="problem.hard-h">Why measuring alone does not solve it</h3>
+          <ul class="ls-pains">
+            <li><p data-i18n="problem.hard-stage"><strong>A water level is not a flow rate.</strong> Turning height into discharge needs a rating curve built from repeated manual measurements, and it can drift with sediment and vegetation.<sup><a href="#ref-1">[1]</a></sup></p></li>
+            <li><p data-i18n="problem.hard-trees"><strong>Planting trees does not automatically raise spring flow.</strong> A systematic review of forest-restoration studies found that most reported a decrease in water yield, with effects depending on scale.<sup><a href="#ref-2">[2]</a></sup></p></li>
+            <li><p data-i18n="problem.hard-baseline"><strong>An effect needs a baseline and a control.</strong> Weaker study designs can miss real effects, so a before-and-after record with a control site is the sturdier way to judge impact.<sup><a href="#ref-3">[3]</a></sup></p></li>
+            <li><p data-i18n="problem.hard-exist"><strong>Parts of the problem already have tools.</strong> Monitoring, mapping, restoration and payment schemes exist. See what is out there below.</p></li>
+          </ul>
+        </div>
+      </div>
+      <p class="ls-stance" data-i18n="problem.stance">So BelikHub does not claim to raise spring discharge. It aims at the accountability gap around the work: who saw what, who was asked to act, what it cost, and whether it was done.</p>
+      <p class="ls-note" data-i18n="problem.sdg">The work is aligned with UN Sustainable Development Goal 6, in particular target 6.6 (protect and restore water-related ecosystems, including mountains and forests) and target 6.b (support the participation of local communities in water management).<sup><a href="#ref-4">[4]</a></sup></p>
+    </section>
+
+    <!-- ========================================================================
+         The innovation
+         ======================================================================== -->
+    <section class="content-section ls-section" id="innovation">
+      <h2 class="section-headline" data-i18n="innov.title">One loop, from a spring’s condition to proof the work was done.</h2>
+      <blockquote class="ls-claim">
+        <p data-i18n="innov.statement">BelikHub is a spring-site operations and accountability workflow that turns verified spring-condition records into assigned maintenance actions, traceable spending, and independently checkable completion evidence.</p>
+      </blockquote>
+      <p class="section-desc" data-i18n="innov.hypothesis">This is our working hypothesis for what is different, not a claim to be first. We will test it through comparison with existing programmes, interviews and a pilot.</p>
+      <ol class="ls-steps ls-loop">
+        <li class="ls-step"><span class="ls-step-no num">01</span><h3 data-i18n="innov.s1-h">Record the condition</h3><p data-i18n="innov.s1-p">An operator enters time, method, parameter, unit and photo. Manual entry comes first; sensors follow.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">02</span><h3 data-i18n="innov.s2-h">Validate</h3><p data-i18n="innov.s2-p">Units, ranges, duplicates, source and timestamp are checked before a record counts.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">03</span><h3 data-i18n="innov.s3-h">Triage</h3><p data-i18n="innov.s3-p">The record is compared with an agreed baseline. The result is a recommendation to inspect, not a diagnosis.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">04</span><h3 data-i18n="innov.s4-h">Open a ticket</h3><p data-i18n="innov.s4-p">The problem gets an owner, a priority and a deadline.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">05</span><h3 data-i18n="innov.s5-h">Approve the spend</h3><p data-i18n="innov.s5-p">Cost and funding source are tied to that ticket, not to a general pot.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">06</span><h3 data-i18n="innov.s6-h">Do the work, attach evidence</h3><p data-i18n="innov.s6-p">Who, when, where and what kind of evidence is stored with the work.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">07</span><h3 data-i18n="innov.s7-h">Verify</h3><p data-i18n="innov.s7-p">A reviewer checks the evidence or the site. The ticket closes only after approval.</p></li>
+        <li class="ls-step"><span class="ls-step-no num">08</span><h3 data-i18n="innov.s8-h">Report</h3><p data-i18n="innov.s8-p">A per-spring record of condition, action, cost, evidence and the limits of the data.</p></li>
+      </ol>
+      <div class="ls-notclaim">
+        <h3 data-i18n="innov.not-h">What we do not claim</h3>
+        <ul class="ls-checks ls-checks--no">
+          <li><span data-i18n="innov.not1">Being the first monitoring, mapping or restoration tool. Those exist.</span></li>
+          <li><span data-i18n="innov.not2">That upstream work raises spring discharge. That needs measurement we do not have yet.</span></li>
+          <li><span data-i18n="innov.not3">A field-proven sensor. The sensor unit is a design, and nothing here is a field measurement.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         How it works: the interactive water journey
+         ======================================================================== -->
+    <section class="content-section ls-section" id="journey">
+      <h2 class="section-headline" data-i18n="jr.title">Follow the water, and the record it leaves.</h2>
+      <p class="section-desc" data-i18n="jr.desc">Choose a stage. Each one says what happens, what BelikHub records there, and how far along it really is. BelikHub does not treat the water; it keeps the account of looking after it.</p>
+      <div class="jr">
+        <ol class="jr-stages" aria-label="Stages of the water journey" data-i18n-attr="aria-label:jr.stages-label">
+            <li><button type="button" class="jr-stage-btn" data-stage="spring" aria-current="step"><span class="jr-no num">1</span><span class="jr-name" data-i18n="jr.spring.name">The spring</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="sensor"><span class="jr-no num">2</span><span class="jr-name" data-i18n="jr.sensor.name">Sensor node</span><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="check"><span class="jr-no num">3</span><span class="jr-name" data-i18n="jr.check.name">Check and triage</span><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="pipes"><span class="jr-no num">4</span><span class="jr-name" data-i18n="jr.pipes.name">Tank and pipes</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="meter"><span class="jr-no num">5</span><span class="jr-name" data-i18n="jr.meter.name">Household meter and fee</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="split"><span class="jr-no num">6</span><span class="jr-name" data-i18n="jr.split.name">The 70/30 split</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="belt"><span class="jr-no num">7</span><span class="jr-name" data-i18n="jr.belt.name">Green belt upstream</span><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></button></li>
+        </ol>
+        <div class="jr-view">
+          <svg class="jr-svg" viewBox="0 0 640 360" aria-hidden="true" focusable="false">
+            <path class="jr-ground" d="M0 120C90 110 150 150 260 196S430 270 640 300V360H0Z"/>
+            <path class="jr-back" d="M560 300C610 170 540 60 400 62S190 42 98 54"/>
+            <path class="jr-water" d="M70 70C150 72 170 130 272 160S420 236 472 262S540 292 560 300"/>
+            <path class="jr-flow" d="M70 70C150 72 170 130 272 160S420 236 472 262S540 292 560 300"/>
+            <g class="jr-node" data-stage="spring" transform="translate(70 70)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">1</text></g><g class="jr-node" data-stage="sensor" transform="translate(172 112)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">2</text></g><g class="jr-node" data-stage="check" transform="translate(272 160)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">3</text></g><g class="jr-node" data-stage="pipes" transform="translate(372 212)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">4</text></g><g class="jr-node" data-stage="meter" transform="translate(472 262)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">5</text></g><g class="jr-node" data-stage="split" transform="translate(560 300)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">6</text></g><g class="jr-node" data-stage="belt" transform="translate(400 62)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">7</text></g>
+          </svg>
+          <div class="jr-panels">
+            <div class="jr-panel" id="jr-spring" data-stage="spring">
+              <h3><span class="jr-no num">1</span> <span data-i18n="jr.spring.name">The spring</span></h3>
+              <p class="jr-text" data-i18n="jr.spring.happens">Water emerges at a belik, a traditional spring, high on the slope. Its discharge changes with rain and with the state of the catchment.</p>
+              <p class="jr-text" data-i18n="jr.spring.records"><b>What BelikHub records.</b> Spring ID, location, who manages it, and its starting condition.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.spring.status">Five springs appear in the demonstrator, all with sample data.</span></p>
+            </div>
+            <div class="jr-panel" id="jr-sensor" data-stage="sensor">
+              <h3><span class="jr-no num">2</span> <span data-i18n="jr.sensor.name">Sensor node</span></h3>
+              <p class="jr-text" data-i18n="jr.sensor.happens">A solar-powered ESP32 node with a flow meter would log discharge to a microSD card and send a reading every 15 minutes.</p>
+              <p class="jr-text" data-i18n="jr.sensor.records"><b>What BelikHub records.</b> Timestamped readings, with the sensor, method and unit.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span> <span data-i18n="jr.sensor.status">No field-calibrated unit exists yet. A node has to be calibrated against repeated manual flow measurements before its numbers are trusted.</span></p>
+            </div>
+            <div class="jr-panel" id="jr-check" data-stage="check">
+              <h3><span class="jr-no num">3</span> <span data-i18n="jr.check.name">Check and triage</span></h3>
+              <p class="jr-text" data-i18n="jr.check.happens">Each reading is checked for units, range, duplicates, source and time, then compared with an agreed baseline or threshold.</p>
+              <p class="jr-text" data-i18n="jr.check.records"><b>What BelikHub records.</b> A verification status and a recommendation to inspect. It is not an automatic diagnosis of the cause.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span> <span data-i18n="jr.check.status">The rules are specified in the plan. Manual entry comes first and sensors later.</span></p>
+            </div>
+            <div class="jr-panel" id="jr-pipes" data-stage="pipes">
+              <h3><span class="jr-no num">4</span> <span data-i18n="jr.pipes.name">Tank and pipes</span></h3>
+              <p class="jr-text" data-i18n="jr.pipes.happens">Water is held in gravity tanks and flows through the BUMDes pipe network. When a pipe leaks, a resident reports it with a photo.</p>
+              <p class="jr-text" data-i18n="jr.pipes.records"><b>What BelikHub records.</b> A ticket with a photo, a location, an owner and a deadline, joining the PDAM validation queue.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.pipes.status">The report flow works in the demonstrator with sample data. The 24-hour response is a target, not a measured result.</span></p>
+            </div>
+            <div class="jr-panel" id="jr-meter" data-stage="meter">
+              <h3><span class="jr-no num">5</span> <span data-i18n="jr.meter.name">Household meter and fee</span></h3>
+              <p class="jr-text" data-i18n="jr.meter.happens">An officer photographs the household meter and enters the reading. The resident pays the monthly fee by QRIS or in cash.</p>
+              <p class="jr-text" data-i18n="jr.meter.records"><b>What BelikHub records.</b> The meter reading (one lower than last month is rejected), the payment and a digital receipt.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.meter.status">Payments are simulated and no real money moves. A real QRIS merchant account is not in place yet.</span></p>
+            </div>
+            <div class="jr-panel" id="jr-split" data-stage="split">
+              <h3><span class="jr-no num">6</span> <span data-i18n="jr.split.name">The 70/30 split</span></h3>
+              <p class="jr-text" data-i18n="jr.split.happens">By rule, 70% of each fee pays for running the pipes and 30% goes to the upland conservation fund. The receipt shows both lines.</p>
+              <p class="jr-text" data-i18n="jr.split.records"><b>What BelikHub records.</b> Two ledger lines for every payment, reconciled per BUMDes.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.split.status">The rule runs in the demonstrator. The 70/30 ratio and the Rp 15,000 fee are working parameters still to be confirmed with the water utility.</span></p>
+            </div>
+            <div class="jr-panel" id="jr-belt" data-stage="belt">
+              <h3><span class="jr-no num">7</span> <span data-i18n="jr.belt.name">Green belt upstream</span></h3>
+              <p class="jr-text" data-i18n="jr.belt.happens">The conservation fund pays for seedlings, erosion-control trenches and volunteer patrols on the slope above the springs.</p>
+              <p class="jr-text" data-i18n="jr.belt.records"><b>What BelikHub records.</b> Work evidence: who, when, where and what kind, with a reviewer’s check and the cost tied to it.</p>
+              <p class="jr-status"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span> <span data-i18n="jr.belt.status">We do not claim this work raises spring discharge. Judging that needs calibrated sensors, a baseline and a control site. New readings then show whether anything changes, and the loop closes.</span></p>
+            </div>
+          </div>
+          <p class="ls-note" data-i18n="jr.legend">The loop on the right of the picture is the money and the evidence travelling back upstream.</p>
+        </div>
+      </div>
+    </section>
+
 
     <!-- ========================================================================
          Section 1: Data Telemetri 5 Mata Air Batang
          ======================================================================== -->
     <section class="content-section" id="mata-air">
-      <h2 class="section-headline">Debit mata air terbuka. Tidak ada angka rahasia antara warga dan PDAM.</h2>
-      <p class="section-desc">
-        Sensor debit dan kekeruhan di hulu desa mengirimkan data tiap 15 menit untuk mendeteksi sedimentasi dan penurunan muka air sebelum kekeringan meluas.
-      </p>
+      <h2 class="section-headline" data-i18n="mata-air.spring-discharge-in-the">Spring discharge in the open: no secret numbers between residents and the water utility.</h2>
+      <p class="section-desc" data-i18n="mata-air.the-designed-sensor-node">The designed sensor node reports discharge and turbidity every 15 minutes, to catch sedimentation and falling water levels before a drought spreads. Every value below is sample data, not a field measurement.</p>
+
+      <p class="ls-sample"><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span> <span data-i18n="sample.note">Not field measurements. These numbers show how the screen would read.</span></p>
 
       <div class="telemetry-grid">
-        <div class="telemetry-table" role="group" aria-label="Pilih mata air">
+        <div class="telemetry-table" role="group" aria-label="Choose a spring" data-i18n-attr="aria-label:mata-air.choose-a-spring">
           <button type="button" class="telemetry-row is-active" data-spring="bismo" aria-pressed="true">
             <div>
               <div class="telemetry-name">Tuk Bismo</div>
-              <div class="telemetry-sub">Desa Bismo, Kec. Blado · 940 mdpl</div>
+              <div class="telemetry-sub" data-i18n="mata-air.bismo-village-blado-district">Bismo village, Blado district · 940 m a.s.l.</div>
             </div>
             <div class="telemetry-value num">4,8 <span>L/s</span></div>
           </button>
           <button type="button" class="telemetry-row" data-spring="kalisari" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Kalisari</div>
-              <div class="telemetry-sub">Desa Kalisari, Kec. Reban · 720 mdpl</div>
+              <div class="telemetry-sub" data-i18n="mata-air.kalisari-village-reban-district">Kalisari village, Reban district · 720 m a.s.l.</div>
             </div>
             <div class="telemetry-value num">6,1 <span>L/s</span></div>
           </button>
           <button type="button" class="telemetry-row" data-spring="pandan" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Pandansari</div>
-              <div class="telemetry-sub">Desa Pandansari · 310 mdpl</div>
+              <div class="telemetry-sub" data-i18n="mata-air.pandansari-village-310-m">Pandansari village · 310 m a.s.l.</div>
             </div>
             <div class="telemetry-value num">3,7 <span>L/s</span></div>
           </button>
           <button type="button" class="telemetry-row" data-spring="gunung" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Gunungsari</div>
-              <div class="telemetry-sub">Desa Gunungsari · 1.020 mdpl (Waspada Kekeruhan)</div>
+              <div class="telemetry-sub" data-i18n="mata-air.gunungsari-village-1-020">Gunungsari village · 1,020 m a.s.l. (turbidity watch)</div>
             </div>
             <div class="telemetry-value num" style="color: #b45309;">2,1 <span>L/s</span></div>
           </button>
           <button type="button" class="telemetry-row" data-spring="wonokerto" aria-pressed="false">
             <div>
               <div class="telemetry-name">Tuk Wonokerto</div>
-              <div class="telemetry-sub">Desa Wonokerto, Kec. Bandar · 510 mdpl</div>
+              <div class="telemetry-sub" data-i18n="mata-air.wonokerto-village-bandar-district">Wonokerto village, Bandar district · 510 m a.s.l.</div>
             </div>
             <div class="telemetry-value num">4,7 <span>L/s</span></div>
           </button>
@@ -349,20 +471,20 @@
         <div id="spring-detail-card" class="telemetry-detail-card">
           <div>
             <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
-              <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted-gray);">Tuk Bismo · 940 mdpl</span>
-              <span id="spring-badge" class="status-pill status-ok">Normal · 1,2 NTU</span>
+              <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted-gray);">Tuk Bismo · 940 m a.s.l.</span>
+              <span id="spring-badge" class="status-pill status-ok">Normal · 1.2 NTU</span>
             </div>
             <div class="num" style="font-family: var(--font-regular); font-size: 3.25rem; color: var(--color-evergreen); line-height: 1.1; margin: 10px 0 12px;">
-              <span id="spring-lps">4,8</span> <span style="font-size: 1.2rem; color: var(--color-muted-gray);">L/detik</span>
+              <span id="spring-lps">4.8</span> <span style="font-size: 1.2rem; color: var(--color-muted-gray);" data-i18n="detail.unit">L/s</span>
             </div>
             <p id="spring-desc" style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.55; margin-bottom: 18px;">
-              Mata air utama pengisi 3 tandon gravitasi BUMDes Tirta Bismo. Menyuplai 280 sambungan rumah tangga di RT 01–04.
+              The main spring feeding the 3 gravity tanks of the sample BUMDes Tirta Bismo. It would supply 280 household connections in RT 01–04.
             </p>
-            <div id="spring-trend" class="trend-bars" aria-label="Tren debit 7 hari"></div>
+            <div id="spring-trend" class="trend-bars" aria-label="7-day discharge trend" data-i18n-attr="aria-label:page.7-day-discharge-trend"></div>
           </div>
           <div style="padding-top: 20px; border-top: 1px solid var(--color-border-subtle); display: flex; align-items: center; justify-content: space-between; margin-top: 20px;">
-            <span style="font-size: 0.8125rem; color: var(--color-muted-gray);">Akumulasi 5 Belik: <strong class="num" id="total-lps">21,4</strong> L/s</span>
-            <a href="/app" class="main-navigation-primary-cta" style="font-size: 0.8125rem; padding: 6px 16px;">Buka Dasbor &rarr;</a>
+            <span style="font-size: 0.8125rem; color: var(--color-muted-gray);"><span data-i18n="detail.total">Total of the 5 springs:</span> <strong class="num" id="total-lps">21.4</strong> <span data-i18n="detail.unit">L/s</span></span>
+            <a href="/app" class="main-navigation-primary-cta" style="font-size: 0.8125rem; padding: 6px 16px;" data-i18n="detail.open">Open dashboard →</a>
           </div>
         </div>
       </div>
@@ -374,13 +496,11 @@
          ======================================================================== -->
     <section class="ls-band ls-band--soft" id="lereng">
       <div class="ls-band-inner">
-        <h2 class="section-headline">Lima belik, dari 1.020 sampai 310 meter di atas laut.</h2>
-        <p class="section-desc">
-          Air mengalir dari yang tertinggi ke yang terendah. Belik paling atas, Gunungsari, juga yang debitnya paling kecil dan sedang diawasi kekeruhannya.
-        </p>
+        <h2 class="section-headline" data-i18n="lereng.five-springs-from-1">Five springs, from 1,020 down to 310 metres above sea level.</h2>
+        <p class="section-desc" data-i18n="lereng.water-runs-from-the">Water runs from the highest to the lowest. The top spring, Gunungsari, also has the smallest discharge and is the one flagged for turbidity (sample data).</p>
         <div class="ls-elev">
-          <svg viewBox="0 0 1000 470" role="img" aria-label="Penampang lereng: lima belik Batang dari 1.020 sampai 310 meter di atas permukaan laut"><defs><linearGradient id="elevFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#124734" stop-opacity=".16"/><stop offset="1" stop-color="#124734" stop-opacity=".02"/></linearGradient></defs><text class="axis-label" x="62" y="40" text-anchor="end">mdpl</text><line class="grid-line" x1="76" x2="960" y1="90.0" y2="90.0"/><text class="axis-label" x="62" y="94.0" text-anchor="end">1.000</text><line class="grid-line" x1="76" x2="960" y1="165.0" y2="165.0"/><text class="axis-label" x="62" y="169.0" text-anchor="end">800</text><line class="grid-line" x1="76" x2="960" y1="240.0" y2="240.0"/><text class="axis-label" x="62" y="244.0" text-anchor="end">600</text><line class="grid-line" x1="76" x2="960" y1="315.0" y2="315.0"/><text class="axis-label" x="62" y="319.0" text-anchor="end">400</text><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0 L960 450 L70 450 Z" fill="url(#elevFill)"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 26)" fill="none" stroke="#124734" stroke-opacity="0.22" stroke-width="1.2"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 52)" fill="none" stroke="#124734" stroke-opacity="0.14" stroke-width="1.2"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 78)" fill="none" stroke="#124734" stroke-opacity="0.08" stroke-width="1.2"/><path class="slope-line" pathLength="1" d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" fill="none" stroke="#124734" stroke-width="2.4" stroke-linecap="round"/><circle cx="130" cy="82.5" r="8" fill="#fff" stroke="#d97706" stroke-width="3"/><text class="spring-name" x="130" y="116.5" text-anchor="middle">Tuk Gunungsari</text><text class="spring-meta" x="130" y="136.5" text-anchor="middle">1.020 mdpl · 2,1 L/dtk</text><text class="spring-warn" x="130" y="154.5" text-anchor="middle">Waspada kekeruhan</text><circle cx="320" cy="112.5" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="320" y="146.5" text-anchor="middle">Tuk Bismo</text><text class="spring-meta" x="320" y="166.5" text-anchor="middle">940 mdpl · 4,8 L/dtk</text><circle cx="510" cy="195.0" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="510" y="229.0" text-anchor="middle">Tuk Kalisari</text><text class="spring-meta" x="510" y="249.0" text-anchor="middle">720 mdpl · 6,1 L/dtk</text><circle cx="700" cy="273.8" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="700" y="307.8" text-anchor="middle">Tuk Wonokerto</text><text class="spring-meta" x="700" y="327.8" text-anchor="middle">510 mdpl · 4,7 L/dtk</text><circle cx="890" cy="348.8" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="890" y="382.8" text-anchor="middle">Tuk Pandansari</text><text class="spring-meta" x="890" y="402.8" text-anchor="middle">310 mdpl · 3,7 L/dtk</text></svg>
-          <ol class="ls-elev-list" aria-label="Lima belik berdasarkan ketinggian"><li><div class="ls-elev-row"><strong>Tuk Gunungsari</strong><span class="num">1.020 mdpl · 2,1 L/dtk</span></div><div class="ls-elev-bar"><i class="warn" style="--w:100%"></i></div></li><li><div class="ls-elev-row"><strong>Tuk Bismo</strong><span class="num">940 mdpl · 4,8 L/dtk</span></div><div class="ls-elev-bar"><i style="--w:92%"></i></div></li><li><div class="ls-elev-row"><strong>Tuk Kalisari</strong><span class="num">720 mdpl · 6,1 L/dtk</span></div><div class="ls-elev-bar"><i style="--w:71%"></i></div></li><li><div class="ls-elev-row"><strong>Tuk Wonokerto</strong><span class="num">510 mdpl · 4,7 L/dtk</span></div><div class="ls-elev-bar"><i style="--w:50%"></i></div></li><li><div class="ls-elev-row"><strong>Tuk Pandansari</strong><span class="num">310 mdpl · 3,7 L/dtk</span></div><div class="ls-elev-bar"><i style="--w:30%"></i></div></li></ol>
+          <svg viewBox="0 0 1000 470" role="img" aria-label="Slope section: the five Batang springs from 1,020 to 310 metres above sea level" data-i18n-attr="aria-label:lereng.slope-section-the-five"><defs><linearGradient id="elevFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#124734" stop-opacity=".16"/><stop offset="1" stop-color="#124734" stop-opacity=".02"/></linearGradient></defs><text class="axis-label" x="62" y="40" text-anchor="end" data-i18n="lereng.m-a-s-l">m a.s.l.</text><line class="grid-line" x1="76" x2="960" y1="90.0" y2="90.0"/><text class="axis-label" x="62" y="94.0" text-anchor="end">1.000</text><line class="grid-line" x1="76" x2="960" y1="165.0" y2="165.0"/><text class="axis-label" x="62" y="169.0" text-anchor="end">800</text><line class="grid-line" x1="76" x2="960" y1="240.0" y2="240.0"/><text class="axis-label" x="62" y="244.0" text-anchor="end">600</text><line class="grid-line" x1="76" x2="960" y1="315.0" y2="315.0"/><text class="axis-label" x="62" y="319.0" text-anchor="end">400</text><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0 L960 450 L70 450 Z" fill="url(#elevFill)"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 26)" fill="none" stroke="#124734" stroke-opacity="0.22" stroke-width="1.2"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 52)" fill="none" stroke="#124734" stroke-opacity="0.14" stroke-width="1.2"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 78)" fill="none" stroke="#124734" stroke-opacity="0.08" stroke-width="1.2"/><path class="slope-line" pathLength="1" d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" fill="none" stroke="#124734" stroke-width="2.4" stroke-linecap="round"/><circle cx="130" cy="82.5" r="8" fill="#fff" stroke="#d97706" stroke-width="3"/><text class="spring-name" x="130" y="116.5" text-anchor="middle" data-i18n="lereng.tuk-gunungsari">Tuk Gunungsari</text><text class="spring-meta" x="130" y="136.5" text-anchor="middle" data-i18n="lereng.1-020-m-a">1,020 m a.s.l. · 2.1 L/s</text><text class="spring-warn" x="130" y="154.5" text-anchor="middle" data-i18n="lereng.turbidity-watch">Turbidity watch</text><circle cx="320" cy="112.5" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="320" y="146.5" text-anchor="middle" data-i18n="lereng.tuk-bismo">Tuk Bismo</text><text class="spring-meta" x="320" y="166.5" text-anchor="middle" data-i18n="lereng.940-m-a-s">940 m a.s.l. · 4.8 L/s</text><circle cx="510" cy="195.0" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="510" y="229.0" text-anchor="middle" data-i18n="lereng.tuk-kalisari">Tuk Kalisari</text><text class="spring-meta" x="510" y="249.0" text-anchor="middle" data-i18n="lereng.720-m-a-s">720 m a.s.l. · 6.1 L/s</text><circle cx="700" cy="273.8" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="700" y="307.8" text-anchor="middle" data-i18n="lereng.tuk-wonokerto">Tuk Wonokerto</text><text class="spring-meta" x="700" y="327.8" text-anchor="middle" data-i18n="lereng.510-m-a-s">510 m a.s.l. · 4.7 L/s</text><circle cx="890" cy="348.8" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="890" y="382.8" text-anchor="middle" data-i18n="lereng.tuk-pandansari">Tuk Pandansari</text><text class="spring-meta" x="890" y="402.8" text-anchor="middle" data-i18n="lereng.310-m-a-s">310 m a.s.l. · 3.7 L/s</text></svg>
+          <ol class="ls-elev-list" aria-label="Five springs by elevation" data-i18n-attr="aria-label:lereng.five-springs-by-elevation"><li><div class="ls-elev-row" data-i18n="lereng.tuk-gunungsari-1-020"><strong>Tuk Gunungsari</strong><span class="num">1,020 m a.s.l. · 2.1 L/s</span></div><div class="ls-elev-bar"><i class="warn" style="--w:100%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-bismo-940-m"><strong>Tuk Bismo</strong><span class="num">940 m a.s.l. · 4.8 L/s</span></div><div class="ls-elev-bar"><i style="--w:92%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-kalisari-720-m"><strong>Tuk Kalisari</strong><span class="num">720 m a.s.l. · 6.1 L/s</span></div><div class="ls-elev-bar"><i style="--w:71%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-wonokerto-510-m"><strong>Tuk Wonokerto</strong><span class="num">510 m a.s.l. · 4.7 L/s</span></div><div class="ls-elev-bar"><i style="--w:50%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-pandansari-310-m"><strong>Tuk Pandansari</strong><span class="num">310 m a.s.l. · 3.7 L/s</span></div><div class="ls-elev-bar"><i style="--w:30%"></i></div></li></ol>
         </div>
       </div>
     </section>
@@ -389,37 +509,31 @@
          Section 2: Prinsip Transparansi Retribusi 70/30
          ======================================================================== -->
     <section class="content-section" id="retribusi">
-      <h2 class="section-headline">Setiap iuran Rp&nbsp;15.000 terbelah dua: sebagian untuk pipa, sebagian untuk hutan.</h2>
-      <p class="section-desc">
-        Setiap Rp&nbsp;15.000 yang dibayarkan warga per bulan langsung terbelah secara otomatis dan transparan ke dalam dua pos terverifikasi.
-      </p>
+      <h2 class="section-headline" data-i18n="retribusi.each-rp-15-000">Each Rp&nbsp;15,000 fee is split in two: part for the pipes, part for the forest.</h2>
+      <p class="section-desc" data-i18n="retribusi.of-every-rp-15">Of every Rp&nbsp;15,000 a household pays per month, the system splits the amount by rule into two ledger lines, and shows the split on the receipt.</p>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
         <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 40px;">
           <div class="num" style="font-size: 3rem; font-family: var(--font-regular); color: var(--color-evergreen); line-height: 1;">70%</div>
-          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp&nbsp;10.500 / sambungan rumah tangga</div>
-          <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;">Operasional Jaringan &amp; Pipa BUMDes</h3>
-          <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;">
-            Memastikan air sampai ke dapur warga dengan lancar, higienis, dan tanpa gangguan pipa pecah berkepanjangan.
-          </p>
+          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;" data-i18n="retribusi.rp-10-500-household">Rp&nbsp;10,500 / household connection</div>
+          <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;" data-i18n="retribusi.network-bumdes-pipe-operations">Network &amp; BUMDes pipe operations</h3>
+          <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;" data-i18n="retribusi.keeps-water-reaching-the">Keeps water reaching the kitchen smoothly and hygienically, without long pipe outages.</p>
           <ul class="ls-checks" style="font-size: 0.875rem; color: var(--color-charcoal);">
-            <li>Perawatan berkala 3 bak penampung sedimentasi desa</li>
-            <li>Penanganan pipa bocor &lt; 24 jam dari tiket aduan warga</li>
-            <li>Upah operasional pencatat meteran BUMDes</li>
+            <li data-i18n="retribusi.regular-upkeep-of-the">Regular upkeep of the village's 3 sediment tanks</li>
+            <li data-i18n="retribusi.target-leaks-handled-within">Target: leaks handled within 24 hours of a resident's ticket</li>
+            <li data-i18n="retribusi.pay-for-the-bumdes">Pay for the BUMDes meter reader</li>
           </ul>
         </div>
 
         <div style="background: var(--color-evergreen-soft); border: 1px solid var(--color-evergreen); border-radius: var(--radius-md); padding: 40px;">
           <div class="num" style="font-size: 3rem; font-family: var(--font-regular); color: var(--color-evergreen); line-height: 1;">30%</div>
-          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;">Rp&nbsp;4.500 / sambungan rumah tangga</div>
-          <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;">Dana Sabuk Hijau &amp; Konservasi Hulu</h3>
-          <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;">
-            Dana abadi konservasi yang dikelola bersama relawan untuk memulihkan resapan air di lereng hulu Batang.
-          </p>
+          <div style="font-size: 0.9375rem; font-family: var(--font-regular); color: var(--color-muted-gray); margin: 6px 0 20px;" data-i18n="retribusi.rp-4-500-household">Rp&nbsp;4,500 / household connection</div>
+          <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-bottom: 12px;" data-i18n="retribusi.green-belt-upland-conservation">Green belt &amp; upland conservation fund</h3>
+          <p style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.6; margin-bottom: 20px;" data-i18n="retribusi.a-conservation-fund-managed">A conservation fund managed with volunteers to restore water recharge on Batang's upper slopes.</p>
           <ul class="ls-checks" style="font-size: 0.875rem; color: var(--color-charcoal);">
-            <li>Pembelian bibit pohon aren &amp; beringin (Rp&nbsp;25.000/pohon)</li>
-            <li>Dukungan logistik patroli pemantauan hutan lindung Bismo</li>
-            <li>Pembuatan parit rorak penahan erosi di jalur lintasan pipa</li>
+            <li data-i18n="retribusi.banyan-and-palm-seedlings">Banyan and palm seedlings (Rp&nbsp;25,000 per tree, working price)</li>
+            <li data-i18n="retribusi.logistics-for-patrols-of">Logistics for patrols of the Bismo protected forest</li>
+            <li data-i18n="retribusi.rorak-trenches-that-hold">Rorak trenches that hold back erosion along the pipe route</li>
           </ul>
         </div>
       </div>
@@ -429,27 +543,27 @@
         <div class="calc-header">
           <div>
             
-            <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-top: 4px;">Hitung aliran dana untuk <span id="calc-kk-label" class="num" style="color: var(--color-evergreen);">280 KK</span> per bulan</h3>
+            <h3 style="font-family: var(--font-regular); font-size: 1.35rem; margin-top: 4px;"><span data-i18n="calc.title-a">Fund flow for</span> <span id="calc-kk-label" class="num" style="color: var(--color-evergreen);">280 households</span> <span data-i18n="calc.title-b">per month</span></h3>
           </div>
-          <div style="font-size: 0.875rem; color: var(--color-muted-gray);">Iuran Rp&nbsp;15.000 / KK / bulan</div>
+          <div style="font-size: 0.875rem; color: var(--color-muted-gray);" data-i18n="retribusi.fee-rp-15-000">Fee Rp&nbsp;15,000 / household / month</div>
         </div>
-        <input id="calc-kk-slider" class="calc-slider" type="range" min="50" max="1000" step="10" value="280" aria-label="Jumlah sambungan rumah tangga">
+        <input id="calc-kk-slider" class="calc-slider" type="range" min="50" max="1000" step="10" value="280" aria-label="Number of household connections" data-i18n-attr="aria-label:page.number-of-household-connections">
         <div class="calc-results">
           <div class="calc-stat">
-            <span class="calc-stat-lbl">Total Kas Terkumpul</span>
-            <strong id="calc-total" class="calc-stat-val num">Rp&nbsp;4.200.000</strong>
+            <span class="calc-stat-lbl" data-i18n="calc.total">Total collected</span>
+            <strong id="calc-total" class="calc-stat-val num">Rp&nbsp;4,200,000</strong>
           </div>
           <div class="calc-stat">
-            <span class="calc-stat-lbl">70% Operasional Pipa BUMDes</span>
-            <strong id="calc-bumdes" class="calc-stat-val num">Rp&nbsp;2.940.000</strong>
+            <span class="calc-stat-lbl" data-i18n="calc.pipes">70% BUMDes pipe operations</span>
+            <strong id="calc-bumdes" class="calc-stat-val num">Rp&nbsp;2,940,000</strong>
           </div>
           <div class="calc-stat">
-            <span class="calc-stat-lbl">30% Kas Konservasi Hulu</span>
-            <strong id="calc-konservasi" class="calc-stat-val num">Rp&nbsp;1.260.000</strong>
+            <span class="calc-stat-lbl" data-i18n="calc.cons">30% upland conservation fund</span>
+            <strong id="calc-konservasi" class="calc-stat-val num">Rp&nbsp;1,260,000</strong>
           </div>
           <div class="calc-stat">
-            <span class="calc-stat-lbl">Setara Bibit Aren/Beringin</span>
-            <strong id="calc-trees" class="calc-stat-val num" style="color: var(--color-evergreen);">50 pohon / bln</strong>
+            <span class="calc-stat-lbl" data-i18n="calc.trees">Equivalent in seedlings</span>
+            <strong id="calc-trees" class="calc-stat-val num" style="color: var(--color-evergreen);">50 trees / month</strong>
           </div>
         </div>
       </div>
@@ -463,34 +577,32 @@
          Two short loops drawn from the numbers on this page (scripts/render-landing-videos.cjs)
          ======================================================================== -->
     <section class="content-section ls-section" id="gerak">
-      <h2 class="section-headline">Satu gambar untuk airnya, satu untuk iurannya.</h2>
-      <p class="section-desc">
-        Dua animasi pendek yang berulang terus. Keduanya digambar dari angka yang sama dengan yang tampil di halaman ini.
-      </p>
+      <h2 class="section-headline" data-i18n="gerak.one-picture-for-the">One picture for the water, one for the fee.</h2>
+      <p class="section-desc" data-i18n="gerak.two-short-loops-that">Two short loops that repeat. Both are drawn from the same sample numbers shown on this page.</p>
       <div class="ls-motion">
         <div class="ls-motion-item">
-          <h3>Debit menentukan alirannya</h3>
-          <p>Tiap garis adalah satu belik. Makin besar debitnya, makin cepat dan makin tebal alirannya: Kalisari (6,1&nbsp;L/dtk) paling deras, Gunungsari (2,1&nbsp;L/dtk) paling pelan. Gunungsari berwarna amber karena berstatus Waspada.</p>
+          <h3 data-i18n="gerak.discharge-sets-the-flow">Discharge sets the flow</h3>
+          <p data-i18n="gerak.each-line-is-one">Each line is one spring. The larger the discharge, the faster and thicker its flow: Kalisari (6.1&nbsp;L/s) is the strongest, Gunungsari (2.1&nbsp;L/s) the weakest. Gunungsari is amber because it carries the turbidity watch.</p>
           <div class="ls-video">
             <video muted loop playsinline preload="none" width="1120" height="700" poster="/videos/aliran-belik.webp" aria-hidden="true" tabindex="-1">
               <source src="/videos/aliran-belik.mp4" type="video/mp4">
               <source src="/videos/aliran-belik.webm" type="video/webm">
             </video>
-            <button class="ls-video-toggle" type="button" data-label="aliran air" aria-label="Jeda animasi aliran air" data-playing="true">
+            <button class="ls-video-toggle" type="button" data-video="flow" aria-label="Pause the water-flow animation" data-playing="true" data-i18n-attr="aria-label:gerak.pause-the-water-flow">
               <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
               <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
             </button>
           </div>
         </div>
         <div class="ls-motion-item">
-          <h3>Satu iuran, dua tujuan</h3>
-          <p>Rp&nbsp;15.000 dibagi menjadi sepuluh titik, masing-masing Rp&nbsp;1.500. Tujuh titik mengalir ke pipa BUMDes dan tiga titik ke sabuk hijau di hulu, sama dengan pembagian 70/30 di aplikasi.</p>
+          <h3 data-i18n="gerak.one-fee-two-destinations">One fee, two destinations</h3>
+          <p data-i18n="gerak.rp-15-000-is">Rp&nbsp;15,000 is divided into ten dots of Rp&nbsp;1,500 each. Seven dots flow to the BUMDes pipes and three to the upland green belt, matching the 70/30 split in the app.</p>
           <div class="ls-video">
             <video muted loop playsinline preload="none" width="1120" height="700" poster="/videos/iuran-70-30.webp" aria-hidden="true" tabindex="-1">
               <source src="/videos/iuran-70-30.mp4" type="video/mp4">
               <source src="/videos/iuran-70-30.webm" type="video/webm">
             </video>
-            <button class="ls-video-toggle" type="button" data-label="pembagian iuran" aria-label="Jeda animasi pembagian iuran" data-playing="true">
+            <button class="ls-video-toggle" type="button" data-video="split" aria-label="Pause the fee-split animation" data-playing="true" data-i18n-attr="aria-label:gerak.pause-the-fee-split">
               <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
               <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
             </button>
@@ -500,30 +612,28 @@
     </section>
 
     <section class="content-section ls-section" id="alur">
-      <h2 class="section-headline">Dari sensor di hulu sampai pohon yang ditanam, satu catatan yang sama.</h2>
-      <p class="section-desc">
-        Setiap bulan berjalan dalam empat langkah. Tiap langkah meninggalkan catatan yang bisa dibuka warga, BUMDes, dan PDAM.
-      </p>
+      <h2 class="section-headline" data-i18n="alur.from-the-sensor-upstream">From the sensor upstream to the tree planted, one shared record.</h2>
+      <p class="section-desc" data-i18n="alur.each-month-runs-in">Each month runs in four steps. Every step leaves a record that residents, the BUMDes and the water utility can open.</p>
       <ol class="ls-steps">
         <li class="ls-step">
           <span class="ls-step-no num">01</span>
-          <h3>Sensor membaca belik</h3>
-          <p>Debit dan kekeruhan lima belik masuk tiap 15 menit. Kekeruhan yang naik memunculkan peringatan sebelum warga merasakannya di keran.</p>
+          <h3 data-i18n="alur.sensor-reads-the-spring">Sensor reads the spring</h3>
+          <p data-i18n="alur.discharge-and-turbidity-from">Discharge and turbidity from the five springs are designed to arrive every 15 minutes. Rising turbidity raises an alert before residents notice it at the tap.</p>
         </li>
         <li class="ls-step">
           <span class="ls-step-no num">02</span>
-          <h3>BUMDes mencatat meteran</h3>
-          <p>Petugas memotret meteran lalu mengetik angkanya. Angka yang lebih kecil dari bulan lalu ditolak oleh aplikasi.</p>
+          <h3 data-i18n="alur.bumdes-records-the-meter">BUMDes records the meter</h3>
+          <p data-i18n="alur.the-officer-photographs-the">The officer photographs the meter, then types the reading. A reading lower than last month's is rejected by the app.</p>
         </li>
         <li class="ls-step">
           <span class="ls-step-no num">03</span>
-          <h3>Warga membayar</h3>
-          <p>Iuran Rp&nbsp;15.000 dibayar lewat QRIS atau tunai ke petugas. Struk digital langsung terbit lengkap dengan pembagian 70/30.</p>
+          <h3 data-i18n="alur.resident-pays">Resident pays</h3>
+          <p data-i18n="alur.the-rp-15-000">The Rp&nbsp;15,000 fee is paid by QRIS or in cash to the officer. A digital receipt follows at once, with the 70/30 split on it.</p>
         </li>
         <li class="ls-step">
           <span class="ls-step-no num">04</span>
-          <h3>Dana kembali ke hulu</h3>
-          <p>Sebanyak 30% masuk kas konservasi. Relawan menanam, donatur menambah bibit, dan Admin PDAM memeriksa laporan serta pencairan dana.</p>
+          <h3 data-i18n="alur.money-goes-back-upstream">Money goes back upstream</h3>
+          <p data-i18n="alur.thirty-percent-goes-to">Thirty percent goes to the conservation fund. Volunteers plant, donors add seedlings, and the PDAM admin reviews reports and fund releases.</p>
         </li>
       </ol>
     </section>
@@ -534,13 +644,11 @@
          ======================================================================== -->
     <section class="ls-band ls-band--soft" id="tampilan">
       <div class="ls-band-inner">
-        <h2 class="section-headline">Kartu pelanggan, struk, sertifikat: tiga layar yang akan dipegang warga dan donatur.</h2>
-        <p class="section-desc">
-          Disusun ulang dari versi peragaan. Ketuk salah satu layar untuk membuka aplikasinya dan mencoba semua alurnya.
-        </p>
+        <h2 class="section-headline" data-i18n="tampilan.customer-card-receipt-certificate">Customer card, receipt, certificate: three screens residents and donors would hold.</h2>
+        <p class="section-desc" data-i18n="tampilan.taken-from-the-demonstrator">Taken from the demonstrator, whose interface is currently Indonesian only. Tap a screen to open the app and try every flow.</p>
         <div class="ls-phones">
         <figure class="ls-phone ls-phone--side">
-          <a class="ls-phone-link" href="/app" aria-label="Buka aplikasi: Beranda dan kartu pelanggan">
+          <a class="ls-phone-link" href="/app" aria-label="Open the app: home and customer card" data-i18n-attr="aria-label:tampilan.open-the-app-home">
             <div class="ls-phone-frame"><span class="ls-phone-island"></span><div class="ls-phone-window">
             <div class="ls-screen" aria-hidden="true">
               <div class="sc-top"></div>
@@ -568,7 +676,7 @@
           </a>
         </figure>
         <figure class="ls-phone ls-phone--main">
-          <a class="ls-phone-link" href="/app" aria-label="Buka aplikasi: Struk digital dengan alokasi dana">
+          <a class="ls-phone-link" href="/app" aria-label="Open the app: digital receipt with fund allocation" data-i18n-attr="aria-label:tampilan.open-the-app-digital">
             <div class="ls-phone-frame"><span class="ls-phone-island"></span><div class="ls-phone-window">
             <div class="ls-screen" aria-hidden="true">
               <div class="sc-top"></div>
@@ -603,7 +711,7 @@
           </a>
         </figure>
         <figure class="ls-phone ls-phone--side">
-          <a class="ls-phone-link" href="/app" aria-label="Buka aplikasi: Sertifikat bibit">
+          <a class="ls-phone-link" href="/app" aria-label="Open the app: seedling certificate" data-i18n-attr="aria-label:tampilan.open-the-app-seedling">
             <div class="ls-phone-frame"><span class="ls-phone-island"></span><div class="ls-phone-window">
             <div class="ls-screen" aria-hidden="true">
               <div class="sc-top"></div>
@@ -636,195 +744,408 @@
          Section 3: 5 Peran Komunitas
          ======================================================================== -->
     <section class="content-section" id="peran">
-      <h2 class="section-headline">Satu ekosistem desa, lima peran yang saling mengunci.</h2>
-      <p class="section-desc">
-        Setiap pengguna masuk dengan otentikasi peran yang tepat untuk menghindari tumpang tindih wewenang di lapangan.
-      </p>
+      <h2 class="section-headline" data-i18n="peran.one-village-ecosystem-five">One village ecosystem, five roles that lock together.</h2>
+      <p class="section-desc" data-i18n="peran.each-user-signs-in">Each user signs in with the role that fits their duty, so authority does not overlap in the field.</p>
       <div class="ls-roles">
         <article class="ls-role">
           <div class="ls-role-head">
-            <h3>Warga Batang</h3>
-            <a class="ls-role-link" href="/app">Buka layar warga &rarr;</a>
+            <h3 data-i18n="peran.residents-of-batang">Residents of Batang</h3>
+            <a class="ls-role-link" href="/app" data-i18n="peran.open-the-resident-screens">Open the resident screens →</a>
           </div>
           <div class="ls-role-body">
-            <p class="ls-role-lead">Kartu pelanggan digital, pembayaran QRIS instan, struk transparan, dan lapor pipa bocor dengan foto.</p>
+            <p class="ls-role-lead" data-i18n="peran.a-digital-customer-card">A digital customer card, instant QRIS payment, a transparent receipt, and leak reports with a photo.</p>
             <ul class="ls-role-list">
-            <li><strong>QRIS 15 menit.</strong> Setelah dibayar, struk terbit tanpa menunggu petugas.</li>
-            <li><strong>Struk digital.</strong> Memuat pembagian 70/30. Bisa dibagikan lewat WhatsApp atau dicetak ke printer termal Bluetooth.</li>
-            <li><strong>Lapor kerusakan.</strong> Foto pipa bocor, pilih jenis kerusakannya, dan tiket masuk ke antrean PDAM.</li>
+            <li data-i18n="peran.qris-15-minutes-once"><strong>QRIS, 15 minutes.</strong> Once paid, the receipt is issued without waiting for an officer.</li>
+            <li data-i18n="peran.digital-receipt-shows-the"><strong>Digital receipt.</strong> Shows the 70/30 split. Share it on WhatsApp or print it on a Bluetooth thermal printer.</li>
+            <li data-i18n="peran.report-damage-photograph-the"><strong>Report damage.</strong> Photograph the leak, pick the type of damage, and the ticket joins the PDAM queue.</li>
             </ul>
           </div>
         </article>
         <article class="ls-role">
           <div class="ls-role-head">
-            <h3>Pengelola BUMDes</h3>
-            <a class="ls-role-link" href="/app">Buka layar BUMDes &rarr;</a>
+            <h3 data-i18n="peran.bumdes-manager">BUMDes manager</h3>
+            <a class="ls-role-link" href="/app" data-i18n="peran.open-the-bumdes-screens">Open the BUMDes screens →</a>
           </div>
           <div class="ls-role-body">
-            <p class="ls-role-lead">Ring progress penagihan per RT, catat angka meteran kubikasi, dan terima pembayaran kas tunai.</p>
+            <p class="ls-role-lead" data-i18n="peran.a-collection-progress-ring">A collection-progress ring per neighbourhood, meter readings in cubic metres, and cash payments.</p>
             <ul class="ls-role-list">
-            <li><strong>Catat meteran.</strong> Foto meteran dan angka kubikasi. Angka yang lebih kecil dari bulan lalu ditolak otomatis.</li>
-            <li><strong>Terima bayar tunai.</strong> Pilih pelanggan, masukkan uang yang diterima, lalu kirim struk ke warga.</li>
+            <li data-i18n="peran.record-the-meter-photo"><strong>Record the meter.</strong> Photo of the meter and the reading in cubic metres. A reading below last month's is rejected automatically.</li>
+            <li data-i18n="peran.take-a-cash-payment"><strong>Take a cash payment.</strong> Pick the customer, enter the cash received, then send the receipt to the resident.</li>
             </ul>
           </div>
         </article>
         <article class="ls-role">
           <div class="ls-role-head">
-            <h3>Relawan Konservasi</h3>
-            <a class="ls-role-link" href="/app">Buka layar relawan &rarr;</a>
+            <h3 data-i18n="peran.conservation-volunteers">Conservation volunteers</h3>
+            <a class="ls-role-link" href="/app" data-i18n="peran.open-the-volunteer-screens">Open the volunteer screens →</a>
           </div>
           <div class="ls-role-body">
-            <p class="ls-role-lead">Peta patroli radius proteksi Tuk Bismo, lapor insiden longsor atau sampah, dan log inventarisasi bibit.</p>
+            <p class="ls-role-lead" data-i18n="peran.a-patrol-map-of">A patrol map of the Tuk Bismo protection radius, landslide and litter incident reports, and a seedling inventory log.</p>
             <ul class="ls-role-list">
-            <li><strong>Patroli dengan geofence.</strong> Tombol mulai patroli baru aktif saat relawan berada di area hutan lindung.</li>
+            <li data-i18n="peran.geofenced-patrol-the-start"><strong>Geofenced patrol.</strong> The start-patrol button only becomes active when the volunteer is inside the protected forest.</li>
             </ul>
           </div>
         </article>
         <article class="ls-role">
           <div class="ls-role-head">
-            <h3>Donatur Hijau</h3>
-            <a class="ls-role-link" href="/app">Buka layar donatur &rarr;</a>
+            <h3 data-i18n="peran.green-donors">Green donors</h3>
+            <a class="ls-role-link" href="/app" data-i18n="peran.open-the-donor-screens">Open the donor screens →</a>
           </div>
           <div class="ls-role-body">
-            <p class="ls-role-lead">Danai bibit pohon sabuk hijau, terima sertifikat digital, dan pantau dokumentasinya.</p>
+            <p class="ls-role-lead" data-i18n="peran.fund-green-belt-seedlings">Fund green-belt seedlings, receive a digital certificate, and follow the documentation.</p>
             <ul class="ls-role-list">
-            <li><strong>Adopsi bibit.</strong> Pilih beringin atau aren, bayar lewat QRIS, dan sertifikat langsung terbit.</li>
+            <li data-i18n="peran.adopt-a-seedling-pick"><strong>Adopt a seedling.</strong> Pick banyan or palm, pay by QRIS, and the certificate is issued at once.</li>
             </ul>
           </div>
         </article>
         <article class="ls-role">
           <div class="ls-role-head">
-            <h3>Admin PDAM</h3>
-            <a class="ls-role-link" href="/app">Buka layar PDAM &rarr;</a>
+            <h3 data-i18n="peran.pdam-admin">PDAM admin</h3>
+            <a class="ls-role-link" href="/app" data-i18n="peran.open-the-pdam-screens">Open the PDAM screens →</a>
           </div>
           <div class="ls-role-body">
-            <p class="ls-role-lead">Monitor debit agregat Batang, validasi aduan pipa rusak, dan sinkronisasi neraca hidrologi regional.</p>
+            <p class="ls-role-lead" data-i18n="peran.monitor-batang-s-aggregate">Monitor Batang's aggregate discharge, validate damage reports, and reconcile the regional water balance.</p>
             <ul class="ls-role-list">
-            <li><strong>Antrean validasi.</strong> Laporan warga dan insiden relawan masuk ke satu antrean. Pencairan dana disetujui setelah RAB-nya ditinjau.</li>
+            <li data-i18n="peran.validation-queue-resident-reports"><strong>Validation queue.</strong> Resident reports and volunteer incidents land in one queue. A fund release is approved once its budget has been reviewed.</li>
             </ul>
           </div>
         </article>
       </div>
-      <p class="ls-note">Data di versi peragaan adalah data contoh. Tidak ada pembayaran sungguhan yang diproses.</p>
+      <p class="ls-note" data-i18n="peran.everything-in-the-demonstrator">Everything in the demonstrator is sample data, and no real payment is processed.</p>
     </section>
 
 
-    <!-- ========================================================================
-         Section: Sabuk hijau
-         ======================================================================== -->
-    <section class="content-section ls-section" id="sabuk-hijau">
-      <h2 class="section-headline">Air di keran ditentukan oleh pohon di lereng.</h2>
-      <p class="section-desc">
-        Dana 30% dan donasi bibit dipakai di hulu untuk tiga pekerjaan yang hasilnya bisa dicek siapa saja.
-      </p>
-      <div class="ls-green">
-        <ol class="ls-pillars">
-          <li>
-            <h3>Menanam</h3>
-            <p>Bibit beringin dan aren, Rp&nbsp;25.000 per bibit. Harga itu sudah termasuk penanaman dan pemantauan berkala.</p>
-          </li>
-          <li>
-            <h3>Menahan erosi</h3>
-            <p>Parit rorak di sepanjang jalur pipa dan lereng, supaya air meresap dan tidak membawa tanah.</p>
-          </li>
-          <li>
-            <h3>Berpatroli</h3>
-            <p>Relawan memeriksa longsor dan sampah di hutan lindung Bismo, lalu melapor lewat aplikasi dengan foto dan lokasi.</p>
-          </li>
-        </ol>
-        <div class="ls-photos">
-          <div class="ls-photo-frame ls-photo-frame--tall"><img src="/images/galeri-hutan.webp" alt="Hutan lindung di hulu tangkapan air" width="1200" height="799" loading="lazy" decoding="async"></div>
-          <div class="ls-photo-frame"><img src="/images/galeri-lanskap.webp" alt="Lereng dan lanskap di atas desa" width="1100" height="619" loading="lazy" decoding="async"></div>
-          <div class="ls-photo-frame"><img src="/images/galeri-hulu.webp" alt="Mata air Tuk Bismo di hulu desa" width="1100" height="655" loading="lazy" decoding="async"></div>
-        </div>
-      </div>
-    </section>
 
     <!-- ========================================================================
          Section: Akses per peran
          ======================================================================== -->
     <section class="ls-band ls-band--dark" id="akses">
       <div class="ls-band-inner">
-      <h2 class="section-headline">Setiap peran masuk dengan cara yang sesuai tanggung jawabnya.</h2>
-      <p class="section-desc">
-        Petugas yang memegang kas dan admin yang memvalidasi dana mendapat lapisan pengaman lebih ketat daripada warga yang hanya membayar iuran.
-      </p>
+      <h2 class="section-headline" data-i18n="akses.each-role-signs-in">Each role signs in in the way its responsibility calls for.</h2>
+      <p class="section-desc" data-i18n="akses.officers-who-handle-cash">Officers who handle cash and admins who validate funds get tighter safeguards than residents who only pay a fee. These are the designed sign-in methods; the demonstrator accepts any code.</p>
       <div class="ls-access">
         <div class="ls-access-row">
-          <div class="ls-access-role">Warga dan Relawan</div>
-          <div class="ls-access-how">Kode 6 digit lewat WhatsApp</div>
-          <div class="ls-access-why">Tanpa kata sandi yang harus diingat. Kode dikirim ke nomor yang terdaftar.</div>
+          <div class="ls-access-role" data-i18n="akses.residents-and-volunteers">Residents and volunteers</div>
+          <div class="ls-access-how" data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</div>
+          <div class="ls-access-why" data-i18n="akses.no-password-to-remember">No password to remember. The code is sent to the registered number.</div>
         </div>
         <div class="ls-access-row">
-          <div class="ls-access-role">Pengelola BUMDes</div>
-          <div class="ls-access-how">PIN petugas 6 digit</div>
-          <div class="ls-access-why">PIN hanya berlaku di perangkat yang didaftarkan BUMDes. Jika lupa, bendahara mengirim PIN sementara.</div>
+          <div class="ls-access-role" data-i18n="peran.bumdes-manager">BUMDes manager</div>
+          <div class="ls-access-how" data-i18n="akses.6-digit-officer-pin">6-digit officer PIN</div>
+          <div class="ls-access-why" data-i18n="akses.the-pin-only-works">The PIN only works on a device the BUMDes has registered. If it is forgotten, the treasurer sends a temporary PIN.</div>
         </div>
         <div class="ls-access-row">
-          <div class="ls-access-role">Donatur Hijau</div>
-          <div class="ls-access-how">Tautan masuk sekali pakai ke surel</div>
-          <div class="ls-access-why">Berlaku 10 menit. Tidak ada kata sandi yang bisa bocor.</div>
+          <div class="ls-access-role" data-i18n="peran.green-donors">Green donors</div>
+          <div class="ls-access-how" data-i18n="akses.one-time-sign-in">One-time sign-in link by email</div>
+          <div class="ls-access-why" data-i18n="akses.valid-for-10-minutes">Valid for 10 minutes. There is no password to leak.</div>
         </div>
         <div class="ls-access-row">
-          <div class="ls-access-role">Admin PDAM</div>
-          <div class="ls-access-how">NIP 18 digit dan kode 2FA</div>
-          <div class="ls-access-why">Kode dari aplikasi autentikator dan berganti tiap 30 detik.</div>
+          <div class="ls-access-role" data-i18n="peran.pdam-admin">PDAM admin</div>
+          <div class="ls-access-how" data-i18n="akses.18-digit-staff-id">18-digit staff ID and a 2FA code</div>
+          <div class="ls-access-why" data-i18n="akses.the-code-comes-from">The code comes from an authenticator app and changes every 30 seconds.</div>
         </div>
       </div>
       </div>
     </section>
+    <!-- ========================================================================
+         Engineering and validation
+         ======================================================================== -->
+    <section class="content-section ls-section" id="validation">
+      <h2 class="section-headline" data-i18n="val.title">What is built, what is a target, what is simulated, and what is still to be proven.</h2>
+      <p class="section-desc" data-i18n="val.desc">Four kinds of statement, kept apart on purpose. A simulated value is never shown as a measured one, and nothing here says the water is safe to drink.</p>
+      <div class="ls-evidence">
+        <div class="ls-ev-col ls-ev-col--built">
+          <h3 data-i18n="val.built.h">Built and checked</h3>
+          <p class="ls-ev-lead" data-i18n="val.built.lead">Exists today and was checked on 29 November 2026.</p>
+          <ul class="ls-ev-list"><li><span data-i18n="val.built.1">A web and mobile demonstrator with five roles, working screens and sample data. You are looking at it.</span></li><li><span data-i18n="val.built.2">31 automated tests pass on the mobile app code.</span></li><li><span data-i18n="val.built.3">87 automated tests pass on the backend API code: sign-in, onboarding, residents and fees, reports and uploads, donations.</span></li><li><span data-i18n="val.built.4">The fee-split rule and the meter-reading check, running on sample data.</span></li></ul>
+        </div>
+        <div class="ls-ev-col ls-ev-col--target">
+          <h3 data-i18n="val.target.h">Design targets</h3>
+          <p class="ls-ev-lead" data-i18n="val.target.lead">Proposed in our plan. None of these has been achieved yet.</p>
+          <ul class="ls-ev-list"><li><span data-i18n="val.target.1">A new sensor reading appears on screen within 60 seconds, and a sensor silent for 15 minutes shows as Offline.</span></li><li><span data-i18n="val.target.2">A paid fee turns to Paid on the resident’s pass within 10 seconds of the payment notice.</span></li><li><span data-i18n="val.target.3">No data leaks between roles, or between one BUMDes and another, tested by signing in as each role.</span></li><li><span data-i18n="val.target.4">Leak tickets answered within 24 hours, with response time and resolution time reported separately.</span></li><li><span data-i18n="val.target.5">A landing page that loads in 2.5 seconds or less on a mid-range phone, with no serious accessibility violations.</span></li></ul>
+        </div>
+        <div class="ls-ev-col ls-ev-col--sim">
+          <h3 data-i18n="val.sim.h">Simulated</h3>
+          <p class="ls-ev-lead" data-i18n="val.sim.lead">Sample values, drawn to show how it would work. They are not measurements.</p>
+          <ul class="ls-ev-list"><li><span data-i18n="val.sim.1">Every spring discharge, turbidity and 7-day trend value on this page.</span></li><li><span data-i18n="val.sim.2">The fee totals in the calculator, the receipts and the donor certificates.</span></li><li><span data-i18n="val.sim.3">The two animations, which are drawn from those sample numbers.</span></li><li><span data-i18n="val.sim.4">All payments. No real money moves in the demonstrator.</span></li></ul>
+        </div>
+        <div class="ls-ev-col ls-ev-col--pending">
+          <h3 data-i18n="val.pending.h">Pending validation</h3>
+          <p class="ls-ev-lead" data-i18n="val.pending.lead">Not yet done. Each needs evidence before we can claim it.</p>
+          <ul class="ls-ev-list"><li><span data-i18n="val.pending.1">Sensor accuracy: calibration against repeated manual discharge measurements, then a 7 to 14 day field log with uptime.</span></li><li><span data-i18n="val.pending.2">A permitted pilot site, with agreements from a village enterprise and the water utility.</span></li><li><span data-i18n="val.pending.3">A real QRIS merchant account, a sign-in code provider and a data-hosting decision.</span></li><li><span data-i18n="val.pending.4">Offline sync for volunteers, tested in real field conditions.</span></li><li><span data-i18n="val.pending.5">Interviews with water-utility, village and donor users, and price discussions.</span></li><li><span data-i18n="val.pending.6">Any claim about ecological impact, which needs a baseline, a control site and a long enough record.</span></li><li><span data-i18n="val.pending.7">A security and privacy review covering phone numbers, photos and locations.</span></li></ul>
+        </div>
+      </div>
+      <div class="ls-limits">
+        <h3 data-i18n="val.limits-h">Limits we already know about</h3>
+        <ul class="ls-pains">
+          <li><p data-i18n="val.lim1"><strong>Level is not discharge.</strong> A stage reading becomes a flow figure only through a site-specific rating curve.<sup><a href="#ref-1">[1]</a></sup></p></li>
+          <li><p data-i18n="val.lim2"><strong>Greenness is not water.</strong> Satellite vegetation indices show how green the slope is, not how much water it yields.</p></li>
+          <li><p data-i18n="val.lim3"><strong>Restoration can cut water yield.</strong> The outcome depends on site, species and scale.<sup><a href="#ref-2">[2]</a></sup></p></li>
+          <li><p data-i18n="val.lim4"><strong>A photo and a GPS point are not proof against fraud.</strong> They need server logs, a reviewer and random audits on top.</p></li>
+          <li><p data-i18n="val.lim5"><strong>A fast reply is not a fixed leak.</strong> Response time and resolution time are different numbers and are reported separately.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         Impact
+         ======================================================================== -->
+    <section class="content-section ls-section" id="impact">
+      <h2 class="section-headline" data-i18n="imp.title">Who would benefit, and how we would know.</h2>
+      <p class="section-desc" data-i18n="imp.desc">These are intended benefits. None has been measured yet, so each indicator below says how it would be measured and where it stands.</p>
+      <div class="ls-problem">
+        <div>
+          <h3 data-i18n="imp.who-h">Intended beneficiaries</h3>
+          <ul class="ls-pains">
+            <li><p data-i18n="imp.b1"><strong>Households on a spring system.</strong> A fee they can follow, and leaks that are reported and tracked.</p></li>
+            <li><p data-i18n="imp.b2"><strong>Village enterprises (BUMDes).</strong> Less hand-copying of meters and cash, and a ledger that reconciles.</p></li>
+            <li><p data-i18n="imp.b3"><strong>The water utility (PDAM).</strong> One queue for reports and fund requests, with an audit trail.</p></li>
+            <li><p data-i18n="imp.b4"><strong>Volunteers and donors.</strong> Field work and gifts that leave checkable evidence.</p></li>
+            <li><p data-i18n="imp.b5"><strong>The catchment itself.</strong> A way to learn whether upstream work helps, once there is a baseline and a control.</p></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="imp.ind-h">Indicators we plan to measure</h3>
+          <div class="ls-ind">
+            <div class="ls-ind-row">
+          <div class="ls-ind-name" data-i18n="imp.i1.n">Fee reconciliation gap</div>
+          <div class="ls-ind-how" data-i18n="imp.i1.h">Recorded payments against deposits, per BUMDes.</div>
+          <div class="ls-ind-st"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></div>
+        </div>
+            <div class="ls-ind-row">
+          <div class="ls-ind-name" data-i18n="imp.i2.n">Share of fees reaching the conservation fund</div>
+          <div class="ls-ind-how" data-i18n="imp.i2.h">Ledger lines against actual transfers. 30% is the rule, not a result.</div>
+          <div class="ls-ind-st"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></div>
+        </div>
+            <div class="ls-ind-row">
+          <div class="ls-ind-name" data-i18n="imp.i3.n">Ticket response and resolution time</div>
+          <div class="ls-ind-how" data-i18n="imp.i3.h">Timestamps from report to first reply, and to closure.</div>
+          <div class="ls-ind-st"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></div>
+        </div>
+            <div class="ls-ind-row">
+          <div class="ls-ind-name" data-i18n="imp.i4.n">Seedlings planted and surviving</div>
+          <div class="ls-ind-how" data-i18n="imp.i4.h">Planting evidence, then survival checks at later dates.</div>
+          <div class="ls-ind-st"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></div>
+        </div>
+            <div class="ls-ind-row">
+          <div class="ls-ind-name" data-i18n="imp.i5.n">Sensor uptime</div>
+          <div class="ls-ind-how" data-i18n="imp.i5.h">Reported on its own, never as an ecological result.</div>
+          <div class="ls-ind-st"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></div>
+        </div>
+            <div class="ls-ind-row">
+          <div class="ls-ind-name" data-i18n="imp.i6.n">Spring discharge trend</div>
+          <div class="ls-ind-how" data-i18n="imp.i6.h">Only after calibration, with a baseline and a control site.</div>
+          <div class="ls-ind-st"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></div>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         Section: Sabuk hijau
+         ======================================================================== -->
+    <section class="content-section ls-section" id="sabuk-hijau">
+      <h2 class="section-headline" data-i18n="sabuk-hijau.the-slope-above-the">The slope above the village is part of the water system.</h2>
+      <p class="section-desc" data-i18n="sabuk-hijau.the-30-fund-and">The 30% fund and seedling donations are spent upstream on three kinds of work whose records anyone can check.</p>
+      <div class="ls-green">
+        <ol class="ls-pillars">
+          <li>
+            <h3 data-i18n="sabuk-hijau.planting">Planting</h3>
+            <p data-i18n="sabuk-hijau.banyan-and-palm-seedlings">Banyan and palm seedlings at a working price of Rp&nbsp;25,000 each, planting and periodic monitoring included (to be confirmed).</p>
+          </li>
+          <li>
+            <h3 data-i18n="sabuk-hijau.holding-back-erosion">Holding back erosion</h3>
+            <p data-i18n="sabuk-hijau.rorak-trenches-along-the">Rorak trenches along the pipe route and the slope, so water soaks in and runoff carries less soil.</p>
+          </li>
+          <li>
+            <h3 data-i18n="sabuk-hijau.patrolling">Patrolling</h3>
+            <p data-i18n="sabuk-hijau.volunteers-check-for-landslides">Volunteers check for landslides and litter in the Bismo protected forest, then report through the app with a photo and location.</p>
+          </li>
+        </ol>
+        <div class="ls-photos">
+          <div class="ls-photo-frame ls-photo-frame--tall"><img src="/images/galeri-hutan.webp" alt="Protected forest in the upper catchment" width="1200" height="799" loading="lazy" decoding="async" data-i18n-attr="alt:sabuk-hijau.protected-forest-in-the"></div>
+          <div class="ls-photo-frame"><img src="/images/galeri-lanskap.webp" alt="Slope and landscape above the village" width="1100" height="619" loading="lazy" decoding="async" data-i18n-attr="alt:sabuk-hijau.slope-and-landscape-above"></div>
+          <div class="ls-photo-frame"><img src="/images/galeri-hulu.webp" alt="The Tuk Bismo spring in the upper catchment" width="1100" height="655" loading="lazy" decoding="async" data-i18n-attr="alt:sabuk-hijau.the-tuk-bismo-spring"></div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================================================================
+         Market and differentiation
+         ======================================================================== -->
+    <section class="content-section ls-section" id="market">
+      <h2 class="section-headline" data-i18n="mkt.title">Who it is for, and what already exists.</h2>
+      <p class="section-desc" data-i18n="mkt.desc">BelikHub does not enter an empty field. Water sensors, spring maps, restoration groups and payment schemes all have examples. The table is from our desk research on public sources, checked on 9 November 2026.</p>
+      <div class="ls-problem">
+        <div>
+          <h3 data-i18n="mkt.who-h">Who we think would adopt it</h3>
+          <ul class="ls-pains">
+            <li><p data-i18n="mkt.a1"><strong>Village enterprises (BUMDes).</strong> Managers of piped village water who collect fees and keep pipes running.</p></li>
+            <li><p data-i18n="mkt.a2"><strong>Regional water utilities (PDAM).</strong> Receivers of reports and approvers of maintenance funds.</p></li>
+            <li><p data-i18n="mkt.a3"><strong>Local governments.</strong> Overseers of village water and spring protection.</p></li>
+            <li><p data-i18n="mkt.a4"><strong>Donors, CSR and NGOs.</strong> Funders of conservation who want to see where the money went.</p></li>
+          </ul>
+          <p class="ls-note" data-i18n="mkt.hyp">These are hypotheses. We have not yet interviewed buyers, and no price, letter of intent or contract exists. How the project would sustain itself is still to be decided.</p>
+        </div>
+        <div>
+          <h3 data-i18n="mkt.diff-h">Where we think BelikHub differs</h3>
+          <ul class="ls-pains">
+            <li><p data-i18n="mkt.d1"><strong>One loop at spring level.</strong> A recorded condition leads to a task with an owner and deadline.</p></li>
+            <li><p data-i18n="mkt.d2"><strong>Spending tied to the task.</strong> Cost and funding source sit on the ticket.</p></li>
+            <li><p data-i18n="mkt.d3"><strong>Evidence a stranger can check.</strong> Time, place, person and reviewer are stored with the work.</p></li>
+            <li><p data-i18n="mkt.d4"><strong>Reports that state their limits.</strong> Each per-spring report says what the data cannot show.</p></li>
+          </ul>
+          <p class="ls-note" data-i18n="mkt.absence">We have not found a source describing this full loop for community springs, but that is not proof that none exists. We will test it by comparison, interviews and a pilot.</p>
+        </div>
+      </div>
+      <div class="ls-table-wrap" role="region" tabindex="0" aria-label="Existing programmes (scrolls sideways on small screens)" data-i18n-attr="aria-label:mkt.tablabel">
+        <table class="ls-table">
+          <caption class="ls-sr-only" data-i18n="mkt.cap">What already exists, and what it means for BelikHub</caption>
+          <thead><tr>
+            <th scope="col" data-i18n="mkt.th1">Programme</th>
+            <th scope="col" data-i18n="mkt.th2">Published focus</th>
+            <th scope="col" data-i18n="mkt.th3">What it means for BelikHub</th>
+          </tr></thead>
+          <tbody>
+          <tr>
+            <th scope="row" translate="no">Jaga Semesta / SpringHub</th>
+            <td><span data-i18n="mkt.p1.f">Spring restoration, community engagement and SpringHub data contributions.</span></td>
+            <td><span data-i18n="mkt.p1.m">Closest in mission. Restoration and community mapping are not new, and it could be a partner.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">Komodo Water</th>
+            <td><span data-i18n="mkt.p2.f">Water access, integrated water management and a water data platform with GIS.</span></td>
+            <td><span data-i18n="mkt.p2.m">We cannot claim a first water-data platform.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">Mertani WQMS</th>
+            <td><span data-i18n="mkt.p3.f">IoT water-quality monitoring; published parameters include discharge.</span></td>
+            <td><span data-i18n="mkt.p3.m">Monitoring discharge is not a novelty.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">Daun Biru MONITA ONLIMO</th>
+            <td><span data-i18n="mkt.p4.f">Online, real-time water-quality monitoring with sensors and a database.</span></td>
+            <td><span data-i18n="mkt.p4.m">Real-time monitoring is not our main claim.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">KLH/BPLH PPEPD</th>
+            <td><span data-i18n="mkt.p5.f">A national spring portal with dashboards and prioritisation.</span></td>
+            <td><span data-i18n="mkt.p5.m">We should complement a national registry, not compete with it.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">Perum Jasa Tirta II, SISDA</th>
+            <td><span data-i18n="mkt.p6.f">Operations, maintenance, spatial data, monitoring and telemetry for water resources.</span></td>
+            <td><span data-i18n="mkt.p6.m">A data-plus-maintenance concept already exists in the water-resources sector.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">Payment for ecosystem services (Cidanau, Pusur)</th>
+            <td><span data-i18n="mkt.p7.f">Contracts or intermediaries that move payments from downstream water users to upstream groups.</span></td>
+            <td><span data-i18n="mkt.p7.m">Financing conservation through water users exists. Governance and payment trust have to be strong.</span></td>
+          </tr><tr>
+            <th scope="row" translate="no">Desa Peduli Sumber Air, Menabung Air Foundation</th>
+            <td><span data-i18n="mkt.p8.f">Village protection programmes, monitoring and participation; education and infiltration.</span></td>
+            <td><span data-i18n="mkt.p8.m">Community governance exists. Interventions must suit the site.</span></td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         Roadmap
+         ======================================================================== -->
+    <section class="content-section ls-section" id="roadmap">
+      <h2 class="section-headline" data-i18n="road.title">From concept to pilot: where we are.</h2>
+      <p class="section-desc" data-i18n="road.desc">No dates are promised here. Each step shows its real status, and the next ones depend on permissions and partners we do not have yet.</p>
+      <ol class="ls-roadmap">
+        <li class="ls-road"><span class="ls-chip ls-chip--done" data-i18n="chip.done">Done</span><h3 data-i18n="road.r1.n">Concept and desk research</h3><p data-i18n="road.r1.d">Problem framing, a risk audit and a comparison of 12 existing programmes, using public sources checked on 9 November 2026.</p></li>
+        <li class="ls-road"><span class="ls-chip ls-chip--built" data-i18n="chip.built">Built</span><h3 data-i18n="road.r2.n">Interactive demonstrator</h3><p data-i18n="road.r2.d">Web and mobile app with five roles and sample data, covered by 31 mobile and 87 backend automated tests.</p></li>
+        <li class="ls-road"><span class="ls-chip ls-chip--dev" data-i18n="chip.dev">In development</span><h3 data-i18n="road.r3.n">Backend, accounts and payment sandbox</h3><p data-i18n="road.r3.d">The API code exists and is tested, but it is not connected to this site. Real sign-in, a payment sandbox and hosting come next.</p></li>
+        <li class="ls-road"><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h3 data-i18n="road.r4.n">Sensor prototype and calibration</h3><p data-i18n="road.r4.d">Build one Belik Sense unit, compare it with repeated manual discharge measurements and keep a 7 to 14 day log.</p></li>
+        <li class="ls-road"><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h3 data-i18n="road.r5.n">A permitted pilot</h3><p data-i18n="road.r5.d">One spring and one village, with permission and agreements from the village enterprise and the water utility.</p></li>
+        <li class="ls-road"><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h3 data-i18n="road.r6.n">Evaluation</h3><p data-i18n="road.r6.d">A baseline and a control site before judging any ecological effect. Response and resolution times reported separately.</p></li>
+      </ol>
+    </section>
+
 
     <!-- ========================================================================
          Section: Tanya jawab
          ======================================================================== -->
     <section class="content-section ls-section" id="tanya">
-      <h2 class="section-headline">Hal-hal yang biasanya ditanyakan lebih dulu.</h2>
+      <h2 class="section-headline" data-i18n="tanya.what-people-usually-ask">What people usually ask first.</h2>
       <div class="ls-faq">
         <details>
-          <summary>Berapa iuran yang harus dibayar warga?</summary>
-          <p>Rp&nbsp;15.000 per sambungan rumah tangga setiap bulan. Dari jumlah itu, Rp&nbsp;10.500 untuk operasional jaringan dan pipa BUMDes, dan Rp&nbsp;4.500 untuk kas konservasi hulu.</p>
+          <summary data-i18n="tanya.how-much-does-a">How much does a resident pay?</summary>
+          <p data-i18n="tanya.rp-15-000-per">Rp&nbsp;15,000 per household connection each month. Of that, Rp&nbsp;10,500 goes to network and BUMDes pipe operations, and Rp&nbsp;4,500 to the upland conservation fund.</p>
         </details>
         <details>
-          <summary>Bagaimana kalau saya tidak memakai QRIS?</summary>
-          <p>Iuran bisa dibayar tunai ke petugas BUMDes. Petugas mencatat pembayarannya di aplikasi dan struk digital dikirim ke warga lewat WhatsApp.</p>
+          <summary data-i18n="tanya.what-if-i-don">What if I don't use QRIS?</summary>
+          <p data-i18n="tanya.the-fee-can-be">The fee can be paid in cash to a BUMDes officer. The officer records the payment in the app and a digital receipt reaches the resident on WhatsApp.</p>
         </details>
         <details>
-          <summary>Apa yang terjadi kalau sinyal hilang saat melapor?</summary>
-          <p>Foto disimpan di ponsel dan terkirim otomatis saat sinyal kembali.</p>
+          <summary data-i18n="tanya.what-happens-if-the">What happens if the signal drops while reporting?</summary>
+          <p data-i18n="tanya.the-photo-is-kept">The photo is kept on the phone and sent automatically when the signal returns.</p>
         </details>
         <details>
-          <summary>Berapa nilai satu bibit dan kapan sertifikatnya terbit?</summary>
-          <p>Satu bibit beringin atau aren bernilai Rp&nbsp;25.000, sudah termasuk penanaman dan pemantauan berkala. Sertifikat digital terbit langsung setelah pembayaran QRIS diterima.</p>
+          <summary data-i18n="tanya.what-is-one-seedling">What is one seedling worth, and when is the certificate issued?</summary>
+          <p data-i18n="tanya.one-banyan-or-palm">One banyan or palm seedling is priced at Rp&nbsp;25,000 (a working price), planting and periodic monitoring included. The digital certificate is issued as soon as the QRIS payment is received.</p>
         </details>
         <details>
-          <summary>Bagaimana donatur tahu bibitnya tumbuh?</summary>
-          <p>Halaman Dampak menampilkan foto dari relawan dan citra satelit untuk setiap pemantauan, dilengkapi jadwal tanam.</p>
+          <summary data-i18n="tanya.how-would-a-donor">How would a donor know the seedling is growing?</summary>
+          <p data-i18n="tanya.the-impact-page-is">The Impact page is designed to show volunteer photos and a planting schedule for each check. Satellite vegetation indices are a later option, and they show greenness only, not water yield.</p>
         </details>
         <details>
-          <summary>Siapa yang memeriksa laporan dan pencairan dana?</summary>
-          <p>Admin PDAM Batang. Laporan warga dan insiden relawan masuk ke satu antrean validasi, dan pencairan dana pemeliharaan disetujui setelah RAB-nya ditinjau.</p>
+          <summary data-i18n="tanya.who-checks-reports-and">Who checks reports and fund releases?</summary>
+          <p data-i18n="tanya.in-the-design-the">In the design, the PDAM Batang admin. Resident reports and volunteer incidents land in one validation queue, and maintenance funds are released once the budget has been reviewed.</p>
         </details>
         <details>
-          <summary>Apakah aplikasi ini sudah dipakai di desa?</summary>
-          <p>Belum. Versi yang bisa dibuka sekarang adalah peragaan dengan data contoh, dibuat untuk menguji alur dan tampilannya. Angka di halaman ini mengikuti data contoh yang sama.</p>
+          <summary data-i18n="tanya.is-the-app-already">Is the app already in use in a village?</summary>
+          <p data-i18n="tanya.not-yet-the-version">Not yet. The version you can open now is a demonstrator with sample data, built to test the flows and the screens. The numbers on this page follow the same sample data.</p>
         </details>
       </div>
     </section>
+    <!-- ========================================================================
+         Mission and team
+         ======================================================================== -->
+    <section class="content-section ls-section" id="team">
+      <h2 class="section-headline" data-i18n="team.title">Why we are building this.</h2>
+      <div class="ls-problem">
+        <div>
+          <h3 data-i18n="team.mission-h">Mission</h3>
+          <p class="ls-role-lead" data-i18n="team.mission">To keep community springs healthy and village water fees fair, by making the work, the money and the evidence visible to everyone who depends on them.</p>
+          <h3 class="ls-h3-gap" data-i18n="team.vision-h">Long-term vision</h3>
+          <p class="ls-role-lead" data-i18n="team.vision">A tested, replicable way for villages to account for their springs, which other communities can adopt and judges can check.</p>
+        </div>
+        <div>
+          <h3 data-i18n="team.values-h">How we work</h3>
+          <ul class="ls-pains">
+            <li><p data-i18n="team.v1"><strong>Say what is proven.</strong> Built, target, simulated and pending are kept apart.</p></li>
+            <li><p data-i18n="team.v2"><strong>Keep ownership local.</strong> Villagers and their enterprise decide; the system keeps the record.</p></li>
+            <li><p data-i18n="team.v3"><strong>Keep the numbers open.</strong> One set of figures for residents, the enterprise and the utility.</p></li>
+          </ul>
+          <p class="ls-note" data-i18n="team.members">The names and roles of the team members are not published on this page yet.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         References
+         ======================================================================== -->
+    <section class="content-section ls-section" id="references">
+      <h2 class="section-headline" data-i18n="ref.title">References</h2>
+      <p class="section-desc" data-i18n="ref.desc">Sources for the technical and scientific statements on this page. Project facts come from our own documents and tests.</p>
+      <ol class="ls-refs">
+        <li id="ref-1" data-i18n="ref.1">U.S. Geological Survey. <i>How Streamflow is Measured.</i> Water Science School. <a href="https://www.usgs.gov/water-science-school/science/how-streamflow-measured" rel="noopener">usgs.gov</a></li>
+        <li id="ref-2" data-i18n="ref.2">Filoso S, Bezerra MO, Weiss KCB, Palmer MA (2017). Impacts of forest restoration on water yield: a systematic review. <i>PLOS ONE</i> 12(8): e0183210. <a href="https://doi.org/10.1371/journal.pone.0183210" rel="noopener">doi:10.1371/journal.pone.0183210</a></li>
+        <li id="ref-3" data-i18n="ref.3">Smokorowski KE, Randall RG (2017). Cautions on using the Before-After-Control-Impact design in environmental effects monitoring programs. <i>FACETS</i> 2: 212–232. <a href="https://doi.org/10.1139/facets-2016-0058" rel="noopener">doi:10.1139/facets-2016-0058</a></li>
+        <li id="ref-4" data-i18n="ref.4">United Nations. <i>Sustainable Development Goal 6: clean water and sanitation</i>, targets 6.6 and 6.b. <a href="https://sdgs.un.org/goals/goal6" rel="noopener">sdgs.un.org</a></li>
+        <li id="ref-5" data-i18n="ref.5">BelikHub team (2026). Comparison of 12 existing spring, water-data and conservation-finance programmes, from public sources checked on 9 November 2026. Internal document.</li>
+      </ol>
+    </section>
+
 
     <!-- ========================================================================
          Closing band
          ======================================================================== -->
     <section class="ls-band ls-band--dark" id="dampak">
       <div class="ls-band-inner ls-close">
-        <h2 class="section-headline">Dari kearifan lokal Belik menuju tata kelola hidrologi modern.</h2>
-        <p class="section-desc">
-          BelikHub menghubungkan tradisi gotong royong perawatan mata air pegunungan dengan akuntansi hidrologi digital yang dapat diuji dan direplikasi.
-        </p>
-        <div class="ls-cta-row">
-          <a class="ls-btn ls-btn--light" href="/app">Buka Web App</a>
-          <a class="ls-btn ls-btn--ghost" href="/board">Lihat Design Board</a>
-          <a class="ls-link-quiet" href="#mata-air">Kembali ke data mata air &uarr;</a>
-        </div>
+        <h2 class="section-headline" data-i18n="dampak.from-local-belik-tradition">From local belik tradition to modern hydrological governance.</h2>
+        <p class="section-desc" data-i18n="dampak.belikhub-joins-the-community">BelikHub joins the community tradition of caring for mountain springs with digital water accounting that can be tested and replicated.</p>
+        <div class="ls-cta-row" data-i18n="dampak.open-the-web-app"><a class="ls-btn ls-btn--light" href="/app">Open the web app</a> <a class="ls-btn ls-btn--ghost" href="/board">See the design board</a> <a class="ls-link-quiet" href="#mata-air">Back to the spring data ↑</a></div>
       </div>
     </section>
   </main>
@@ -837,42 +1158,45 @@
     <div class="ls-footer-inner">
       <div>
         <div class="ls-footer-brand"><span class="type-alt">Belik</span>Hub</div>
-        <p class="ls-footer-tag">Mata air terjaga, iuran transparan. Kabupaten Batang, bersama PDAM Batang.</p>
+        <p class="ls-footer-tag" data-i18n="footer.springs-kept-in-good">Springs kept in good order, fees in the open. Designed for Kabupaten Batang.</p>
       </div>
       <div>
-        <h3>Halaman</h3>
+        <h3 data-i18n="footer.pages">Pages</h3>
         <ul>
-          <li><a href="#mata-air">Data mata air</a></li>
-          <li><a href="#retribusi">Retribusi 70/30</a></li>
-          <li><a href="#alur">Alur satu bulan</a></li>
-          <li><a href="#peran">Lima peran</a></li>
+          <li data-i18n="footer.spring-data"><a href="#mata-air">Spring data</a></li>
+          <li data-i18n="footer.70-30-fee"><a href="#retribusi">70/30 fee</a></li>
+          <li data-i18n="footer.a-month-step-by"><a href="#alur">A month, step by step</a></li>
+          <li data-i18n="footer.five-roles"><a href="#peran">Five roles</a></li>
+          <li data-i18n="footer.validation"><a href="#validation">Validation</a></li>
+          <li data-i18n="footer.roadmap"><a href="#roadmap">Roadmap</a></li>
         </ul>
       </div>
       <div>
-        <h3>Aplikasi</h3>
+        <h3 data-i18n="footer.app">App</h3>
         <ul>
-          <li><a href="/app">Buka web app</a></li>
-          <li><a href="/board">Design board</a></li>
-          <li><a href="#akses">Akses &amp; keamanan</a></li>
+          <li data-i18n="footer.open-the-web-app"><a href="/app">Open the web app</a></li>
+          <li data-i18n="footer.design-board"><a href="/board">Design board</a></li>
+          <li data-i18n="footer.access-security"><a href="#akses">Access &amp; security</a></li>
         </ul>
       </div>
       <div>
-        <h3>Bantuan</h3>
+        <h3 data-i18n="footer.help">Help</h3>
         <ul>
-          <li><a href="#tanya">Tanya jawab</a></li>
-          <li><a href="#sabuk-hijau">Sabuk hijau</a></li>
-          <li><a href="#dampak">Dampak</a></li>
+          <li data-i18n="footer.faq"><a href="#tanya">FAQ</a></li>
+          <li data-i18n="footer.green-belt"><a href="#sabuk-hijau">Green belt</a></li>
+          <li data-i18n="footer.impact"><a href="#impact">Impact</a></li>
+          <li data-i18n="footer.references"><a href="#references">References</a></li>
         </ul>
       </div>
     </div>
-    <div class="ls-footer-bottom">
-      <span>&copy; 2026 BelikHub Batang</span>
-      <span>Versi peragaan dengan data contoh</span>
-    </div>
+    <div class="ls-footer-bottom" data-i18n="footer.2026-belikhub-batang-demonstrator"><span>© 2026 BelikHub Batang</span> <span>Demonstrator version with sample data</span></div>
   </footer>
 
   <!-- Interactive Apple / Samara JavaScript -->
   <script src="/assets/apple-samara.js"></script>
+  <script src="/assets/i18n-id.js" defer></script>
+  <script src="/assets/i18n.js" defer></script>
   <script src="/assets/landing-motion.js" defer></script>
+  <script src="/assets/journey.js" defer></script>
 </body>
 </html>
