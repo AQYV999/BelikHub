@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="meta.belikhub-accountable-spring-care">BelikHub: Accountable Spring Care for Village Water in Batang</title>
-  <meta name="description" content="A demonstrator that links spring-condition records, village water-fee accounting (BUMDes Rp 15,000/month) and green-belt action in Batang, with the data shown as clearly labelled sample data." data-i18n-attr="content:meta.a-demonstrator-that-links">
+  <meta name="description" content="A prototype that links spring-condition records, village water-fee accounting (BUMDes Rp 15,000/month) and green-belt action in Batang, with the data shown as clearly labelled sample data." data-i18n-attr="content:meta.a-demonstrator-that-links">
   <meta name="theme-color" content="#0e4a43">
 
   <!-- OpenGraph Metadata -->
-  <meta property="og:title" content="BelikHub: Accountable Spring Care, From Upstream to the Village Tap" data-i18n-attr="content:meta.belikhub-accountable-spring-care-2">
-  <meta property="og:description" content="Spring monitoring, a transparent 70/30 BUMDes water fee and green-belt action for Kabupaten Batang. Demonstrator with sample data." data-i18n-attr="content:meta.spring-monitoring-a-transparent">
+  <meta property="og:title" content="BelikHub: Protected springs. Transparent water governance." data-i18n-attr="content:meta.belikhub-accountable-spring-care-2">
+  <meta property="og:description" content="Spring monitoring, a transparent 70/30 BUMDes water fee and green-belt action for Kabupaten Batang. Prototype with sample data." data-i18n-attr="content:meta.spring-monitoring-a-transparent">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://deploytovercel-nine.vercel.app/">
   <meta property="og:site_name" content="BelikHub">
@@ -37,12 +37,13 @@
   <link rel="stylesheet" href="/assets/landing-richer.css">
   <link rel="stylesheet" href="/assets/landing-motion.css">
   <link rel="stylesheet" href="/assets/showcase.css">
+  <link rel="stylesheet" href="/assets/explore.css">
 </head>
 <body class="page-standard">
   <a class="ls-skip" href="#main" data-i18n="page.skip-to-content">Skip to content</a>
 
   <!-- ========================================================================
-       Navigation: four places, one action
+       Navigation: five places, one action
        ======================================================================== -->
   <nav class="main-navigation" id="main-navigation" aria-label="Main menu" data-i18n-attr="aria-label:main-navigation.main-menu">
     <div class="main-navigation-bar">
@@ -57,10 +58,11 @@
 
       <div class="main-navigation-menu mobile-hidden">
         <div class="main-navigation-menu-indicator" id="nav-indicator" aria-hidden="true"></div>
-        <a class="main-navigation-menu-link" href="#innovation" data-spy="innovation" data-i18n="nav.innovation">Innovation</a>
-        <a class="main-navigation-menu-link" href="#journey" data-spy="journey" data-i18n="nav.how">How it works</a>
-        <a class="main-navigation-menu-link" href="#proof" data-spy="proof" data-i18n="nav.proof">Proof</a>
-        <a class="main-navigation-menu-link" href="#impact" data-spy="impact" data-i18n="nav.impact-team">Impact &amp; team</a>
+        <a class="main-navigation-menu-link" href="#system" data-spy="system" data-i18n="nav.system">System</a>
+        <a class="main-navigation-menu-link" href="#springs" data-spy="springs" data-i18n="nav.springs">Springs</a>
+        <a class="main-navigation-menu-link" href="#governance" data-spy="governance" data-i18n="nav.governance">Governance</a>
+        <a class="main-navigation-menu-link" href="#platform" data-spy="platform" data-i18n="nav.platform">Platform</a>
+        <a class="main-navigation-menu-link" href="#impact" data-spy="impact" data-i18n="nav.impact">Impact</a>
       </div>
 
       <div class="main-navigation-actions">
@@ -75,10 +77,11 @@
 
     <div class="ls-mobile-menu" id="mobile-menu">
       <div class="ls-lang ls-lang--menu" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label"><button type="button" class="ls-lang-btn" data-lang="en" lang="en" aria-pressed="true">EN</button><span class="ls-lang-sep" aria-hidden="true">|</span><button type="button" class="ls-lang-btn" data-lang="id" lang="id" aria-pressed="false">ID</button></div>
-      <a href="#innovation" data-i18n="nav.innovation">Innovation</a>
-      <a href="#journey" data-i18n="nav.how">How it works</a>
-      <a href="#proof" data-i18n="nav.proof">Proof</a>
-      <a href="#impact" data-i18n="nav.impact-team">Impact &amp; team</a>
+      <a href="#system" data-i18n="nav.system">System</a>
+      <a href="#springs" data-i18n="nav.springs">Springs</a>
+      <a href="#governance" data-i18n="nav.governance">Governance</a>
+      <a href="#platform" data-i18n="nav.platform">Platform</a>
+      <a href="#impact" data-i18n="nav.impact">Impact</a>
       <a class="ls-mobile-menu-cta" href="/app" data-i18n="main-navigation.open-the-app">Open the app →</a>
     </div>
   </nav>
@@ -86,17 +89,18 @@
   <main id="main">
 
     <!-- ========================================================================
-         HERO: one line, one picture
+         1. HERO
          ======================================================================== -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero-inner">
         <div class="hero-copy">
-          <h1 class="hero-title" id="hero-title" data-i18n="hero.title">Spring care, <span>on the&nbsp;record.</span></h1>
-          <p class="hero-lead" data-i18n="hero.lead">From a village spring to proof the work was done. One loop anyone can check.</p>
+          <h1 class="hero-title" id="hero-title" data-i18n="hero.title">Protected springs. <span>Transparent water governance.</span></h1>
+          <p class="hero-lead" data-i18n="hero.lead">Spring monitoring, an open 70/30 water fee and green-belt work for Batang. A working prototype that runs on sample data.</p>
           <div class="ls-cta-row">
-            <a class="ls-btn ls-btn--light" href="#journey" data-i18n="hero.cta-how">See how it works</a>
-            <a class="ls-btn ls-btn--ghost" href="/app" data-i18n="hero.cta-app">Open the app →</a>
+            <a class="ls-btn ls-btn--light" href="#system" data-i18n="hero.cta-system">Explore the system</a>
+            <a class="ls-btn ls-btn--ghost" href="/app" data-i18n="hero.cta-app">View the application →</a>
           </div>
+          <p class="hero-disclosure"><span class="ls-chip ls-chip--sim" data-i18n="hero.chip">Prototype · sample data</span> <span data-i18n="hero.tag">No live sensors, real payments or field results yet.</span></p>
         </div>
         <svg class="hero-art" viewBox="0 0 760 700" role="img" aria-label="A spring on the slope, water running down to the village, and the fee returning upstream to the forest" data-i18n-attr="aria-label:hero.art">
           <g class="ha-contours" fill="none">
@@ -108,6 +112,7 @@
             <path d="M-20 600C100 570 240 640 380 600S620 520 780 560"/>
           </g>
           <path class="ha-return" d="M590 560C720 520 730 330 660 215" pathLength="1"/>
+          <path class="ha-arrow" d="M660 215L676.3 226.3L662.5 234.7Z"/>
           <path class="ha-water" d="M150 140C150 250 310 240 340 340S520 440 560 560" pathLength="1"/>
           <path class="ha-flow" d="M150 140C150 250 310 240 340 340S520 440 560 560" pathLength="1"/>
           <g class="ha-spring" transform="translate(150 140)">
@@ -124,117 +129,33 @@
           </g>
         </svg>
       </div>
-      <p class="hero-tag"><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span> <span data-i18n="hero.tag">Demonstrator for Kabupaten Batang. Nothing on this page is a field measurement.</span></p>
     </section>
 
     <!-- ========================================================================
-         1. INNOVATION: the loop, then the fee
+         2. THE BELIKHUB SYSTEM: Monitor, Govern, Restore
          ======================================================================== -->
-    <section class="scene" id="innovation" aria-labelledby="innovation-title">
-      <div class="scene-head">
-        <h2 class="display" id="innovation-title" data-i18n="sc.in.title">One loop, from a spring to proof.</h2>
-        <p class="lead" data-i18n="sc.in.lead">Village springs run on goodwill, and little of it leaves a record. In BelikHub every task gets an owner, a cost and evidence anyone can check.</p>
-      </div>
-
-      <div class="loop" id="loop">
-        <div class="loop-ring">
-          <svg class="loop-svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-            <circle class="loop-orbit" cx="50" cy="50" r="30"/>
-            <circle class="loop-line" cx="50" cy="50" r="40" pathLength="1" transform="rotate(-90 50 50)"/>
-          </svg>
-          <button type="button" class="loop-node" data-side="top" style="--x:50.00%;--y:10.00%;--i:0" data-step="0" aria-current="step"><span class="loop-dot num">01</span><span class="loop-name" data-i18n="innov.s1-h">Record the condition</span></button>
-          <button type="button" class="loop-node" data-side="right" style="--x:78.28%;--y:21.72%;--i:1" data-step="1"><span class="loop-dot num">02</span><span class="loop-name" data-i18n="innov.s2-h">Validate</span></button>
-          <button type="button" class="loop-node" data-side="right" style="--x:90.00%;--y:50.00%;--i:2" data-step="2"><span class="loop-dot num">03</span><span class="loop-name" data-i18n="innov.s3-h">Triage</span></button>
-          <button type="button" class="loop-node" data-side="right" style="--x:78.28%;--y:78.28%;--i:3" data-step="3"><span class="loop-dot num">04</span><span class="loop-name" data-i18n="innov.s4-h">Open a ticket</span></button>
-          <button type="button" class="loop-node" data-side="bottom" style="--x:50.00%;--y:90.00%;--i:4" data-step="4"><span class="loop-dot num">05</span><span class="loop-name" data-i18n="innov.s5-h">Approve the spend</span></button>
-          <button type="button" class="loop-node" data-side="left" style="--x:21.72%;--y:78.28%;--i:5" data-step="5"><span class="loop-dot num">06</span><span class="loop-name" data-i18n="innov.s6-h">Do the work, attach evidence</span></button>
-          <button type="button" class="loop-node" data-side="left" style="--x:10.00%;--y:50.00%;--i:6" data-step="6"><span class="loop-dot num">07</span><span class="loop-name" data-i18n="innov.s7-h">Verify</span></button>
-          <button type="button" class="loop-node" data-side="left" style="--x:21.72%;--y:21.72%;--i:7" data-step="7"><span class="loop-dot num">08</span><span class="loop-name" data-i18n="innov.s8-h">Report</span></button>
-          <div class="loop-center" aria-live="polite">
-            <span class="loop-center-no num">01</span>
-            <h3 class="loop-center-title"></h3>
-            <p class="loop-center-text"></p>
-          </div>
-        </div>
-        <ol class="loop-list">
-          <li data-step="0"><span class="loop-no num">01</span><h3 data-i18n="innov.s1-h">Record the condition</h3><p data-i18n="innov.s1-p">An operator enters time, method, parameter, unit and photo. Manual entry comes first; sensors follow.</p></li>
-          <li data-step="1"><span class="loop-no num">02</span><h3 data-i18n="innov.s2-h">Validate</h3><p data-i18n="innov.s2-p">Units, ranges, duplicates, source and timestamp are checked before a record counts.</p></li>
-          <li data-step="2"><span class="loop-no num">03</span><h3 data-i18n="innov.s3-h">Triage</h3><p data-i18n="innov.s3-p">The record is compared with an agreed baseline. The result is a recommendation to inspect, not a diagnosis.</p></li>
-          <li data-step="3"><span class="loop-no num">04</span><h3 data-i18n="innov.s4-h">Open a ticket</h3><p data-i18n="innov.s4-p">The problem gets an owner, a priority and a deadline.</p></li>
-          <li data-step="4"><span class="loop-no num">05</span><h3 data-i18n="innov.s5-h">Approve the spend</h3><p data-i18n="innov.s5-p">Cost and funding source are tied to that ticket, not to a general pot.</p></li>
-          <li data-step="5"><span class="loop-no num">06</span><h3 data-i18n="innov.s6-h">Do the work, attach evidence</h3><p data-i18n="innov.s6-p">Who, when, where and what kind of evidence is stored with the work.</p></li>
-          <li data-step="6"><span class="loop-no num">07</span><h3 data-i18n="innov.s7-h">Verify</h3><p data-i18n="innov.s7-p">A reviewer checks the evidence or the site. The ticket closes only after approval.</p></li>
-          <li data-step="7"><span class="loop-no num">08</span><h3 data-i18n="innov.s8-h">Report</h3><p data-i18n="innov.s8-p">A per-spring record of condition, action, cost, evidence and the limits of the data.</p></li>
-        </ol>
-      </div>
-      <p class="scene-note" data-i18n="sc.in.not">We do not claim to be the first, to raise spring discharge, or to have a field-proven sensor. <a href="#proof">What is proven →</a></p>
-
-      <!-- The fee: one number, two destinations -->
-      <div class="fee" id="fee">
-        <div class="fee-copy">
-          <h3 class="fee-title" data-i18n="sc.fee.title">One fee, two destinations.</h3>
-          <p class="fee-lead" data-i18n="sc.fee.lead">Each household pays Rp&nbsp;15,000 a month. Seven parts keep the pipes running, three restore the slope above.</p>
-          <p class="fee-note" data-i18n="sc.fee.note">The fee and the 70/30 split are working parameters, still to be confirmed with the water utility.</p>
-        </div>
-        <div class="ls-video fee-video">
-          <video muted loop playsinline preload="none" width="1120" height="700" poster="/videos/iuran-70-30.webp" aria-hidden="true" tabindex="-1">
-            <source src="/videos/iuran-70-30.mp4" type="video/mp4">
-            <source src="/videos/iuran-70-30.webm" type="video/webm">
-          </video>
-          <button class="ls-video-toggle" type="button" data-video="split" aria-label="Pause the fee-split animation" data-playing="true" data-i18n-attr="aria-label:gerak.pause-the-fee-split">
-            <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
-            <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <div class="calc-card">
-        <div class="calc-header">
-          <div>
-            <h3 class="calc-title"><span data-i18n="calc.title-a">Fund flow for</span> <span id="calc-kk-label" class="num">280 households</span> <span data-i18n="calc.title-b">per month</span></h3>
-          </div>
-          <div class="calc-fee" data-i18n="retribusi.fee-rp-15-000">Fee Rp&nbsp;15,000 / household / month</div>
-        </div>
-        <input id="calc-kk-slider" class="calc-slider" type="range" min="50" max="1000" step="10" value="280" aria-label="Number of household connections" data-i18n-attr="aria-label:page.number-of-household-connections">
-        <div class="calc-results">
-          <div class="calc-stat">
-            <span class="calc-stat-lbl" data-i18n="calc.total">Total collected</span>
-            <strong id="calc-total" class="calc-stat-val num">Rp&nbsp;4,200,000</strong>
-          </div>
-          <div class="calc-stat">
-            <span class="calc-stat-lbl" data-i18n="calc.pipes">70% BUMDes pipe operations</span>
-            <strong id="calc-bumdes" class="calc-stat-val num">Rp&nbsp;2,940,000</strong>
-          </div>
-          <div class="calc-stat">
-            <span class="calc-stat-lbl" data-i18n="calc.cons">30% upland conservation fund</span>
-            <strong id="calc-konservasi" class="calc-stat-val num">Rp&nbsp;1,260,000</strong>
-          </div>
-          <div class="calc-stat">
-            <span class="calc-stat-lbl" data-i18n="calc.trees">Equivalent in seedlings</span>
-            <strong id="calc-trees" class="calc-stat-val num">50 trees / month</strong>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         2. HOW IT WORKS: follow the water
-         ======================================================================== -->
-    <section class="scene scene--mint" id="journey" aria-labelledby="journey-title">
+    <section class="scene scene--mint" id="system" aria-labelledby="system-title">
       <div class="scene-inner">
         <div class="scene-head">
-          <h2 class="display" id="journey-title" data-i18n="jr.title">Follow the water, and the record it leaves.</h2>
-          <p class="lead" data-i18n="sc.how.lead">Pick a stage. Each one shows what happens, what is recorded, and how real it is today.</p>
+          <h2 class="display" id="system-title" data-i18n="sys.title">Monitor. Govern. Restore.</h2>
+          <p class="lead" data-i18n="sys.lead">One accountable loop: every task on a spring gets an owner, a cost and evidence anyone can check.</p>
         </div>
-              <div class="jr">
-        <ol class="jr-stages" aria-label="Stages of the water journey" data-i18n-attr="aria-label:jr.stages-label">
-            <li><button type="button" class="jr-stage-btn" data-stage="spring" aria-current="step"><span class="jr-no num">1</span><span class="jr-name" data-i18n="jr.spring.name">The spring</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
-            <li><button type="button" class="jr-stage-btn" data-stage="sensor"><span class="jr-no num">2</span><span class="jr-name" data-i18n="jr.sensor.name">Sensor node</span><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></button></li>
-            <li><button type="button" class="jr-stage-btn" data-stage="check"><span class="jr-no num">3</span><span class="jr-name" data-i18n="jr.check.name">Check and triage</span><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></button></li>
-            <li><button type="button" class="jr-stage-btn" data-stage="pipes"><span class="jr-no num">4</span><span class="jr-name" data-i18n="jr.pipes.name">Tank and pipes</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
-            <li><button type="button" class="jr-stage-btn" data-stage="meter"><span class="jr-no num">5</span><span class="jr-name" data-i18n="jr.meter.name">Household meter and fee</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
-            <li><button type="button" class="jr-stage-btn" data-stage="split"><span class="jr-no num">6</span><span class="jr-name" data-i18n="jr.split.name">The 70/30 split</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
-            <li><button type="button" class="jr-stage-btn" data-stage="belt"><span class="jr-no num">7</span><span class="jr-name" data-i18n="jr.belt.name">Green belt upstream</span><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></button></li>
+
+        <div class="pillars" role="tablist" aria-label="Three pillars" data-i18n-attr="aria-label:sys.pillars">
+          <button type="button" class="pillar" role="tab" id="pillar-monitor" data-pillar="monitor" aria-selected="true"><span class="pillar-name" data-i18n="sys.monitor">Monitor</span><span class="pillar-line" data-i18n="sys.monitor-l">Read the spring’s condition</span><span class="ls-chip ls-chip--design" data-i18n="sys.monitor-s">Sample data, sensor still a design</span></button>
+          <button type="button" class="pillar" role="tab" id="pillar-govern" data-pillar="govern" aria-selected="false"><span class="pillar-name" data-i18n="sys.govern">Govern</span><span class="pillar-line" data-i18n="sys.govern-l">Account for every rupiah</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button>
+          <button type="button" class="pillar" role="tab" id="pillar-restore" data-pillar="restore" aria-selected="false"><span class="pillar-name" data-i18n="sys.restore">Restore</span><span class="pillar-line" data-i18n="sys.restore-l">Pay for the work upstream</span><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></button>
+        </div>
+
+        <div class="jr">
+        <ol class="jr-stages" role="group" aria-label="Stages of the water journey" data-i18n-attr="aria-label:jr.stages-label">
+            <li><button type="button" class="jr-stage-btn" data-stage="spring" data-pillar="monitor" aria-current="step"><span class="jr-no num">1</span><span class="jr-name" data-i18n="jr.spring.name">The spring</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="sensor" data-pillar="monitor"><span class="jr-no num">2</span><span class="jr-name" data-i18n="jr.sensor.name">Sensor node</span><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="check" data-pillar="monitor"><span class="jr-no num">3</span><span class="jr-name" data-i18n="jr.check.name">Check and triage</span><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="pipes" data-pillar="govern"><span class="jr-no num">4</span><span class="jr-name" data-i18n="jr.pipes.name">Tank and pipes</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="meter" data-pillar="govern"><span class="jr-no num">5</span><span class="jr-name" data-i18n="jr.meter.name">Household meter and fee</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="split" data-pillar="govern"><span class="jr-no num">6</span><span class="jr-name" data-i18n="jr.split.name">The 70/30 split</span><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span></button></li>
+            <li><button type="button" class="jr-stage-btn" data-stage="belt" data-pillar="restore"><span class="jr-no num">7</span><span class="jr-name" data-i18n="jr.belt.name">Green belt upstream</span><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span></button></li>
         </ol>
         <div class="jr-view">
           <svg class="jr-svg" viewBox="0 0 640 360" aria-hidden="true" focusable="false">
@@ -242,46 +163,46 @@
             <path class="jr-back" d="M560 300C610 170 540 60 400 62S190 42 98 54"/>
             <path class="jr-water" d="M70 70C150 72 170 130 272 160S420 236 472 262S540 292 560 300"/>
             <path class="jr-flow" d="M70 70C150 72 170 130 272 160S420 236 472 262S540 292 560 300"/>
-            <g class="jr-node" data-stage="spring" transform="translate(70 70)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">1</text></g><g class="jr-node" data-stage="sensor" transform="translate(172 112)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">2</text></g><g class="jr-node" data-stage="check" transform="translate(272 160)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">3</text></g><g class="jr-node" data-stage="pipes" transform="translate(372 212)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">4</text></g><g class="jr-node" data-stage="meter" transform="translate(472 262)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">5</text></g><g class="jr-node" data-stage="split" transform="translate(560 300)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">6</text></g><g class="jr-node" data-stage="belt" transform="translate(400 62)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">7</text></g>
+            <g class="jr-node" data-stage="spring" data-pillar="monitor" transform="translate(70 70)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">1</text></g><g class="jr-node" data-stage="sensor" data-pillar="monitor" transform="translate(172 112)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">2</text></g><g class="jr-node" data-stage="check" data-pillar="monitor" transform="translate(272 160)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">3</text></g><g class="jr-node" data-stage="pipes" data-pillar="govern" transform="translate(372 212)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">4</text></g><g class="jr-node" data-stage="meter" data-pillar="govern" transform="translate(472 262)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">5</text></g><g class="jr-node" data-stage="split" data-pillar="govern" transform="translate(560 300)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">6</text></g><g class="jr-node" data-stage="belt" data-pillar="restore" transform="translate(400 62)"><circle r="17"/><text class="jr-node-no" text-anchor="middle" dy="5">7</text></g>
           </svg>
           <div class="jr-panels">
-            <div class="jr-panel" id="jr-spring" data-stage="spring">
+            <div class="jr-panel" id="jr-spring" data-stage="spring" data-pillar="monitor">
               <h3><span class="jr-no num">1</span> <span data-i18n="jr.spring.name">The spring</span></h3>
               <p class="jr-text" data-i18n="jr.spring.happens">Water emerges at a belik, a traditional spring, high on the slope. Its discharge changes with rain and with the state of the catchment.</p>
               <p class="jr-text" data-i18n="jr.spring.records"><b>What BelikHub records.</b> Spring ID, location, who manages it, and its starting condition.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.spring.status">Five springs appear in the demonstrator, all with sample data.</span></p>
             </div>
-            <div class="jr-panel" id="jr-sensor" data-stage="sensor">
+            <div class="jr-panel" id="jr-sensor" data-stage="sensor" data-pillar="monitor">
               <h3><span class="jr-no num">2</span> <span data-i18n="jr.sensor.name">Sensor node</span></h3>
               <p class="jr-text" data-i18n="jr.sensor.happens">A solar-powered ESP32 node with a flow meter would log discharge to a microSD card and send a reading every 15 minutes.</p>
               <p class="jr-text" data-i18n="jr.sensor.records"><b>What BelikHub records.</b> Timestamped readings, with the sensor, method and unit.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span> <span data-i18n="jr.sensor.status">No field-calibrated unit exists yet. A node has to be calibrated against repeated manual flow measurements before its numbers are trusted.</span></p>
             </div>
-            <div class="jr-panel" id="jr-check" data-stage="check">
+            <div class="jr-panel" id="jr-check" data-stage="check" data-pillar="monitor">
               <h3><span class="jr-no num">3</span> <span data-i18n="jr.check.name">Check and triage</span></h3>
               <p class="jr-text" data-i18n="jr.check.happens">Each reading is checked for units, range, duplicates, source and time, then compared with an agreed baseline or threshold.</p>
               <p class="jr-text" data-i18n="jr.check.records"><b>What BelikHub records.</b> A verification status and a recommendation to inspect. It is not an automatic diagnosis of the cause.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span> <span data-i18n="jr.check.status">The rules are specified in the plan. Manual entry comes first and sensors later.</span></p>
             </div>
-            <div class="jr-panel" id="jr-pipes" data-stage="pipes">
+            <div class="jr-panel" id="jr-pipes" data-stage="pipes" data-pillar="govern">
               <h3><span class="jr-no num">4</span> <span data-i18n="jr.pipes.name">Tank and pipes</span></h3>
               <p class="jr-text" data-i18n="jr.pipes.happens">Water is held in gravity tanks and flows through the BUMDes pipe network. When a pipe leaks, a resident reports it with a photo.</p>
               <p class="jr-text" data-i18n="jr.pipes.records"><b>What BelikHub records.</b> A ticket with a photo, a location, an owner and a deadline, joining the PDAM validation queue.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.pipes.status">The report flow works in the demonstrator with sample data. The 24-hour response is a target, not a measured result.</span></p>
             </div>
-            <div class="jr-panel" id="jr-meter" data-stage="meter">
+            <div class="jr-panel" id="jr-meter" data-stage="meter" data-pillar="govern">
               <h3><span class="jr-no num">5</span> <span data-i18n="jr.meter.name">Household meter and fee</span></h3>
               <p class="jr-text" data-i18n="jr.meter.happens">An officer photographs the household meter and enters the reading. The resident pays the monthly fee by QRIS or in cash.</p>
               <p class="jr-text" data-i18n="jr.meter.records"><b>What BelikHub records.</b> The meter reading (one lower than last month is rejected), the payment and a digital receipt.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.meter.status">Payments are simulated and no real money moves. A real QRIS merchant account is not in place yet.</span></p>
             </div>
-            <div class="jr-panel" id="jr-split" data-stage="split">
+            <div class="jr-panel" id="jr-split" data-stage="split" data-pillar="govern">
               <h3><span class="jr-no num">6</span> <span data-i18n="jr.split.name">The 70/30 split</span></h3>
               <p class="jr-text" data-i18n="jr.split.happens">By rule, 70% of each fee pays for running the pipes and 30% goes to the upland conservation fund. The receipt shows both lines.</p>
               <p class="jr-text" data-i18n="jr.split.records"><b>What BelikHub records.</b> Two ledger lines for every payment, reconciled per BUMDes.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.split.status">The rule runs in the demonstrator. The 70/30 ratio and the Rp 15,000 fee are working parameters still to be confirmed with the water utility.</span></p>
             </div>
-            <div class="jr-panel" id="jr-belt" data-stage="belt">
+            <div class="jr-panel" id="jr-belt" data-stage="belt" data-pillar="restore">
               <h3><span class="jr-no num">7</span> <span data-i18n="jr.belt.name">Green belt upstream</span></h3>
               <p class="jr-text" data-i18n="jr.belt.happens">The conservation fund pays for seedlings, erosion-control trenches and volunteer patrols on the slope above the springs.</p>
               <p class="jr-text" data-i18n="jr.belt.records"><b>What BelikHub records.</b> Work evidence: who, when, where and what kind, with a reviewer’s check and the cost tied to it.</p>
@@ -292,264 +213,398 @@
         </div>
       </div>
 
-        <div class="springs" id="springs">
-          <div class="springs-head">
-            <h3 class="springs-title" data-i18n="sc.sp.title">Five springs, read every 15 minutes.</h3>
-            <p class="ls-sample"><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span> <span data-i18n="sc.sp.note">A design target. Every value here is sample data, not a field measurement.</span></p>
-          </div>
-                  <div class="ls-elev">
-          <svg viewBox="0 0 1000 470" role="img" aria-label="Slope section: the five Batang springs from 1,020 to 310 metres above sea level" data-i18n-attr="aria-label:lereng.slope-section-the-five"><defs><linearGradient id="elevFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#124734" stop-opacity=".16"/><stop offset="1" stop-color="#124734" stop-opacity=".02"/></linearGradient></defs><text class="axis-label" x="62" y="40" text-anchor="end" data-i18n="lereng.m-a-s-l">m a.s.l.</text><line class="grid-line" x1="76" x2="960" y1="90.0" y2="90.0"/><text class="axis-label" x="62" y="94.0" text-anchor="end">1.000</text><line class="grid-line" x1="76" x2="960" y1="165.0" y2="165.0"/><text class="axis-label" x="62" y="169.0" text-anchor="end">800</text><line class="grid-line" x1="76" x2="960" y1="240.0" y2="240.0"/><text class="axis-label" x="62" y="244.0" text-anchor="end">600</text><line class="grid-line" x1="76" x2="960" y1="315.0" y2="315.0"/><text class="axis-label" x="62" y="319.0" text-anchor="end">400</text><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0 L960 450 L70 450 Z" fill="url(#elevFill)"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 26)" fill="none" stroke="#124734" stroke-opacity="0.22" stroke-width="1.2"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 52)" fill="none" stroke="#124734" stroke-opacity="0.14" stroke-width="1.2"/><path d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" transform="translate(0 78)" fill="none" stroke="#124734" stroke-opacity="0.08" stroke-width="1.2"/><path class="slope-line" pathLength="1" d="M70 70.0C100.0 70.0 100.0 82.5 130.0 82.5C225.0 82.5 225.0 112.5 320.0 112.5C415.0 112.5 415.0 195.0 510.0 195.0C605.0 195.0 605.0 273.8 700.0 273.8C795.0 273.8 795.0 348.8 890.0 348.8C925.0 348.8 925.0 354.0 960.0 354.0" fill="none" stroke="#124734" stroke-width="2.4" stroke-linecap="round"/><circle cx="130" cy="82.5" r="8" fill="#fff" stroke="#d97706" stroke-width="3"/><text class="spring-name" x="130" y="116.5" text-anchor="middle" data-i18n="lereng.tuk-gunungsari">Tuk Gunungsari</text><text class="spring-meta" x="130" y="136.5" text-anchor="middle" data-i18n="lereng.1-020-m-a">1,020 m a.s.l. · 2.1 L/s</text><text class="spring-warn" x="130" y="154.5" text-anchor="middle" data-i18n="lereng.turbidity-watch">Turbidity watch</text><circle cx="320" cy="112.5" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="320" y="146.5" text-anchor="middle" data-i18n="lereng.tuk-bismo">Tuk Bismo</text><text class="spring-meta" x="320" y="166.5" text-anchor="middle" data-i18n="lereng.940-m-a-s">940 m a.s.l. · 4.8 L/s</text><circle cx="510" cy="195.0" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="510" y="229.0" text-anchor="middle" data-i18n="lereng.tuk-kalisari">Tuk Kalisari</text><text class="spring-meta" x="510" y="249.0" text-anchor="middle" data-i18n="lereng.720-m-a-s">720 m a.s.l. · 6.1 L/s</text><circle cx="700" cy="273.8" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="700" y="307.8" text-anchor="middle" data-i18n="lereng.tuk-wonokerto">Tuk Wonokerto</text><text class="spring-meta" x="700" y="327.8" text-anchor="middle" data-i18n="lereng.510-m-a-s">510 m a.s.l. · 4.7 L/s</text><circle cx="890" cy="348.8" r="8" fill="#fff" stroke="#124734" stroke-width="3"/><text class="spring-name" x="890" y="382.8" text-anchor="middle" data-i18n="lereng.tuk-pandansari">Tuk Pandansari</text><text class="spring-meta" x="890" y="402.8" text-anchor="middle" data-i18n="lereng.310-m-a-s">310 m a.s.l. · 3.7 L/s</text></svg>
-          <ol class="ls-elev-list" aria-label="Five springs by elevation" data-i18n-attr="aria-label:lereng.five-springs-by-elevation"><li><div class="ls-elev-row" data-i18n="lereng.tuk-gunungsari-1-020"><strong>Tuk Gunungsari</strong><span class="num">1,020 m a.s.l. · 2.1 L/s</span></div><div class="ls-elev-bar"><i class="warn" style="--w:100%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-bismo-940-m"><strong>Tuk Bismo</strong><span class="num">940 m a.s.l. · 4.8 L/s</span></div><div class="ls-elev-bar"><i style="--w:92%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-kalisari-720-m"><strong>Tuk Kalisari</strong><span class="num">720 m a.s.l. · 6.1 L/s</span></div><div class="ls-elev-bar"><i style="--w:71%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-wonokerto-510-m"><strong>Tuk Wonokerto</strong><span class="num">510 m a.s.l. · 4.7 L/s</span></div><div class="ls-elev-bar"><i style="--w:50%"></i></div></li><li><div class="ls-elev-row" data-i18n="lereng.tuk-pandansari-310-m"><strong>Tuk Pandansari</strong><span class="num">310 m a.s.l. · 3.7 L/s</span></div><div class="ls-elev-bar"><i style="--w:30%"></i></div></li></ol>
-        </div>
-          <div class="springs-grid">
-                  <div class="telemetry-grid">
-        <div class="telemetry-table" role="group" aria-label="Choose a spring" data-i18n-attr="aria-label:mata-air.choose-a-spring">
-          <button type="button" class="telemetry-row is-active" data-spring="bismo" aria-pressed="true">
-            <div>
-              <div class="telemetry-name">Tuk Bismo</div>
-              <div class="telemetry-sub" data-i18n="mata-air.bismo-village-blado-district">Bismo village, Blado district · 940 m a.s.l.</div>
-            </div>
-            <div class="telemetry-value num">4,8 <span>L/s</span></div>
-          </button>
-          <button type="button" class="telemetry-row" data-spring="kalisari" aria-pressed="false">
-            <div>
-              <div class="telemetry-name">Tuk Kalisari</div>
-              <div class="telemetry-sub" data-i18n="mata-air.kalisari-village-reban-district">Kalisari village, Reban district · 720 m a.s.l.</div>
-            </div>
-            <div class="telemetry-value num">6,1 <span>L/s</span></div>
-          </button>
-          <button type="button" class="telemetry-row" data-spring="pandan" aria-pressed="false">
-            <div>
-              <div class="telemetry-name">Tuk Pandansari</div>
-              <div class="telemetry-sub" data-i18n="mata-air.pandansari-village-310-m">Pandansari village · 310 m a.s.l.</div>
-            </div>
-            <div class="telemetry-value num">3,7 <span>L/s</span></div>
-          </button>
-          <button type="button" class="telemetry-row" data-spring="gunung" aria-pressed="false">
-            <div>
-              <div class="telemetry-name">Tuk Gunungsari</div>
-              <div class="telemetry-sub" data-i18n="mata-air.gunungsari-village-1-020">Gunungsari village · 1,020 m a.s.l. (turbidity watch)</div>
-            </div>
-            <div class="telemetry-value num" style="color: #b45309;">2,1 <span>L/s</span></div>
-          </button>
-          <button type="button" class="telemetry-row" data-spring="wonokerto" aria-pressed="false">
-            <div>
-              <div class="telemetry-name">Tuk Wonokerto</div>
-              <div class="telemetry-sub" data-i18n="mata-air.wonokerto-village-bandar-district">Wonokerto village, Bandar district · 510 m a.s.l.</div>
-            </div>
-            <div class="telemetry-value num">4,7 <span>L/s</span></div>
-          </button>
-        </div>
-
-        <div id="spring-detail-card" class="telemetry-detail-card">
-          <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
-              <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-muted-gray);">Tuk Bismo · 940 m a.s.l.</span>
-              <span id="spring-badge" class="status-pill status-ok">Normal · 1.2 NTU</span>
-            </div>
-            <div class="num" style="font-family: var(--font-regular); font-size: 3.25rem; color: var(--color-evergreen); line-height: 1.1; margin: 10px 0 12px;">
-              <span id="spring-lps">4.8</span> <span style="font-size: 1.2rem; color: var(--color-muted-gray);" data-i18n="detail.unit">L/s</span>
-            </div>
-            <p id="spring-desc" style="font-size: 0.9375rem; color: var(--color-muted-gray); line-height: 1.55; margin-bottom: 18px;">
-              The main spring feeding the 3 gravity tanks of the sample BUMDes Tirta Bismo. It would supply 280 household connections in RT 01–04.
-            </p>
-            <div id="spring-trend" class="trend-bars" aria-label="7-day discharge trend" data-i18n-attr="aria-label:page.7-day-discharge-trend"></div>
-          </div>
-          <div style="padding-top: 20px; border-top: 1px solid var(--color-border-subtle); display: flex; align-items: center; justify-content: space-between; margin-top: 20px;">
-            <span style="font-size: 0.8125rem; color: var(--color-muted-gray);"><span data-i18n="detail.total">Total of the 5 springs:</span> <strong class="num" id="total-lps">21.4</strong> <span data-i18n="detail.unit">L/s</span></span>
-            <a href="/app" class="main-navigation-primary-cta" style="font-size: 0.8125rem; padding: 6px 16px;" data-i18n="detail.open">Open dashboard →</a>
-          </div>
-        </div>
-      </div>
-            <div class="ls-video springs-video">
-              <video muted loop playsinline preload="none" width="1120" height="700" poster="/videos/aliran-belik.webp" aria-hidden="true" tabindex="-1">
-                <source src="/videos/aliran-belik.mp4" type="video/mp4">
-                <source src="/videos/aliran-belik.webm" type="video/webm">
-              </video>
-              <button class="ls-video-toggle" type="button" data-video="flow" aria-label="Pause the water-flow animation" data-playing="true" data-i18n-attr="aria-label:gerak.pause-the-water-flow">
-                <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
-                <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
-              </button>
-            </div>
-          </div>
-          <p class="scene-note" data-i18n="sc.sp.video">In the loop, each line is one spring: the larger the discharge, the faster and thicker its flow. Amber marks the turbidity watch.</p>
+        <div class="more more--light">
+          <details>
+            <summary data-i18n="sys.steps-h">The 8-step record behind every task</summary>
+            <ol class="steps8">
+              <li data-pillar="monitor"><span class="s8-no num">01</span><h3 data-i18n="innov.s1-h">Record the condition</h3><p data-i18n="innov.s1-p">An operator enters time, method, parameter, unit and photo. Manual entry comes first; sensors follow.</p></li>
+              <li data-pillar="monitor"><span class="s8-no num">02</span><h3 data-i18n="innov.s2-h">Validate</h3><p data-i18n="innov.s2-p">Units, ranges, duplicates, source and timestamp are checked before a record counts.</p></li>
+              <li data-pillar="monitor"><span class="s8-no num">03</span><h3 data-i18n="innov.s3-h">Triage</h3><p data-i18n="innov.s3-p">The record is compared with an agreed baseline. The result is a recommendation to inspect, not a diagnosis.</p></li>
+              <li data-pillar="govern"><span class="s8-no num">04</span><h3 data-i18n="innov.s4-h">Open a ticket</h3><p data-i18n="innov.s4-p">The problem gets an owner, a priority and a deadline.</p></li>
+              <li data-pillar="govern"><span class="s8-no num">05</span><h3 data-i18n="innov.s5-h">Approve the spend</h3><p data-i18n="innov.s5-p">Cost and funding source are tied to that ticket, not to a general pot.</p></li>
+              <li data-pillar="restore"><span class="s8-no num">06</span><h3 data-i18n="innov.s6-h">Do the work, attach evidence</h3><p data-i18n="innov.s6-p">Who, when, where and what kind of evidence is stored with the work.</p></li>
+              <li data-pillar="restore"><span class="s8-no num">07</span><h3 data-i18n="innov.s7-h">Verify</h3><p data-i18n="innov.s7-p">A reviewer checks the evidence or the site. The ticket closes only after approval.</p></li>
+              <li data-pillar="restore"><span class="s8-no num">08</span><h3 data-i18n="innov.s8-h">Report</h3><p data-i18n="innov.s8-p">A per-spring record of condition, action, cost, evidence and the limits of the data.</p></li>
+            </ol>
+            <p class="scene-note" data-i18n="sc.in.not">We do not claim to be the first, to raise spring discharge, or to have a field-proven sensor. <a href="#impact">What is proven →</a></p>
+          </details>
         </div>
       </div>
     </section>
 
     <!-- ========================================================================
-         3. PROOF & PROGRESS
+         3. SPRING INTELLIGENCE: map, elevation, telemetry in one picture
          ======================================================================== -->
-    <section class="scene scene--dark" id="proof" aria-labelledby="proof-title">
+    <section class="scene" id="springs" aria-labelledby="springs-title">
+      <div class="scene-head">
+        <h2 class="display" id="springs-title" data-i18n="spr.title">Five springs, read as one.</h2>
+        <p class="lead" data-i18n="spr.lead">Pick a spring on the slope. Height shows elevation, line speed shows discharge.</p>
+        <p class="data-note"><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span> <span data-i18n="spr.note">Schematic positions, sample values. A reading every 15 minutes is a design target.</span></p>
+      </div>
+
+      <div class="spr">
+        <figure class="spr-map">
+          <svg class="spr-svg" viewBox="0 0 900 540" role="group" aria-label="Schematic slope map of the five springs" data-i18n-attr="aria-label:spr.map-label">
+            <defs>
+              <linearGradient id="sprHill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+            </defs>
+            <rect class="sm-bg" x="0" y="0" width="900" height="540" rx="0"/>
+            <path class="sm-hill" d="M40 90C100 92 120 98 150 98S260 110 330 136S440 200 520 240S620 320 690 340S780 420 820 435S860 438 880 440V540H40Z"/>
+            <line class="sm-grid" x1="64" x2="880" y1="107.5" y2="107.5"/><text class="sm-axis" x="52" y="111.5" text-anchor="end">1,000</text>
+            <line class="sm-grid" x1="64" x2="880" y1="202.5" y2="202.5"/><text class="sm-axis" x="52" y="206.5" text-anchor="end">800</text>
+            <line class="sm-grid" x1="64" x2="880" y1="297.5" y2="297.5"/><text class="sm-axis" x="52" y="301.5" text-anchor="end">600</text>
+            <line class="sm-grid" x1="64" x2="880" y1="392.5" y2="392.5"/><text class="sm-axis" x="52" y="396.5" text-anchor="end">400</text>
+            <text class="sm-axis sm-axis--unit" x="52" y="40" text-anchor="end" data-i18n="lereng.m-a-s-l">m a.s.l.</text>
+            <g class="sm-village" transform="translate(164 506)"><path d="M-22 12V-2L-12 -10L-2 -2V12Z M2 12V-6L12 -16L22 -6V12Z"/></g>
+            <path class="sm-line" d="M150 98.0C150 158.0 164 188.0 164 486"/><path class="sm-flow sm-flow--warn" style="--d:1.43s;stroke-width:2.54" d="M150 98.0C150 158.0 164 188.0 164 486"/>
+            <g class="sm-village" transform="translate(316 506)"><path d="M-22 12V-2L-12 -10L-2 -2V12Z M2 12V-6L12 -16L22 -6V12Z"/></g>
+            <path class="sm-line" d="M330 136.0C330 196.0 316 226.0 316 486"/><path class="sm-flow" style="--d:0.62s;stroke-width:3.76" d="M330 136.0C330 196.0 316 226.0 316 486"/>
+            <g class="sm-village" transform="translate(506 506)"><path d="M-22 12V-2L-12 -10L-2 -2V12Z M2 12V-6L12 -16L22 -6V12Z"/></g>
+            <path class="sm-line" d="M520 240.5C520 300.5 506 330.5 506 486"/><path class="sm-flow" style="--d:0.49s;stroke-width:4.35" d="M520 240.5C520 300.5 506 330.5 506 486"/>
+            <g class="sm-village" transform="translate(704 506)"><path d="M-22 12V-2L-12 -10L-2 -2V12Z M2 12V-6L12 -16L22 -6V12Z"/></g>
+            <path class="sm-line" d="M690 340.2C690 400.2 704 430.2 704 486"/><path class="sm-flow" style="--d:0.64s;stroke-width:3.72" d="M690 340.2C690 400.2 704 430.2 704 486"/>
+            <g class="sm-village" transform="translate(806 506)"><path d="M-22 12V-2L-12 -10L-2 -2V12Z M2 12V-6L12 -16L22 -6V12Z"/></g>
+            <path class="sm-line" d="M820 435.2C820 495.2 806 525.2 806 486"/><path class="sm-flow" style="--d:0.81s;stroke-width:3.27" d="M820 435.2C820 495.2 806 525.2 806 486"/>
+            <g class="sm-pin sm-pin--warn" data-spring="gunung" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Gunungsari" transform="translate(150 98.0)"><circle class="sm-halo" r="19.9"/><circle class="sm-dot" r="9.9"/><circle class="sm-core" r="3"/><text class="sm-name" y="-23.9" text-anchor="middle">Tuk Gunungsari</text></g>
+            <g class="sm-pin" data-spring="bismo" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Bismo" transform="translate(330 136.0)"><circle class="sm-halo" r="23.7"/><circle class="sm-dot" r="13.7"/><circle class="sm-core" r="3"/><text class="sm-name" y="-27.7" text-anchor="middle">Tuk Bismo</text></g>
+            <g class="sm-pin" data-spring="kalisari" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Kalisari" transform="translate(520 240.5)"><circle class="sm-halo" r="25.5"/><circle class="sm-dot" r="15.5"/><circle class="sm-core" r="3"/><text class="sm-name" y="-29.5" text-anchor="middle">Tuk Kalisari</text></g>
+            <g class="sm-pin" data-spring="wonokerto" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Wonokerto" transform="translate(690 340.2)"><circle class="sm-halo" r="23.6"/><circle class="sm-dot" r="13.6"/><circle class="sm-core" r="3"/><text class="sm-name" y="-27.6" text-anchor="middle">Tuk Wonokerto</text></g>
+            <g class="sm-pin" data-spring="pandan" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Pandansari" transform="translate(820 435.2)"><circle class="sm-halo" r="22.2"/><circle class="sm-dot" r="12.2"/><circle class="sm-core" r="3"/><text class="sm-name" y="-26.2" text-anchor="middle">Tuk Pandansari</text></g>
+          </svg>
+          <button type="button" class="spr-toggle ls-video-toggle" id="spr-flow-toggle" data-playing="true" aria-label="Pause the water-flow animation" data-i18n-attr="aria-label:gerak.pause-the-water-flow">
+            <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
+            <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+          </button>
+        </figure>
+
+        <div class="spr-side">
+          <div id="spring-detail-card" class="telemetry-detail-card">
+            <div>
+              <div class="spr-card-head">
+                <span class="spr-card-meta">Tuk Bismo · 940 m a.s.l.</span>
+                <span id="spring-badge" class="status-pill status-ok">Normal · 1.2 NTU</span>
+              </div>
+              <div class="spr-card-val num"><span id="spring-lps">4.8</span> <span class="spr-card-unit" data-i18n="detail.unit">L/s</span></div>
+              <p id="spring-desc" class="spr-card-desc">The main spring feeding the 3 gravity tanks of the sample BUMDes Tirta Bismo. It would supply 280 household connections in RT 01–04.</p>
+              <div id="spring-trend" class="trend-bars" aria-label="7-day discharge trend" data-i18n-attr="aria-label:page.7-day-discharge-trend"></div>
+              <p class="spr-card-cap" data-i18n="spr.trend">Sample 7-day trend, L/s</p>
+            </div>
+            <div class="spr-card-foot">
+              <span><span data-i18n="detail.total">Total of the 5 springs:</span> <strong class="num" id="total-lps">21.4</strong> <span data-i18n="detail.unit">L/s</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spr-rail" role="group" aria-label="Choose a spring" data-i18n-attr="aria-label:mata-air.choose-a-spring">
+        <button type="button" class="spr-pill" data-spring="gunung" aria-pressed="false"><span class="sp-name">Tuk Gunungsari</span><span class="sp-val num" data-lps="2.1">2.1 L/s</span><span class="sp-sub" data-i18n="mata-air.gunungsari-village-1-020">Gunungsari village · 1,020 m a.s.l. (turbidity watch)</span></button>
+        <button type="button" class="spr-pill is-active" data-spring="bismo" aria-pressed="true"><span class="sp-name">Tuk Bismo</span><span class="sp-val num" data-lps="4.8">4.8 L/s</span><span class="sp-sub" data-i18n="mata-air.bismo-village-blado-district">Bismo village, Blado district · 940 m a.s.l.</span></button>
+        <button type="button" class="spr-pill" data-spring="kalisari" aria-pressed="false"><span class="sp-name">Tuk Kalisari</span><span class="sp-val num" data-lps="6.1">6.1 L/s</span><span class="sp-sub" data-i18n="mata-air.kalisari-village-reban-district">Kalisari village, Reban district · 720 m a.s.l.</span></button>
+        <button type="button" class="spr-pill" data-spring="wonokerto" aria-pressed="false"><span class="sp-name">Tuk Wonokerto</span><span class="sp-val num" data-lps="4.7">4.7 L/s</span><span class="sp-sub" data-i18n="mata-air.wonokerto-village-bandar-district">Wonokerto village, Bandar district · 510 m a.s.l.</span></button>
+        <button type="button" class="spr-pill" data-spring="pandan" aria-pressed="false"><span class="sp-name">Tuk Pandansari</span><span class="sp-val num" data-lps="3.7">3.7 L/s</span><span class="sp-sub" data-i18n="mata-air.pandansari-village-310-m">Pandansari village · 310 m a.s.l.</span></button>
+      </div>
+
+      <ul class="indicators" aria-label="Water indicators" data-i18n-attr="aria-label:spr.ind-label">
+        <li><span class="ind-dot ind-dot--sample"></span><span data-i18n="spr.ind1">Discharge, L/s</span><button type="button" class="tip" aria-label="Discharge is how much water leaves the spring each second. Turning a water level into a flow figure needs a site-specific rating curve built from repeated manual measurements." data-tip="Discharge is how much water leaves the spring each second. Turning a water level into a flow figure needs a site-specific rating curve built from repeated manual measurements." data-i18n-attr="aria-label:spr.tip1;data-tip:spr.tip1">i</button><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span></li>
+        <li><span class="ind-dot ind-dot--sample"></span><span data-i18n="spr.ind2">Turbidity, NTU</span><button type="button" class="tip" aria-label="Turbidity is how cloudy the water is. A rise after rain or a slip is an early warning to inspect, not a diagnosis of the cause." data-tip="Turbidity is how cloudy the water is. A rise after rain or a slip is an early warning to inspect, not a diagnosis of the cause." data-i18n-attr="aria-label:spr.tip2;data-tip:spr.tip2">i</button><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span></li>
+        <li><span class="ind-dot ind-dot--design"></span><span data-i18n="spr.ind3">Gravity tank capacity</span><button type="button" class="tip" aria-label="Planned reading of how full each gravity tank is, so a shortfall shows before taps run dry." data-tip="Planned reading of how full each gravity tank is, so a shortfall shows before taps run dry." data-i18n-attr="aria-label:spr.tip3;data-tip:spr.tip3">i</button><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></li>
+        <li><span class="ind-dot ind-dot--design"></span><span data-i18n="spr.ind4">Solar sensor node</span><button type="button" class="tip" aria-label="A solar-powered ESP32 node with a flow meter, logging to a microSD card. No field-calibrated unit exists yet, and it must be calibrated against repeated manual measurements before its numbers are trusted." data-tip="A solar-powered ESP32 node with a flow meter, logging to a microSD card. No field-calibrated unit exists yet, and it must be calibrated against repeated manual measurements before its numbers are trusted." data-i18n-attr="aria-label:spr.tip4;data-tip:spr.tip4">i</button><span class="ls-chip ls-chip--design" data-i18n="chip.design">Design only</span></li>
+      </ul>
+    </section>
+
+    <!-- ========================================================================
+         4. TRANSPARENT WATER GOVERNANCE: the 70/30 split
+         ======================================================================== -->
+    <section class="scene scene--dark" id="governance" aria-labelledby="governance-title">
       <div class="scene-inner">
         <div class="scene-head">
-          <h2 class="display" id="proof-title" data-i18n="sc.pr.title">Built, targeted, simulated, pending. Kept apart.</h2>
-          <p class="lead" data-i18n="sc.pr.lead">Nothing here is shown as measured unless it was. Checked on 30 November 2026.</p>
+          <h2 class="display" id="governance-title" data-i18n="gov.title">Every rupiah, in the open.</h2>
+          <p class="lead" data-i18n="gov.lead">Each household’s monthly fee splits by rule: 70% keeps the pipes running, 30% restores the slope above.</p>
+          <p class="data-note"><span class="ls-chip ls-chip--sim" data-i18n="gov.chip">Working parameters</span> <span data-i18n="gov.note">Fee and split are not yet confirmed with the water utility. All amounts are simulated.</span></p>
         </div>
 
-        <dl class="figures">
-          <div><dt data-i18n="sc.fig.backend">backend tests pass</dt><dd class="num">87</dd></div>
-          <div><dt data-i18n="sc.fig.mobile">mobile tests pass</dt><dd class="num">31</dd></div>
-          <div><dt data-i18n="sc.fig.roles">roles in the app</dt><dd class="num">5</dd></div>
-          <div><dt data-i18n="sc.fig.field">field measurements</dt><dd class="num">0</dd></div>
-        </dl>
+        <div class="gov">
+          <div class="gov-controls">
+            <p class="gov-fee"><span data-i18n="gov.per">Per household, per month</span> <b class="num" data-i18n="gov.fee">Rp&nbsp;15,000</b></p>
+            <label class="gov-label" for="calc-kk-slider"><span data-i18n="gov.hh">Households connected</span> <b id="calc-kk-label" class="num">280 households</b></label>
+            <input id="calc-kk-slider" class="calc-slider" type="range" min="50" max="1000" step="10" value="280" aria-label="Number of household connections" data-i18n-attr="aria-label:page.number-of-household-connections">
+            <p class="gov-total"><span data-i18n="calc.total">Total collected</span><strong id="calc-total" class="num">Rp&nbsp;4,200,000</strong></p>
+            <button type="button" class="gov-replay" id="gov-replay" data-i18n="gov.replay">Replay</button>
+          </div>
 
-        <div class="lanes">
-          <div class="lane lane--built">
-            <h3 data-i18n="val.built.h">Built and checked</h3>
-            <ul>
-              <li data-i18n="val.built.1">A web and mobile demonstrator with five roles, working screens and sample data. You are looking at it.</li>
-              <li data-i18n="val.built.4">The fee-split rule and the meter-reading check, running on sample data.</li>
-              <li data-i18n="sc.lane.built3">Automated tests on the mobile app and the backend API.</li>
-            </ul>
-          </div>
-          <div class="lane lane--target">
-            <h3 data-i18n="val.target.h">Design targets</h3>
-            <ul>
-              <li data-i18n="val.target.1">A new sensor reading appears on screen within 60 seconds, and a sensor silent for 15 minutes shows as Offline.</li>
-              <li data-i18n="val.target.2">A paid fee turns to Paid on the resident’s pass within 10 seconds of the payment notice.</li>
-              <li data-i18n="val.target.4">Leak tickets answered within 24 hours, with response time and resolution time reported separately.</li>
-            </ul>
-          </div>
-          <div class="lane lane--sim">
-            <h3 data-i18n="val.sim.h">Simulated</h3>
-            <ul>
-              <li data-i18n="val.sim.1">Every spring discharge, turbidity and 7-day trend value on this page.</li>
-              <li data-i18n="val.sim.2">The fee totals in the calculator, the receipts and the donor certificates.</li>
-              <li data-i18n="val.sim.4">All payments. No real money moves in the demonstrator.</li>
-            </ul>
-          </div>
-          <div class="lane lane--pending">
-            <h3 data-i18n="val.pending.h">Pending validation</h3>
-            <ul>
-              <li data-i18n="val.pending.1">Sensor accuracy: calibration against repeated manual discharge measurements, then a 7 to 14 day field log with uptime.</li>
-              <li data-i18n="val.pending.2">A permitted pilot site, with agreements from a village enterprise and the water utility.</li>
-              <li data-i18n="val.pending.6">Any claim about ecological impact, which needs a baseline, a control site and a long enough record.</li>
-            </ul>
-          </div>
+          <figure class="gov-visual">
+            <svg class="gov-svg" viewBox="0 0 560 470" role="img" aria-label="Ten drops of a Rp 15,000 fee: seven run to the pipe operations, three to the upland green belt" data-i18n-attr="aria-label:gov.art">
+              <defs>
+                <clipPath id="basinA"><rect x="50" y="318" width="170" height="130" rx="18"/></clipPath>
+                <clipPath id="basinB"><rect x="340" y="318" width="170" height="130" rx="18"/></clipPath>
+              </defs>
+              <circle class="gv-house-ring" cx="280" cy="44" r="30"/>
+              <path class="gv-house" d="M265 52V41L280 29L295 41V52Z"/>
+              <path class="gv-trunk" id="gv-path-a" d="M280 78C280 170 135 160 135 318"/>
+              <path class="gv-trunk" id="gv-path-b" d="M280 78C280 170 425 160 425 318"/>
+              <g clip-path="url(#basinA)"><rect class="gv-level gv-level--a" id="gv-level-a" x="50" y="318" width="170" height="130"/></g>
+              <g clip-path="url(#basinB)"><rect class="gv-level gv-level--b" id="gv-level-b" x="340" y="318" width="170" height="130"/></g>
+              <rect class="gv-basin" x="50" y="318" width="170" height="130" rx="18"/>
+              <rect class="gv-basin" x="340" y="318" width="170" height="130" rx="18"/>
+              <text class="gv-pct" x="135" y="392" text-anchor="middle">70%</text>
+              <text class="gv-pct" x="425" y="392" text-anchor="middle">30%</text>
+              <g id="gv-drops"></g>
+            </svg>
+            <figcaption class="gov-legend"><span class="lg lg--a" data-i18n="gov.pipes">Pipes and operations</span><span class="lg lg--b" data-i18n="gov.forest">Upland green belt</span></figcaption>
+          </figure>
         </div>
 
-        <div class="proof-screens">
-          <div class="proof-screens-head">
-            <h3 data-i18n="sc.scr.title">The app, as it runs today.</h3>
-            <p data-i18n="sc.scr.lead">Screens from the demonstrator, which is Indonesian only. Tap one to open the app.</p>
+        <div class="split">
+          <div class="split-card split-card--a">
+            <p class="split-k num">70%</p>
+            <strong id="calc-bumdes" class="split-v num">Rp&nbsp;2,940,000</strong>
+            <h3 data-i18n="gov.a-h">Network and BUMDes pipe operations</h3>
+            <details><summary data-i18n="gov.pays">What it pays for</summary>
+              <ul>
+                <li data-i18n="retribusi.regular-upkeep-of-the">Regular upkeep of the village's 3 sediment tanks</li>
+                <li data-i18n="retribusi.target-leaks-handled-within">Target: leaks handled within 24 hours of a resident's ticket</li>
+                <li data-i18n="retribusi.pay-for-the-bumdes">Pay for the BUMDes meter reader</li>
+              </ul>
+            </details>
           </div>
-                  <div class="ls-phones">
-        <figure class="ls-phone ls-phone--side">
-          <a class="ls-phone-link" href="/app" aria-label="Open the app: home and customer card" data-i18n-attr="aria-label:tampilan.open-the-app-home">
-            <div class="ls-phone-frame"><span class="ls-phone-island"></span><div class="ls-phone-window">
-            <div class="ls-screen" aria-hidden="true">
-              <div class="sc-top"></div>
-              <div class="sc-greet"><div><small>Selamat pagi,</small><b>Bu Siti Aminah</b></div><span class="sc-bell"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></svg></span></div>
-              <div class="sc-card"><div class="sc-card-in">
-                <div class="sc-kicker"><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3C24 3 8 20 8 30.5a16 16 0 0 0 32 0C40 20 24 3 24 3z" fill="#fff"/><path d="M24 39V26" stroke="#124734" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M24 29c0-6 3.5-9.5 9-9.5 0 6-3.5 9.5-9 9.5z" fill="#124734"/><path d="M24 33c0-4.5-2.5-7-7-7 0 4.5 2.5 7 7 7z" fill="#124734"/></svg><span>KARTU PELANGGAN BELIK</span></div>
-                <div><div class="sc-card-name">Siti Aminah</div><div class="sc-card-place">RT 03 / RW 02 · Desa Bismo · sejak 2019</div></div>
-                <div class="sc-card-foot"><div><div class="sc-card-lbl">NO. PELANGGAN</div><div class="sc-card-no">BLK 0412 0087</div></div><div class="sc-qr"><img src="/assets/qr-a.svg" alt=""></div></div>
-              </div></div>
-              <div class="sc-gh"><span>Tuk Bismo · telemetri langsung</span><span>09:40</span></div>
-              <div class="sc-g">
-                <div class="sc-r"><span class="sc-dot"></span><span class="col"><span class="sc-rt">Jernih &amp; Normal</span><span class="sc-rs">Sensor Bismo-01 · terhubung</span></span><span class="sc-rv"><span class="sc-pill ok">Normal</span></span></div>
-                <div class="sc-metrics">
-                  <div class="sc-metric"><div class="sc-rs">Debit</div><div class="v">4,8 <small>L/dtk</small></div></div>
-                  <div class="sc-metric"><div class="sc-rs">Kekeruhan</div><div class="v">1,2 <small>NTU</small></div></div>
-                  <div class="sc-metric"><div class="sc-rs">Level air</div><div class="v">82 <small>%</small></div></div>
-                </div>
+          <div class="split-card split-card--b">
+            <p class="split-k num">30%</p>
+            <strong id="calc-konservasi" class="split-v num">Rp&nbsp;1,260,000</strong>
+            <h3 data-i18n="gov.b-h">Green belt and upland conservation fund</h3>
+            <p class="split-seed"><span data-i18n="calc.trees">Equivalent in seedlings</span> <strong id="calc-trees" class="num">50 trees / month</strong></p>
+            <details><summary data-i18n="gov.pays">What it pays for</summary>
+              <ul>
+                <li data-i18n="retribusi.banyan-and-palm-seedlings">Banyan and palm seedlings (Rp&nbsp;25,000 per tree, working price)</li>
+                <li data-i18n="retribusi.logistics-for-patrols-of">Logistics for patrols of the Bismo protected forest</li>
+                <li data-i18n="retribusi.rorak-trenches-that-hold">Rorak trenches that hold back erosion along the pipe route</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         5. EXPLORE THE PLATFORM: five roles, real screens
+         ======================================================================== -->
+    <section class="scene" id="platform" aria-labelledby="platform-title">
+      <div class="scene-head">
+        <h2 class="display" id="platform-title" data-i18n="plat.title">Explore the platform.</h2>
+        <p class="lead" data-i18n="plat.lead">Five roles, one record. Pick a role to see its screens.</p>
+      </div>
+
+      <div class="plat">
+        <div class="roletabs" role="tablist" aria-label="Five roles" data-i18n-attr="aria-label:sc.roles.label">
+          <button type="button" class="roletab" role="tab" id="rtab-res" aria-controls="rpanel-res" aria-selected="true"><span class="rt-no num">1</span><span data-i18n="peran.residents-of-batang">Residents of Batang</span></button>
+          <button type="button" class="roletab" role="tab" id="rtab-bum" aria-controls="rpanel-bum" aria-selected="false" tabindex="-1"><span class="rt-no num">2</span><span data-i18n="peran.bumdes-manager">BUMDes manager</span></button>
+          <button type="button" class="roletab" role="tab" id="rtab-vol" aria-controls="rpanel-vol" aria-selected="false" tabindex="-1"><span class="rt-no num">3</span><span data-i18n="peran.conservation-volunteers">Conservation volunteers</span></button>
+          <button type="button" class="roletab" role="tab" id="rtab-don" aria-controls="rpanel-don" aria-selected="false" tabindex="-1"><span class="rt-no num">4</span><span data-i18n="peran.green-donors">Green donors</span></button>
+          <button type="button" class="roletab" role="tab" id="rtab-pdam" aria-controls="rpanel-pdam" aria-selected="false" tabindex="-1"><span class="rt-no num">5</span><span data-i18n="peran.pdam-admin">PDAM admin</span></button>
+        </div>
+        <div class="plat-stage">
+          <div class="rolepanel" role="tabpanel" id="rpanel-res" aria-labelledby="rtab-res">
+          <div class="rp-copy">
+            <h3 data-i18n="peran.residents-of-batang">Residents of Batang</h3>
+            <p class="rp-line" data-i18n="sc.role.res">Pay by QRIS, get a receipt, report a leak with a photo.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span><button type="button" class="tip" aria-label="A QRIS code stays valid for 15 minutes. The receipt shows the 70/30 split and can be shared on WhatsApp." data-tip="A QRIS code stays valid for 15 minutes. The receipt shows the 70/30 split and can be shared on WhatsApp." data-i18n-attr="aria-label:plat.tip.res;data-tip:plat.tip.res">i</button></p>
+            <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
+          </div>
+          <div class="rp-screens">
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-home.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.w-home">Home and customer card</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-pay.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.w-pay">Pay the fee by QRIS</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-receipt.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.w-receipt">Digital receipt with the 70/30 split</figcaption></figure>
+          </div>
+        </div>
+        <div class="rolepanel" role="tabpanel" id="rpanel-bum" aria-labelledby="rtab-bum" hidden>
+          <div class="rp-copy">
+            <h3 data-i18n="peran.bumdes-manager">BUMDes manager</h3>
+            <p class="rp-line" data-i18n="sc.role.bum">Record meters and cash. A reading below last month’s is rejected.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-officer-pin">6-digit officer PIN</span><button type="button" class="tip" aria-label="The PIN works only on a device the BUMDes has registered." data-tip="The PIN works only on a device the BUMDes has registered." data-i18n-attr="aria-label:plat.tip.bum;data-tip:plat.tip.bum">i</button></p>
+            <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
+          </div>
+          <div class="rp-screens">
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-dash.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.b-dash">Collection by neighbourhood</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-meter.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.b-meter">Record a meter reading</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-cash.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.b-cash">Record a cash payment</figcaption></figure>
+          </div>
+        </div>
+        <div class="rolepanel" role="tabpanel" id="rpanel-vol" aria-labelledby="rtab-vol" hidden>
+          <div class="rp-copy">
+            <h3 data-i18n="peran.conservation-volunteers">Conservation volunteers</h3>
+            <p class="rp-line" data-i18n="sc.role.vol">Patrol the forest inside a geofence and report incidents.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span><button type="button" class="tip" aria-label="Start patrol is designed to unlock only inside the protected-forest geofence, and photos are designed to queue offline." data-tip="Start patrol is designed to unlock only inside the protected-forest geofence, and photos are designed to queue offline." data-i18n-attr="aria-label:plat.tip.vol;data-tip:plat.tip.vol">i</button></p>
+            <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
+          </div>
+          <div class="rp-screens">
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-map.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.r-map">Geofenced patrol map</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-incident.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.r-incident">Report an incident</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-plant.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.r-plant">Seedling planting log</figcaption></figure>
+          </div>
+        </div>
+        <div class="rolepanel" role="tabpanel" id="rpanel-don" aria-labelledby="rtab-don" hidden>
+          <div class="rp-copy">
+            <h3 data-i18n="peran.green-donors">Green donors</h3>
+            <p class="rp-line" data-i18n="sc.role.don">Adopt a seedling and receive a digital certificate.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.one-time-sign-in">One-time sign-in link by email</span><button type="button" class="tip" aria-label="The sign-in link is valid for 10 minutes. One seedling is a working price of Rp 25,000." data-tip="The sign-in link is valid for 10 minutes. One seedling is a working price of Rp 25,000." data-i18n-attr="aria-label:plat.tip.don;data-tip:plat.tip.don">i</button></p>
+            <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
+          </div>
+          <div class="rp-screens">
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-explore.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.d-explore">Choose seedlings</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-checkout.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.d-checkout">Pay and get a certificate</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-impact.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.d-impact">Impact timeline</figcaption></figure>
+          </div>
+        </div>
+        <div class="rolepanel" role="tabpanel" id="rpanel-pdam" aria-labelledby="rtab-pdam" hidden>
+          <div class="rp-copy">
+            <h3 data-i18n="peran.pdam-admin">PDAM admin</h3>
+            <p class="rp-line" data-i18n="sc.role.pdam">One queue to validate reports and release funds.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.18-digit-staff-id">18-digit staff ID and a 2FA code</span><button type="button" class="tip" aria-label="The 2FA code comes from an authenticator app and changes every 30 seconds. PDAM Batang is a validating role in the design, not a partner." data-tip="The 2FA code comes from an authenticator app and changes every 30 seconds. PDAM Batang is a validating role in the design, not a partner." data-i18n-attr="aria-label:plat.tip.pdam;data-tip:plat.tip.pdam">i</button></p>
+            <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
+          </div>
+          <div class="rp-screens">
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/p-agg.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.p-agg">Discharge and turbidity overview</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/p-queue.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.p-queue">Validation queue</figcaption></figure>
+          </div>
+        </div>
+        </div>
+        <p class="data-note plat-note"><span class="ls-chip ls-chip--sim" data-i18n="plat.chip">Prototype screens</span> <span data-i18n="plat.note">Real screens of the prototype, in Indonesian only. Sensor, payment and report states are simulated.</span></p>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         6. IMPACT & DEVELOPMENT
+         ======================================================================== -->
+    <section class="scene scene--mint" id="impact" aria-labelledby="impact-title">
+      <div class="scene-inner">
+        <div class="scene-head">
+          <h2 class="display" id="impact-title" data-i18n="imp2.title">From prototype to pilot.</h2>
+          <p class="lead" data-i18n="imp2.lead">What the green belt would do, what exists today, and what comes next. No impact has been measured yet.</p>
+        </div>
+
+        <div class="tabs" id="impact-tabs">
+          <div class="tablist" role="tablist" aria-label="Impact and development" data-i18n-attr="aria-label:imp2.tabs">
+            <button type="button" role="tab" id="itab-green" aria-controls="ipanel-green" aria-selected="true" data-i18n="imp2.t-green">Conservation</button>
+            <button type="button" role="tab" id="itab-status" aria-controls="ipanel-status" aria-selected="false" tabindex="-1" data-i18n="imp2.t-status">Status</button>
+            <button type="button" role="tab" id="itab-road" aria-controls="ipanel-road" aria-selected="false" tabindex="-1" data-i18n="imp2.t-road">Roadmap</button>
+            <button type="button" role="tab" id="itab-team" aria-controls="ipanel-team" aria-selected="false" tabindex="-1" data-i18n="imp2.t-team">Team</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="ipanel-green" aria-labelledby="itab-green">
+            <ol class="belt-grid">
+              <li>
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 6L46 30H18Z"/><path d="M32 20L50 48H14Z"/><path d="M32 48V60"/></svg>
+                <h3 data-i18n="sabuk-hijau.planting">Planting</h3>
+                <p data-i18n="sc.gb.1">Banyan and palm seedlings, Rp&nbsp;25,000 each (a working price).</p>
+              </li>
+              <li>
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 18C18 12 28 24 40 18S54 14 58 16"/><path d="M6 34C18 28 28 40 40 34S54 30 58 32"/><path d="M6 50C18 44 28 56 40 50S54 46 58 48"/></svg>
+                <h3 data-i18n="sabuk-hijau.holding-back-erosion">Holding back erosion</h3>
+                <p data-i18n="sc.gb.2">Rorak trenches that slow runoff along the pipe route.</p>
+              </li>
+              <li>
+                <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 58C32 58 12 38 12 26a20 20 0 0 1 40 0c0 12-20 32-20 32z"/><circle cx="32" cy="26" r="7"/></svg>
+                <h3 data-i18n="sabuk-hijau.patrolling">Patrolling</h3>
+                <p data-i18n="sc.gb.3">Volunteers report landslides and litter with a photo and a location.</p>
+              </li>
+            </ol>
+            <div class="who">
+              <div>
+                <h3 data-i18n="imp.who-h">Intended beneficiaries</h3>
+                <ul class="ruled">
+                  <li data-i18n="sc.ben.1"><strong>Households.</strong> A fee they can follow, and leaks that get tracked.</li>
+                  <li data-i18n="sc.ben.2"><strong>Village enterprises.</strong> Meters and cash that reconcile.</li>
+                  <li data-i18n="sc.ben.3"><strong>The water utility.</strong> One queue, with an audit trail.</li>
+                  <li data-i18n="sc.ben.4"><strong>Volunteers and donors.</strong> Work and gifts that leave evidence.</li>
+                  <li data-i18n="sc.ben.5"><strong>The catchment.</strong> A way to learn whether upstream work helps.</li>
+                </ul>
               </div>
-              <div class="sc-gh"><span>Tagihan bulan ini</span></div>
-              <div class="sc-g"><div class="sc-r"><span class="col"><span class="sc-rt">Iuran Air November 2026</span><span class="sc-rs">jatuh tempo 28 Nov</span></span><span class="sc-rv"><span class="sc-amount">Rp&nbsp;15.000</span><span class="sc-pill warn">Belum lunas</span></span></div></div>
-              <div class="sc-btn">Bayar Rp&nbsp;15.000</div>
-              <div class="sc-tabbar"><span class="sc-tab on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-9H5a2 2 0 0 1-2-2z"/><circle cx="16" cy="14.5" r="1"/></svg><span>Bayar</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Struk</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span>Lapor</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profil</span></span><i class="sc-home"></i></div>
-            </div>
-            </div></div>
-          </a>
-        </figure>
-        <figure class="ls-phone ls-phone--main">
-          <a class="ls-phone-link" href="/app" aria-label="Open the app: digital receipt with fund allocation" data-i18n-attr="aria-label:tampilan.open-the-app-digital">
-            <div class="ls-phone-frame"><span class="ls-phone-island"></span><div class="ls-phone-window">
-            <div class="ls-screen" aria-hidden="true">
-              <div class="sc-top"></div>
-              <div class="sc-title">Struk Digital</div>
-              <div class="sc-slot"></div>
-              <div class="sc-paper-wrap"><div class="sc-paper">
-                <div class="c"><div style="display:flex;justify-content:center"><svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3C24 3 8 20 8 30.5a16 16 0 0 0 32 0C40 20 24 3 24 3z" fill="#124734"/><path d="M24 39V26" stroke="#FFFEFA" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M24 29c0-6 3.5-9.5 9-9.5 0 6-3.5 9.5-9 9.5z" fill="#FFFEFA"/><path d="M24 33c0-4.5-2.5-7-7-7 0 4.5 2.5 7 7 7z" fill="#FFFEFA"/></svg></div><div class="brand">BELIKHUB</div><div>BUMDes Tirta Bismo · Desa Bismo</div></div>
-                <hr>
-                <div class="c" style="font-weight:500">STRUK IURAN AIR</div>
-                <div class="ln"><span>Tanggal</span><span>23 Nov 2026</span></div>
-                <div class="ln"><span>Pelanggan</span><span>Siti Aminah</span></div>
-                <div class="ln"><span>ID</span><span>BLK 0412 0087</span></div>
-                <div class="ln"><span>Metode</span><span>QRIS</span></div>
-                <hr>
-                <div class="ln"><span>Periode</span><span>November 2026</span></div>
-                <div class="ln"><span>Pemakaian</span><span>12 m³</span></div>
-                <div class="ln"><span>Iuran tetap</span><span>Rp&nbsp;15.000</span></div>
-                <hr>
-                <div class="ln total"><span>TOTAL</span><span>Rp&nbsp;15.000</span></div>
-                <hr>
-                <div style="font-weight:500;margin-bottom:3px">ALOKASI DANA</div>
-                <div class="sc-split"><i style="width:70%;background:#124734"></i><i style="width:30%;background:#D97706"></i></div>
-                <div class="ln"><span><span style="color:#124734">■</span> Operasional BUMDes 70%</span><span>Rp&nbsp;10.500</span></div>
-                <div class="ln"><span><span style="color:#D97706">■</span> Kas Konservasi Belik 30%</span><span>Rp&nbsp;4.500</span></div>
-                <hr>
-                <div class="sc-stamp-row"><div class="sc-stamp">LUNAS ✓</div><div class="sc-verify"><img src="/assets/qr-b.svg" alt="">Verifikasi</div></div>
-                <div class="c" style="margin-top:10px;font-size:10.5px">Terima kasih telah menjaga<br>mata air Tuk Bismo.</div>
-              </div></div>
-              <div class="sc-tabbar"><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-9H5a2 2 0 0 1-2-2z"/><circle cx="16" cy="14.5" r="1"/></svg><span>Bayar</span></span><span class="sc-tab on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Struk</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span>Lapor</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profil</span></span><i class="sc-home"></i></div>
-            </div>
-            </div></div>
-          </a>
-        </figure>
-        <figure class="ls-phone ls-phone--side">
-          <a class="ls-phone-link" href="/app" aria-label="Open the app: seedling certificate" data-i18n-attr="aria-label:tampilan.open-the-app-seedling">
-            <div class="ls-phone-frame"><span class="ls-phone-island"></span><div class="ls-phone-window">
-            <div class="ls-screen" aria-hidden="true">
-              <div class="sc-top"></div>
-              <div class="sc-title">Sertifikat Donatur</div>
-              <div class="sc-cert-wrap"><div class="sc-cert">
-                <div class="k">SERTIFIKAT DONATUR</div>
-                <div class="t">Sabuk Hijau Tuk Bismo</div>
-                <div class="m">diberikan kepada</div>
-                <div class="n">Ratna Lestari</div>
-                <div class="d">atas <b>4</b> bibit <b>Beringin</b> penahan air yang ditanam di lereng sumber Tuk Bismo, Kabupaten Batang.</div>
-                <div class="f"><span>No. BLK-SD-2611-0031</span><span>23 Nov 2026</span></div>
-                <span class="s">TERBIT</span>
-              </div></div>
-              <div class="sc-gh"><span>Donasi Anda</span></div>
-              <div class="sc-g">
-                <div class="sc-r"><span class="col"><span class="sc-rt">Bibit Beringin × 4</span><span class="sc-rs">Rp&nbsp;25.000 per bibit</span></span><span class="sc-rv"><span class="sc-amount">Rp&nbsp;100.000</span></span></div>
-                <div class="sc-r"><span class="col"><span class="sc-rt">Pembayaran</span><span class="sc-rs">QRIS · diterima</span></span><span class="sc-rv"><span class="sc-pill ok">Lunas</span></span></div>
+              <div>
+                <h3 data-i18n="imp.ind-h">Indicators we plan to measure</h3>
+                <ul class="ruled">
+                  <li data-i18n="imp.i1.n">Fee reconciliation gap</li>
+                  <li data-i18n="imp.i2.n">Share of fees reaching the conservation fund</li>
+                  <li data-i18n="imp.i3.n">Ticket response and resolution time</li>
+                  <li data-i18n="imp.i4.n">Seedlings planted and surviving</li>
+                  <li data-i18n="imp.i5.n">Sensor uptime</li>
+                  <li data-i18n="imp.i6.n">Spring discharge trend</li>
+                </ul>
+                <p class="who-note"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span> <span data-i18n="sc.ind.note">None is measured yet. Each needs evidence first.</span></p>
               </div>
-              <div class="sc-btn sage">Bagikan sertifikat</div>
-              <div class="sc-tabbar"><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></span><span class="sc-tab on"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg><span>Donasi</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg><span>Struk</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 2.4 17.6A2 2 0 0 0 4.1 20.6h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span>Lapor</span></span><span class="sc-tab"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>Profil</span></span><i class="sc-home"></i></div>
             </div>
-            </div></div>
-          </a>
-        </figure>
-        </div>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="ipanel-status" aria-labelledby="itab-status" hidden>
+            <dl class="figures figures--light">
+              <div><dt data-i18n="sc.fig.backend">backend tests pass</dt><dd class="num">87</dd></div>
+              <div><dt data-i18n="sc.fig.mobile">mobile tests pass</dt><dd class="num">31</dd></div>
+              <div><dt data-i18n="sc.fig.roles">roles in the app</dt><dd class="num">5</dd></div>
+              <div><dt data-i18n="sc.fig.field">field measurements</dt><dd class="num">0</dd></div>
+            </dl>
+            <p class="data-note"><span data-i18n="imp2.checked">Tests re-run on 30 November 2026.</span></p>
+            <div class="lanes lanes--light">
+              <div class="lane lane--built">
+                <h3 data-i18n="val.built.h">Built and checked</h3>
+                <ul>
+                  <li data-i18n="val.built.1">A web and mobile demonstrator with five roles, working screens and sample data. You are looking at it.</li>
+                  <li data-i18n="val.built.4">The fee-split rule and the meter-reading check, running on sample data.</li>
+                  <li data-i18n="sc.lane.built3">Automated tests on the mobile app and the backend API.</li>
+                </ul>
+              </div>
+              <div class="lane lane--target">
+                <h3 data-i18n="val.target.h">Design targets</h3>
+                <ul>
+                  <li data-i18n="val.target.1">A new sensor reading appears on screen within 60 seconds, and a sensor silent for 15 minutes shows as Offline.</li>
+                  <li data-i18n="val.target.2">A paid fee turns to Paid on the resident’s pass within 10 seconds of the payment notice.</li>
+                  <li data-i18n="val.target.4">Leak tickets answered within 24 hours, with response time and resolution time reported separately.</li>
+                </ul>
+              </div>
+              <div class="lane lane--sim">
+                <h3 data-i18n="val.sim.h">Simulated</h3>
+                <ul>
+                  <li data-i18n="val.sim.1">Every spring discharge, turbidity and 7-day trend value on this page.</li>
+                  <li data-i18n="val.sim.2">The fee totals in the calculator, the receipts and the donor certificates.</li>
+                  <li data-i18n="val.sim.4">All payments. No real money moves in the demonstrator.</li>
+                </ul>
+              </div>
+              <div class="lane lane--pending">
+                <h3 data-i18n="val.pending.h">Pending validation</h3>
+                <ul>
+                  <li data-i18n="val.pending.1">Sensor accuracy: calibration against repeated manual discharge measurements, then a 7 to 14 day field log with uptime.</li>
+                  <li data-i18n="val.pending.2">A permitted pilot site, with agreements from a village enterprise and the water utility.</li>
+                  <li data-i18n="val.pending.6">Any claim about ecological impact, which needs a baseline, a control site and a long enough record.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="ipanel-road" aria-labelledby="itab-road" hidden>
+            <ol class="rail rail--light">
+              <li><span class="ls-chip ls-chip--done" data-i18n="chip.done">Done</span><h3 data-i18n="road.r1.n">Concept and desk research</h3><p data-i18n="sc.rm.1">Problem framing, a risk audit, 12 programmes compared.</p></li>
+              <li><span class="ls-chip ls-chip--built" data-i18n="chip.built">Built</span><h3 data-i18n="road.r2.n">Interactive demonstrator</h3><p data-i18n="sc.rm.2">Web and mobile app, five roles, sample data.</p></li>
+              <li><span class="ls-chip ls-chip--dev" data-i18n="chip.dev">In development</span><h3 data-i18n="road.r3.n">Backend, accounts and payment sandbox</h3><p data-i18n="sc.rm.3">The API exists and is tested, but is not connected to this site yet.</p></li>
+              <li><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h3 data-i18n="road.r4.n">Sensor prototype and calibration</h3><p data-i18n="sc.rm.4">One Belik Sense unit, checked against manual flow measurements.</p></li>
+              <li><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h3 data-i18n="road.r5.n">A permitted pilot</h3><p data-i18n="sc.rm.5">One spring, one village, with agreements in place.</p></li>
+              <li><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h3 data-i18n="road.r6.n">Evaluation</h3><p data-i18n="sc.rm.6">A baseline and a control site before any ecological claim.</p></li>
+            </ol>
+            <p class="scene-note" data-i18n="sc.rm.note">No dates are promised. The next steps depend on permissions and partners we do not have yet.</p>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="ipanel-team" aria-labelledby="itab-team" hidden>
+            <p class="team-mission" data-i18n="team.mission">To keep community springs healthy and village water fees fair, by making the work, the money and the evidence visible to everyone who depends on them.</p>
+            <p class="team-vision" data-i18n="team.vision">A tested, replicable way for villages to account for their springs, which other communities can adopt and judges can check.</p>
+            <ul class="team-values">
+              <li data-i18n="sc.val.1">Say what is proven.</li>
+              <li data-i18n="sc.val.2">Keep ownership local.</li>
+              <li data-i18n="sc.val.3">Keep the numbers open.</li>
+            </ul>
+            <p class="scene-note" data-i18n="team.members">The names and roles of the team members are not published on this page yet.</p>
+            <p class="scene-note" data-i18n="imp2.role">PDAM Batang appears in the design as a validating role. It is not a partner, and no agreement exists yet.</p>
+            <p class="scene-note" data-i18n="sc.adopt">Likely adopters: village enterprises, water utilities, local governments and donors. These are hypotheses. No buyer interviews, price or contract exist yet.</p>
+            <p class="scene-note" data-i18n="sc.sdg">Aligned with UN Sustainable Development Goal 6, targets 6.6 and 6.b.<sup><a href="#ref-4">[4]</a></sup></p>
+          </div>
         </div>
 
-        <ul class="roles" aria-label="Five roles" data-i18n-attr="aria-label:sc.roles.label">
-          <li><h3 data-i18n="peran.residents-of-batang">Residents of Batang</h3><p data-i18n="sc.role.res">Pay by QRIS, get a receipt, report a leak with a photo.</p><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span></li>
-          <li><h3 data-i18n="peran.bumdes-manager">BUMDes manager</h3><p data-i18n="sc.role.bum">Record meters and cash. A reading below last month’s is rejected.</p><span data-i18n="akses.6-digit-officer-pin">6-digit officer PIN</span></li>
-          <li><h3 data-i18n="peran.conservation-volunteers">Conservation volunteers</h3><p data-i18n="sc.role.vol">Patrol the forest inside a geofence and report incidents.</p><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span></li>
-          <li><h3 data-i18n="peran.green-donors">Green donors</h3><p data-i18n="sc.role.don">Adopt a seedling and receive a digital certificate.</p><span data-i18n="akses.one-time-sign-in">One-time sign-in link by email</span></li>
-          <li><h3 data-i18n="peran.pdam-admin">PDAM admin</h3><p data-i18n="sc.role.pdam">One queue to validate reports and release funds.</p><span data-i18n="akses.18-digit-staff-id">18-digit staff ID and a 2FA code</span></li>
-        </ul>
-        <p class="scene-note" data-i18n="sc.roles.note">Sign-in methods are the design. The demonstrator accepts any code.</p>
-
-        <div class="roadmap" id="roadmap">
-          <h3 class="roadmap-title" data-i18n="road.title">From concept to pilot: where we are.</h3>
-          <ol class="rail">
-            <li><span class="ls-chip ls-chip--done" data-i18n="chip.done">Done</span><h4 data-i18n="road.r1.n">Concept and desk research</h4><p data-i18n="sc.rm.1">Problem framing, a risk audit, 12 programmes compared.</p></li>
-            <li><span class="ls-chip ls-chip--built" data-i18n="chip.built">Built</span><h4 data-i18n="road.r2.n">Interactive demonstrator</h4><p data-i18n="sc.rm.2">Web and mobile app, five roles, sample data.</p></li>
-            <li><span class="ls-chip ls-chip--dev" data-i18n="chip.dev">In development</span><h4 data-i18n="road.r3.n">Backend, accounts and payment sandbox</h4><p data-i18n="sc.rm.3">The API exists and is tested, but is not connected to this site yet.</p></li>
-            <li><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h4 data-i18n="road.r4.n">Sensor prototype and calibration</h4><p data-i18n="sc.rm.4">One Belik Sense unit, checked against manual flow measurements.</p></li>
-            <li><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h4 data-i18n="road.r5.n">A permitted pilot</h4><p data-i18n="sc.rm.5">One spring, one village, with agreements in place.</p></li>
-            <li><span class="ls-chip ls-chip--planned" data-i18n="chip.planned">Planned</span><h4 data-i18n="road.r6.n">Evaluation</h4><p data-i18n="sc.rm.6">A baseline and a control site before any ecological claim.</p></li>
-          </ol>
-          <p class="scene-note" data-i18n="sc.rm.note">No dates are promised. The next steps depend on permissions and partners we do not have yet.</p>
-        </div>
-
-        <div class="more">
+        <div class="more more--light">
           <details>
             <summary data-i18n="val.limits-h">Limits we already know about</summary>
             <ul class="more-list">
@@ -567,7 +622,7 @@
           <details>
             <summary data-i18n="sc.more.table">What already exists, and what it means for BelikHub</summary>
             <p class="more-intro" data-i18n="mkt.desc">BelikHub does not enter an empty field. Water sensors, spring maps, restoration groups and payment schemes all have examples. The table is from our desk research on public sources, checked on 9 November 2026.</p>
-                  <div class="ls-table-wrap" role="region" tabindex="0" aria-label="Existing programmes (scrolls sideways on small screens)" data-i18n-attr="aria-label:mkt.tablabel">
+            <div class="ls-table-wrap" role="region" tabindex="0" aria-label="Existing programmes (scrolls sideways on small screens)" data-i18n-attr="aria-label:mkt.tablabel">
         <table class="ls-table">
           <caption class="ls-sr-only" data-i18n="mkt.cap">What already exists, and what it means for BelikHub</caption>
           <thead><tr>
@@ -601,7 +656,7 @@
             <td><span data-i18n="mkt.p6.f">Operations, maintenance, spatial data, monitoring and telemetry for water resources.</span></td>
             <td><span data-i18n="mkt.p6.m">A data-plus-maintenance concept already exists in the water-resources sector.</span></td>
           </tr><tr>
-            <th scope="row" translate="no">Payment for ecosystem services (Cidanau, Pusur)</th>
+            <th scope="row" data-i18n="sc.pes">Payment for ecosystem services (Cidanau, Pusur)</th>
             <td><span data-i18n="mkt.p7.f">Contracts or intermediaries that move payments from downstream water users to upstream groups.</span></td>
             <td><span data-i18n="mkt.p7.m">Financing conservation through water users exists. Governance and payment trust have to be strong.</span></td>
           </tr><tr>
@@ -613,83 +668,10 @@
         </table>
       </div>
           </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========================================================================
-         4. IMPACT & TEAM
-         ======================================================================== -->
-    <section class="scene" id="impact" aria-labelledby="impact-title">
-      <div class="scene-head">
-        <h2 class="display" id="impact-title" data-i18n="sc.im.title">Who benefits, and how we would know.</h2>
-        <p class="lead" data-i18n="sc.im.lead">These are intended benefits. None has been measured yet.</p>
-      </div>
-
-      <div class="belt">
-        <h3 class="belt-title" data-i18n="sabuk-hijau.the-slope-above-the">The slope above the village is part of the water system.</h3>
-        <ol class="belt-grid">
-          <li>
-            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 6L46 30H18Z"/><path d="M32 20L50 48H14Z"/><path d="M32 48V60"/></svg>
-            <h4 data-i18n="sabuk-hijau.planting">Planting</h4>
-            <p data-i18n="sc.gb.1">Banyan and palm seedlings, Rp&nbsp;25,000 each (a working price).</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 18C18 12 28 24 40 18S54 14 58 16"/><path d="M6 34C18 28 28 40 40 34S54 30 58 32"/><path d="M6 50C18 44 28 56 40 50S54 46 58 48"/></svg>
-            <h4 data-i18n="sabuk-hijau.holding-back-erosion">Holding back erosion</h4>
-            <p data-i18n="sc.gb.2">Rorak trenches that slow runoff along the pipe route.</p>
-          </li>
-          <li>
-            <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 58C32 58 12 38 12 26a20 20 0 0 1 40 0c0 12-20 32-20 32z"/><circle cx="32" cy="26" r="7"/></svg>
-            <h4 data-i18n="sabuk-hijau.patrolling">Patrolling</h4>
-            <p data-i18n="sc.gb.3">Volunteers report landslides and litter with a photo and a location.</p>
-          </li>
-        </ol>
-      </div>
-
-      <div class="who">
-        <div>
-          <h3 data-i18n="imp.who-h">Intended beneficiaries</h3>
-          <ul class="ruled">
-            <li data-i18n="sc.ben.1"><strong>Households.</strong> A fee they can follow, and leaks that get tracked.</li>
-            <li data-i18n="sc.ben.2"><strong>Village enterprises.</strong> Meters and cash that reconcile.</li>
-            <li data-i18n="sc.ben.3"><strong>The water utility.</strong> One queue, with an audit trail.</li>
-            <li data-i18n="sc.ben.4"><strong>Volunteers and donors.</strong> Work and gifts that leave evidence.</li>
-            <li data-i18n="sc.ben.5"><strong>The catchment.</strong> A way to learn whether upstream work helps.</li>
-          </ul>
-        </div>
-        <div>
-          <h3 data-i18n="imp.ind-h">Indicators we plan to measure</h3>
-          <ul class="ruled">
-            <li data-i18n="imp.i1.n">Fee reconciliation gap</li>
-            <li data-i18n="imp.i2.n">Share of fees reaching the conservation fund</li>
-            <li data-i18n="imp.i3.n">Ticket response and resolution time</li>
-            <li data-i18n="imp.i4.n">Seedlings planted and surviving</li>
-            <li data-i18n="imp.i5.n">Sensor uptime</li>
-            <li data-i18n="imp.i6.n">Spring discharge trend</li>
-          </ul>
-          <p class="who-note"><span class="ls-chip ls-chip--pending" data-i18n="chip.pending">Pending validation</span> <span data-i18n="sc.ind.note">None is measured yet. Each needs evidence first.</span></p>
-        </div>
-      </div>
-      <p class="scene-note" data-i18n="sc.adopt">Likely adopters: village enterprises, water utilities, local governments and donors. These are hypotheses. No buyer interviews, price or contract exist yet.</p>
-      <p class="scene-note" data-i18n="sc.sdg">Aligned with UN Sustainable Development Goal 6, targets 6.6 and 6.b.<sup><a href="#ref-4">[4]</a></sup></p>
-
-      <div class="team" id="team">
-        <h3 class="team-title" data-i18n="team.title">Why we are building this.</h3>
-        <p class="team-mission" data-i18n="team.mission">To keep community springs healthy and village water fees fair, by making the work, the money and the evidence visible to everyone who depends on them.</p>
-        <p class="team-vision" data-i18n="team.vision">A tested, replicable way for villages to account for their springs, which other communities can adopt and judges can check.</p>
-        <ul class="team-values">
-          <li data-i18n="sc.val.1">Say what is proven.</li>
-          <li data-i18n="sc.val.2">Keep ownership local.</li>
-          <li data-i18n="sc.val.3">Keep the numbers open.</li>
-        </ul>
-        <p class="scene-note" data-i18n="team.members">The names and roles of the team members are not published on this page yet.</p>
-      </div>
-
-      <div class="faq" id="faq">
-        <h3 data-i18n="tanya.what-people-usually-ask">What people usually ask first.</h3>
-        <div class="ls-faq">
-                  <details>
+          <details id="faq">
+            <summary data-i18n="tanya.what-people-usually-ask">What people usually ask first.</summary>
+            <div class="ls-faq">
+              <details>
           <summary data-i18n="tanya.how-much-does-a">How much does a resident pay?</summary>
           <p data-i18n="tanya.rp-15-000-per">Rp&nbsp;15,000 per household connection each month. Of that, Rp&nbsp;10,500 goes to network and BUMDes pipe operations, and Rp&nbsp;4,500 to the upland conservation fund.</p>
         </details>
@@ -717,6 +699,8 @@
           <summary data-i18n="tanya.is-the-app-already">Is the app already in use in a village?</summary>
           <p data-i18n="tanya.not-yet-the-version">Not yet. The version you can open now is a demonstrator with sample data, built to test the flows and the screens. The numbers on this page follow the same sample data.</p>
         </details>
+            </div>
+          </details>
         </div>
       </div>
     </section>
@@ -747,10 +731,11 @@
       <div>
         <h3 data-i18n="footer.pages">Pages</h3>
         <ul>
-          <li><a href="#innovation" data-i18n="nav.innovation">Innovation</a></li>
-          <li><a href="#journey" data-i18n="nav.how">How it works</a></li>
-          <li><a href="#proof" data-i18n="nav.proof">Proof</a></li>
-          <li><a href="#impact" data-i18n="nav.impact-team">Impact &amp; team</a></li>
+          <li><a href="#system" data-i18n="nav.system">System</a></li>
+          <li><a href="#springs" data-i18n="nav.springs">Springs</a></li>
+          <li><a href="#governance" data-i18n="nav.governance">Governance</a></li>
+          <li><a href="#platform" data-i18n="nav.platform">Platform</a></li>
+          <li><a href="#impact" data-i18n="nav.impact">Impact</a></li>
         </ul>
       </div>
       <div>
@@ -764,7 +749,6 @@
         <h3 data-i18n="footer.help">Help</h3>
         <ul>
           <li><a href="#faq" data-i18n="sc.f.faq">FAQ</a></li>
-          <li><a href="#roadmap" data-i18n="sc.f.roadmap">Roadmap</a></li>
           <li><a href="#references" data-i18n="sc.f.refs">References</a></li>
         </ul>
       </div>
@@ -773,21 +757,21 @@
       <summary data-i18n="ref.title">References</summary>
       <p class="refs-desc" data-i18n="ref.desc">Sources for the technical and scientific statements on this page. Project facts come from our own documents and tests.</p>
       <ol class="ls-refs">
-                <li id="ref-1" data-i18n="ref.1">U.S. Geological Survey. <i>How Streamflow is Measured.</i> Water Science School. <a href="https://www.usgs.gov/water-science-school/science/how-streamflow-measured" rel="noopener">usgs.gov</a></li>
+        <li id="ref-1" data-i18n="ref.1">U.S. Geological Survey. <i>How Streamflow is Measured.</i> Water Science School. <a href="https://www.usgs.gov/water-science-school/science/how-streamflow-measured" rel="noopener">usgs.gov</a></li>
         <li id="ref-2" data-i18n="ref.2">Filoso S, Bezerra MO, Weiss KCB, Palmer MA (2017). Impacts of forest restoration on water yield: a systematic review. <i>PLOS ONE</i> 12(8): e0183210. <a href="https://doi.org/10.1371/journal.pone.0183210" rel="noopener">doi:10.1371/journal.pone.0183210</a></li>
         <li id="ref-3" data-i18n="ref.3">Smokorowski KE, Randall RG (2017). Cautions on using the Before-After-Control-Impact design in environmental effects monitoring programs. <i>FACETS</i> 2: 212–232. <a href="https://doi.org/10.1139/facets-2016-0058" rel="noopener">doi:10.1139/facets-2016-0058</a></li>
         <li id="ref-4" data-i18n="ref.4">United Nations. <i>Sustainable Development Goal 6: clean water and sanitation</i>, targets 6.6 and 6.b. <a href="https://sdgs.un.org/goals/goal6" rel="noopener">sdgs.un.org</a></li>
         <li id="ref-5" data-i18n="ref.5">BelikHub team (2026). Comparison of 12 existing spring, water-data and conservation-finance programmes, from public sources checked on 9 November 2026. Internal document.</li>
       </ol>
     </details>
-    <div class="ls-footer-bottom" data-i18n="footer.2026-belikhub-batang-demonstrator"><span>© 2026 BelikHub Batang</span> <span>Demonstrator version with sample data</span></div>
+    <div class="ls-footer-bottom" data-i18n="footer.2026-belikhub-batang-demonstrator"><span>© 2026 BelikHub Batang</span> <span>Prototype version with sample data</span></div>
   </footer>
 
   <script src="/assets/apple-samara.js"></script>
   <script src="/assets/i18n-id.js" defer></script>
   <script src="/assets/i18n.js" defer></script>
-  <script src="/assets/landing-motion.js" defer></script>
   <script src="/assets/journey.js" defer></script>
   <script src="/assets/showcase.js" defer></script>
+  <script src="/assets/explore.js" defer></script>
 </body>
 </html>

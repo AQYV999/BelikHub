@@ -17,8 +17,9 @@ node scripts/i18n-check.cjs   # every key in index.html needs an Indonesian stri
 OUT="${1:-.nine-dist}"
 rm -rf "$OUT" && mkdir -p "$OUT/images"
 cp -r landing/index.html landing/404.html landing/robots.txt landing/assets landing/board "$OUT"/
-cp landing/images/*.webp "$OUT/images/"   # landing/images/src (the JPEG originals) is not deployed
-mkdir -p "$OUT/videos" && cp landing/videos/* "$OUT/videos/"
+cp landing/images/*.webp "$OUT/images/" 2>/dev/null || true   # landing/images/src (the JPEG originals) is not deployed
+cp -r landing/images/app "$OUT/images/app"   # real prototype screens used in #platform
+[ -d landing/videos ] && mkdir -p "$OUT/videos" && cp landing/videos/* "$OUT/videos/" || true
 cp -r app "$OUT"/app
 cp share.jpg "$OUT"/ 2>/dev/null || true
 python3 - "$OUT" <<'PY'

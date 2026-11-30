@@ -16,19 +16,24 @@ The site on https://deploytovercel-nine.vercel.app is assembled from:
 
 ## Structure
 
-A hero and four scenes, each one headline, one short line and one strong visual (see `DESIGN.md`):
+A hero and five scenes, each one headline, at most two short sentences and one interactive visual (see `DESIGN.md`):
 
-1. Hero: a drawn picture of a spring, the village and the fee returning upstream.
-2. `#innovation`: the eight-step loop as a ring diagram, then the 70/30 fee (loop video and calculator).
-3. `#journey` (How it works): the interactive water journey, then the five springs (elevation chart, telemetry, flow video).
-4. `#proof`: four evidence lanes, test counts, app screens, five roles, roadmap; limits and the comparison table sit in closed `<details>`.
-5. `#impact`: green belt, beneficiaries, indicators, mission, FAQ. References are in the footer.
+1. Hero: "Protected springs. Transparent water governance." with a drawn scene and a visible prototype / sample-data label.
+2. `#system` (Monitor, Govern, Restore): three pillars over the interactive water journey; the 8-step task record is a closed panel.
+3. `#springs`: one schematic slope map for the five springs (height = elevation, line speed = discharge), with the detail card, spring list and indicator tooltips.
+4. `#governance`: the 70/30 split as an animated picture driven by the calculator (ten drops of Rp 1,500).
+5. `#platform`: five role tabs, each with real screens of the prototype (`images/app/*.webp`).
+6. `#impact`: tabs for conservation, status (evidence lanes, tests), roadmap and team. Limits, the comparison table and the FAQ are closed panels; references are in the footer.
 
-`assets/showcase.css` and `assets/showcase.js` hold this layer (loaded last). The older stylesheets still style the parts kept from earlier versions (journey, telemetry, calculator, phones, video).
+Files: `assets/showcase.css` and `explore.css` (new layer, loaded last), `showcase.js` (reveal, nav pill, links into closed panels), `explore.js` (spring map, 70/30 animation, tabs, tooltips), `journey.js` (pillars), `apple-samara.js` (spring data, calculator, nav, phone menu), plus the pruned older stylesheets.
+
+## Prototype screens
+
+`images/app/*.webp` are captured from the design board (`/board`, static phones) with a headless browser, so they are the real screens of the prototype, in Indonesian. To refresh them, run the board and screenshot each `.phone` element (14 screens, 411 x 888). The app text itself still says things like "telemetri langsung" and "terhubung"; the page labels the screens as prototype screens with simulated states.
 
 ## Photographs
 
-None. The three stock landscapes that used to be here (`images/galeri-*.webp`, originals in `images/src/`) were captioned as Tuk Bismo and Batang but are generic stock, so the page no longer uses them. Put real photographs of the springs and of field work here (with `scripts/optimize-landing-images.cjs`) before showing any photograph as the place.
+None. The three stock landscapes that used to be here were captioned as Tuk Bismo and Batang but are generic stock, so they were removed. Put real photographs of the springs and field work here before showing any photograph as the place.
 
 ## Languages (English default, Indonesian on request)
 
@@ -43,15 +48,6 @@ None. The three stock landscapes that used to be here (`images/galeri-*.webp`, o
 Four kinds of statement are kept apart (see `#validation`): built and checked, design targets, simulated (sample data), pending validation.
 Nothing here says the water is safe to drink, that upstream work raises spring discharge, or that BelikHub is the first of its kind.
 Numbers in the text (87 backend tests, 31 mobile tests) were run on 30 November 2026; re-run `npm run test:backend` and `cd mobile && npm test` before changing them.
-
-## Videos
-
-`videos/` holds two short loops (MP4, WebM and a WebP poster each) used in the `#gerak` section: water flowing from the five springs
-(speed and thickness follow each spring's debit) and the Rp 15.000 fee splitting into ten dots, seven to the pipe and three to the green belt.
-They contain no text and no sound; the labels are HTML. They are drawn from code by `scripts/render-landing-videos.cjs`
-(needs `sharp` and `@ffmpeg-installer/ffmpeg`: `npm i --no-save sharp @ffmpeg-installer/ffmpeg`; `--preview` writes PNG frames to look at first).
-Change a debit or a split in that script, not in a video editor, then render again. Each loop closes exactly: distance = speed x length = a whole number of spacings.
-On the page the videos start only when on screen, start paused under `prefers-reduced-motion`, and each has a pause button.
 
 ## Third-party code
 

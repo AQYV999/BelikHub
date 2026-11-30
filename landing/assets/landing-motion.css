@@ -7,11 +7,9 @@
    Nothing else moves because the page scrolled. Only transform and opacity change
    (plus the SVG stroke offset for the drawn line). No ease-in anywhere.
    ========================================================================== */
-
 :root {
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
-
 @keyframes ls-rise {
   from { opacity: 0; transform: translateY(16px); }
 }
@@ -21,35 +19,9 @@
 @keyframes ls-bar {
   from { transform: scaleY(0.12); }
 }
-
-/* ---------- Hero: stage rises in once, controls follow ---------- */
-.doorway-stage {
+/* ---------- Hero: stage rises in once {
   animation: ls-rise 0.8s var(--ease-out) both;
 }
-.doorway-controls,
-.doorway-bottom-tag {
-  animation: ls-fade 0.6s var(--ease-out) 0.35s both;
-}
-
-/* ---------- Moment 1: the rule above each step draws left to right ---------- */
-.has-moment .ls-step::before {
-  transition: transform 0.8s var(--ease-out) calc(var(--n, 0) * 90ms);
-}
-.has-moment .ls-steps:not(.is-in) .ls-step::before {
-  transform: scaleX(0);
-}
-.ls-step:nth-child(2) { --n: 1; }
-.ls-step:nth-child(3) { --n: 2; }
-.ls-step:nth-child(4) { --n: 3; }
-
-/* ---------- Moment 2: the slope line draws from the top of the hill down ---------- */
-.has-moment .ls-elev .slope-line {
-  transition: stroke-dashoffset 1.6s var(--ease-out) 0.15s;
-}
-.has-moment .ls-elev:not(.is-in) .slope-line {
-  stroke-dashoffset: 1;
-}
-
 /* ---------- Telemetry: new bars grow from the baseline when a spring is picked ---------- */
 .trend-bar-fill {
   transform-origin: bottom;
@@ -61,7 +33,6 @@
 .trend-bar-col:nth-child(5) .trend-bar-fill { animation-delay: 120ms; }
 .trend-bar-col:nth-child(6) .trend-bar-fill { animation-delay: 150ms; }
 .trend-bar-col:nth-child(7) .trend-bar-fill { animation-delay: 180ms; }
-
 /* ---------- FAQ: answers open and close smoothly where the browser supports it ---------- */
 @supports selector(::details-content) {
   .ls-faq { interpolate-size: allow-keywords; }
@@ -76,7 +47,6 @@
     block-size: auto;
   }
 }
-
 /* ---------- Reduced motion: keep comprehension, drop movement ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

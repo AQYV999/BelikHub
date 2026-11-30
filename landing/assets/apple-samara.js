@@ -3,160 +3,11 @@ const T = (key, vars) => (window.BH ? window.BH.t(key, vars) : key);
 
 document.addEventListener('DOMContentLoaded', () => {
   // ========================================================================
-  // 1. Apple / Samara Doorway Horizontal Slider
-  // ========================================================================
-  const track = document.getElementById('doorway-track');
-  const slides = document.querySelectorAll('.doorway-slide');
-  const dots = document.querySelectorAll('.doorway-dot');
-  const prevBtn = document.getElementById('doorway-prev');
-  const nextBtn = document.getElementById('doorway-next');
-  let currentSlideIndex = 0;
-  let autoTimer = null;
-
-  function updateDoorway(index, userAction = false) {
-    if (!track || slides.length === 0) return;
-
-    currentSlideIndex = (index + slides.length) % slides.length;
-
-    slides.forEach((s, idx) => {
-      s.classList.toggle('current', idx === currentSlideIndex);
-    });
-
-    dots.forEach((d, idx) => {
-      d.classList.toggle('active', idx === currentSlideIndex);
-    });
-
-    const activeSlide = slides[currentSlideIndex];
-    if (activeSlide) {
-      const slideOffsetLeft = activeSlide.offsetLeft;
-      const slideWidth = activeSlide.offsetWidth;
-      const trackWidth = track.scrollWidth;
-
-      const targetX = (trackWidth / 2) - (slideOffsetLeft + slideWidth / 2);
-      track.style.transform = `translateX(calc(-50% + ${targetX}px))`;
-    }
-
-    // Once a visitor steers the slider themselves, it stays where they put it
-    if (userAction) stopAuto();
-  }
-
-  setTimeout(() => updateDoorway(0), 100);
-  window.addEventListener('resize', () => updateDoorway(currentSlideIndex));
-
-  if (prevBtn) prevBtn.addEventListener('click', () => updateDoorway(currentSlideIndex - 1, true));
-  if (nextBtn) nextBtn.addEventListener('click', () => updateDoorway(currentSlideIndex + 1, true));
-
-  dots.forEach(dot => {
-    dot.addEventListener('click', () => {
-      updateDoorway(parseInt(dot.dataset.index, 10), true);
-    });
-  });
-
-  slides.forEach((s, idx) => {
-    s.addEventListener('click', (e) => {
-      if (e.target.closest('.doorway-slide-learn-more') || e.target.closest('.statement-link')) return;
-      if (idx !== currentSlideIndex) {
-        e.preventDefault();
-        updateDoorway(idx, true);
-      }
-    });
-  });
-
-  // Touch & Drag
-  let startX = 0;
-  let isDown = false;
-
-  if (track) {
-    track.addEventListener('mousedown', (e) => {
-      isDown = true;
-      startX = e.clientX;
-    });
-
-    window.addEventListener('mouseup', (e) => {
-      if (!isDown) return;
-      isDown = false;
-      const diff = e.clientX - startX;
-      if (diff > 50) updateDoorway(currentSlideIndex - 1, true);
-      else if (diff < -50) updateDoorway(currentSlideIndex + 1, true);
-    });
-
-    track.addEventListener('touchstart', (e) => {
-      startX = e.touches[0].clientX;
-    }, { passive: true });
-
-    track.addEventListener('touchend', (e) => {
-      const diff = e.changedTouches[0].clientX - startX;
-      if (diff > 40) updateDoorway(currentSlideIndex - 1, true);
-      else if (diff < -40) updateDoorway(currentSlideIndex + 1, true);
-    }, { passive: true });
-  }
-
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let autoStopped = reduceMotion;
-
-  // Visible pause/play control: autoplay that lasts longer than 5 seconds needs one
-  const toggleBtn = document.getElementById('doorway-toggle');
-  function syncToggle() {
-    if (!toggleBtn) return;
-    toggleBtn.dataset.playing = autoStopped ? 'false' : 'true';
-    toggleBtn.setAttribute('aria-label', T(autoStopped ? 'js.slider.play' : 'js.slider.pause'));
-  }
-
-  function stopAuto() {
-    autoStopped = true;
-    if (autoTimer) clearInterval(autoTimer);
-    autoTimer = null;
-    syncToggle();
-  }
-
-  function startAuto() {
-    if (autoStopped || autoTimer) return;
-    autoTimer = setInterval(() => {
-      updateDoorway(currentSlideIndex + 1);
-    }, 6000);
-  }
-
-  if (toggleBtn) {
-    toggleBtn.addEventListener('click', () => {
-      if (autoStopped) {
-        autoStopped = false;
-        syncToggle();
-        startAuto();
-      } else {
-        stopAuto();
-      }
-    });
-  }
-  syncToggle();
-  window.addEventListener('bh:lang', syncToggle);
-
-  function pauseAuto() {
-    if (autoTimer) clearInterval(autoTimer);
-    autoTimer = null;
-  }
-
-  // Pause while the pointer or keyboard focus is on the slider, and while the tab is hidden
-  const showcase = document.querySelector('.doorway-slideshow');
-  if (showcase) {
-    showcase.addEventListener('pointerenter', pauseAuto);
-    showcase.addEventListener('pointerleave', startAuto);
-    showcase.addEventListener('focusin', pauseAuto);
-    showcase.addEventListener('focusout', startAuto);
-  }
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) pauseAuto();
-    else startAuto();
-  });
-
-  startAuto();
-
-  // ========================================================================
-  // 2. Apple / Samara Mega Navigation Panel
+  // 1. Navigation pill: follows the pointer over the links, returns to the active section on leave
   // ========================================================================
   const nav = document.getElementById('main-navigation');
   const navIndicator = document.getElementById('nav-indicator');
   const navLinks = document.querySelectorAll('.main-navigation-menu-link');
-  const panelContents = document.querySelectorAll('.main-navigation-panel-content');
 
   function moveIndicator(link) {
     if (!navIndicator || !link) return;
@@ -166,33 +17,23 @@ document.addEventListener('DOMContentLoaded', () => {
     navIndicator.style.width = `${rect.width}px`;
   }
 
-  const activeLink = document.querySelector('.main-navigation-menu-link.active');
-  if (activeLink) moveIndicator(activeLink);
-
   navLinks.forEach(link => {
     link.addEventListener('mouseenter', () => {
+      if (navIndicator) navIndicator.style.opacity = '1';
       moveIndicator(link);
-      const targetPanelId = link.dataset.navTarget;
-
-      if (targetPanelId) {
-        nav.classList.add('is-panel-visible');
-        panelContents.forEach(p => p.classList.toggle('active', p.id === targetPanelId));
-      } else {
-        nav.classList.remove('is-panel-visible');
-      }
     });
   });
 
   if (nav) {
     nav.addEventListener('mouseleave', () => {
-      nav.classList.remove('is-panel-visible');
       const curActive = document.querySelector('.main-navigation-menu-link.active');
       if (curActive) moveIndicator(curActive);
+      else if (navIndicator) navIndicator.style.opacity = '0';
     });
   }
 
   // ========================================================================
-  // 2b. Phone menu (hamburger). Closes on a link, on Escape and when the window grows past the phone layout.
+  // 2. Phone menu (hamburger). Closes on a link, on Escape and when the window grows past the phone layout.
   // ========================================================================
   const menuBtn = document.getElementById('mobile-nav-toggle');
   const menu = document.getElementById('mobile-menu');
@@ -234,6 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const NUM = (v, d) => (window.BH ? window.BH.num(v, d) : String(v));
   const RP = (n) => (window.BH ? window.BH.rp(n) : 'Rp ' + n);
 
+  window.BH_SPRINGS = SPRINGS;
   const rows = document.querySelectorAll('[data-spring]');
   const card = document.getElementById('spring-detail-card');
   let currentSpring = 'bismo';

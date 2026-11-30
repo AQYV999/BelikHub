@@ -1,74 +1,16 @@
-// Showcase behaviour: the loop diagram, scroll reveal, the active nav link, and links into closed <details>.
-// Everything is an enhancement. Without this file the page reads in order: the loop shows as a list and nothing is hidden.
+// Showcase behaviour: scroll reveal, the active nav link, and links into closed <details>.
+// Everything is an enhancement. Without this file the page reads in order and nothing is hidden.
 (function () {
   'use strict';
 
-  var hoverCapable = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------------------------------------------------------------------------
-  // 1. The loop: eight steps around a ring. The centre shows the chosen step.
-  //    The text comes from the list underneath, so it follows the EN | ID switch.
-  // ---------------------------------------------------------------------------
-  var loop = document.getElementById('loop');
-  if (loop) {
-    var nodes = [].slice.call(loop.querySelectorAll('.loop-node'));
-    var items = [].slice.call(loop.querySelectorAll('.loop-list li'));
-    var cNo = loop.querySelector('.loop-center-no');
-    var cTitle = loop.querySelector('.loop-center-title');
-    var cText = loop.querySelector('.loop-center-text');
-    var current = 0;
-
-    var select = function (i) {
-      current = (i + nodes.length) % nodes.length;
-      nodes.forEach(function (n, k) {
-        if (k === current) n.setAttribute('aria-current', 'step'); else n.removeAttribute('aria-current');
-      });
-      var li = items[current];
-      if (!li || !cNo) return;
-      cNo.textContent = li.querySelector('.loop-no').textContent;
-      cTitle.innerHTML = li.querySelector('h3').innerHTML;
-      cText.innerHTML = li.querySelector('p').innerHTML;
-    };
-
-    nodes.forEach(function (n, i) {
-      n.addEventListener('click', function () { select(i); });
-      n.addEventListener('focus', function () { select(i); });
-      if (hoverCapable) n.addEventListener('mouseenter', function () { select(i); });
-      n.addEventListener('keydown', function (e) {
-        var d = (e.key === 'ArrowRight' || e.key === 'ArrowDown') ? 1 : (e.key === 'ArrowLeft' || e.key === 'ArrowUp') ? -1 : 0;
-        if (!d) return;
-        e.preventDefault();
-        select(current + d);
-        nodes[current].focus();
-      });
-    });
-    window.addEventListener('bh:lang', function () { select(current); });
-    loop.classList.add('is-ready');
-    select(0);
-
-    // The ring line draws once when the diagram scrolls into view (the hiding CSS only applies while .has-moment is set).
-    if ('IntersectionObserver' in window) {
-      var drawn = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (!en.isIntersecting) return;
-          drawn.unobserve(en.target);
-          requestAnimationFrame(function () { en.target.classList.add('is-in'); });
-        });
-      }, { threshold: 0.3 });
-      drawn.observe(loop);
-    } else {
-      loop.classList.add('is-in');
-    }
-  }
-
-  // ---------------------------------------------------------------------------
-  // 2. Scroll reveal: a soft rise as each block arrives. The hiding class is set only after the observer exists.
+  // 1. Scroll reveal: a soft rise as each block arrives. The hiding class is set only after the observer exists.
   // ---------------------------------------------------------------------------
   if ('IntersectionObserver' in window && !reduce) {
     var targets = document.querySelectorAll([
-      '.scene-head', '.loop', '.fee', '.calc-card', '.jr', '.springs-head', '.ls-elev', '.springs-grid',
-      '.figures', '.lanes', '.proof-screens', '.roles', '.roadmap', '.more', '.belt', '.who', '.team', '.faq', '.closing .display'
+      '.scene-head', '.pillars', '.jr', '.more', '.spr', '.spr-rail', '.indicators', '.gov', '.split', '.plat', '.tabs', '.closing .display'
     ].join(','));
     var seen = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -82,7 +24,7 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 3. The nav pill follows the section in view.
+  // 2. The nav pill follows the section in view.
   // ---------------------------------------------------------------------------
   var links = [].slice.call(document.querySelectorAll('.main-navigation-menu-link[data-spy]'));
   var indicator = document.getElementById('nav-indicator');
@@ -124,7 +66,7 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 4. A link to something inside a closed <details> (a reference, the FAQ) opens it first.
+  // 3. A link to something inside a closed <details> (a reference, the FAQ) opens it first.
   // ---------------------------------------------------------------------------
   function openFor(hash) {
     if (!hash || hash.length < 2) return;

@@ -9,12 +9,14 @@ Source of truth for the look is the CSS in `assets/`; this file records the rule
 - The visuals are drawn from the subject: contours, the hero scene, the loop ring, the journey map, the elevation chart, two videos rendered from code. No stock imagery, no glass, no decorative cards.
 
 ## Structure
-- Hero plus four scenes: innovation, how it works, proof, impact and team. One headline and a short line per scene, then the visual.
-- Rhythm: off-white, mint, forest (proof), off-white, forest (closing). Detail that is not the point (limits, the comparison table, references, FAQ) sits in closed disclosures.
-- Facts come from the product only (5 springs, Rp 15.000, 70/30, Rp 25.000, 87 and 31 tests). No invented statistics, quotes or customers. Built, target, simulated and pending stay apart in `#proof`.
+- Hero plus five scenes: system, springs, governance, platform, impact. One headline, at most two short sentences and one visual per scene.
+- Each concept is presented once: the 70/30 split lives only in `#governance`, the five springs only in `#springs`, the five roles only in `#platform`, the water journey only in `#system`.
+- Secondary detail (the 8-step record, limits, the comparison table, FAQ, references) sits in closed panels; technical notes use "i" tooltips (hover, focus or tap; the text is also the button's aria-label).
+- Rhythm: forest (hero), mint, off-white, forest (governance), off-white, mint, forest (closing).
+- Facts come from the product only. Every number is labelled: sample data, working parameter, design target or pending. Built, target, simulated and pending stay apart in the Status tab.
 
 ## Motion
-- The hero draws itself once (spring, water, the fee returning upstream). The loop ring draws once when it arrives, the slope line draws once, blocks rise softly as they enter. Nothing loops except the two labelled videos and the water on the journey map.
+- The hero draws itself once. The 70/30 drops fall once when the section arrives (and on Replay). Blocks rise softly as they enter. Water keeps flowing only on the journey map and the spring map; the spring map has a visible pause button.
 - Ease-out curve `cubic-bezier(0.23, 1, 0.32, 1)`, no ease-in, no `transition: all`.
 - Hover effects only under `(hover: hover) and (pointer: fine)`; pressable controls scale to 0.97 on `:active`.
 - Reduced motion: fade instead of move; the hero and blocks are simply there, and the loop line is drawn.

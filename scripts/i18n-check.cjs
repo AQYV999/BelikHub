@@ -50,14 +50,14 @@ const vars = (s) => (s.match(/\{\w+\}/g) || []).sort().join(',');
 for (const k of Object.keys(DYN.en)) if (DYN.id[k] != null && vars(DYN.en[k]) !== vars(DYN.id[k])) errors.push(`DYN: placeholders differ for ${k}`);
 
 // keys the scripts ask for must exist ('js.spring.' + id + '.desc' and friends are built from parts, so check the families)
-for (const f of ['assets/apple-samara.js', 'assets/landing-motion.js']) {
+for (const f of ['assets/apple-samara.js', 'assets/explore.js', 'assets/showcase.js', 'assets/journey.js']) {
   for (const m of fs.readFileSync(path.join(root, f), 'utf8').matchAll(/'(js\.[a-z0-9.]+)'/g)) {
     const k = m[1];
     if (DYN.en[k] == null && !Object.keys(DYN.en).some((d) => d.startsWith(k))) errors.push(`${f}: asks for unknown key ${k}`);
   }
 }
 for (const id of ['bismo', 'kalisari', 'pandan', 'gunung', 'wonokerto']) if (DYN.en[`js.spring.${id}.desc`] == null) errors.push(`DYN: no description for spring ${id}`);
-for (const w of ['pause', 'play']) for (const v of ['flow', 'split']) if (DYN.en[`js.video.${v}.${w}`] == null) errors.push(`DYN: no label js.video.${v}.${w}`);
+for (const w of ['pause', 'play']) if (DYN.en[`js.flow.${w}`] == null) errors.push(`DYN: no label js.flow.${w}`);
 
 console.log(`i18n: ${used.size} keys in index.html, ${Object.keys(ID).length} Indonesian strings, ${Object.keys(DYN.en).length} script strings`);
 warn.forEach((w) => console.log('  warn  ' + w));
