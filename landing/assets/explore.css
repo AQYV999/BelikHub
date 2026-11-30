@@ -69,13 +69,6 @@
 .more--light .ls-table-wrap:focus-visible { outline-color: var(--color-evergreen); }
 .more--light .ls-faq { border-top: 0; }
 
-.steps8 { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; padding: 8px 0 28px; }
-.steps8 li { --p: var(--water); border-top: 3px solid var(--p); padding-top: 14px; }
-.steps8 li[data-pillar="govern"] { --p: var(--color-evergreen); }
-.steps8 li[data-pillar="restore"] { --p: #d97706; }
-.s8-no { font-family: var(--font-regular); font-size: 0.8125rem; color: var(--color-muted-gray); }
-.steps8 h3 { margin: 6px 0 6px; font-family: var(--font-regular); font-weight: 500; font-size: 1.0625rem; line-height: 1.25; color: var(--color-evergreen); }
-.steps8 p { font-size: 0.875rem; line-height: 1.55; color: var(--color-muted-gray); }
 
 /* ---------- Spring intelligence ---------- */
 .spr { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(20px, 3vw, 40px); align-items: stretch; }
@@ -330,8 +323,7 @@
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
   .spr-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .steps8 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
+  }
 @media (max-width: 900px) {
   .spr { grid-template-columns: 1fr; }
   .gov { grid-template-columns: 1fr; }
@@ -347,8 +339,7 @@
   .sm-name { display: none; }
   .spr-rail { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: minmax(190px, 72%); overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 8px; }
   .spr-pill { scroll-snap-align: start; }
-  .steps8 { grid-template-columns: 1fr; }
-  .indicators { gap: 12px 24px; }
+    .indicators { gap: 12px 24px; }
   .tablist [role="tab"] { padding: 12px 16px; }
 }
 
@@ -362,3 +353,26 @@
 .num { font-variant-numeric: lining-nums proportional-nums; font-feature-settings: "lnum" 1, "pnum" 1; }
 .trend-bar-val { font-variant-numeric: lining-nums tabular-nums; font-feature-settings: "lnum" 1, "tnum" 1; }
 .split-seed #calc-trees { color: #ffffff; }
+
+/* ---------- Demo labels on simulated screens and the map ---------- */
+.rp-frame { position: relative; }
+.rp-badge {
+  position: absolute;
+  left: clamp(5px, 0.7vw, 8px);
+  right: clamp(5px, 0.7vw, 8px);
+  bottom: clamp(5px, 0.7vw, 8px);
+  padding: 7px 8px 8px;
+  border-radius: 0 0 clamp(20px, 2.8vw, 34px) clamp(20px, 2.8vw, 34px);
+  background: rgba(14, 74, 67, 0.92);
+  color: #ffffff;
+  font-family: var(--font-regular);
+  font-size: clamp(0.5625rem, 0.9vw, 0.6875rem);
+  letter-spacing: 0.08em;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.rp-badge--pay { background: rgba(146, 64, 14, 0.94); }
+.spr-badge { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); white-space: nowrap; margin: 0; padding: 6px 12px; border-radius: 999px; background: rgba(240, 179, 90, 0.16); border: 1px solid rgba(240, 179, 90, 0.6); color: #fcd9a0; font-family: var(--font-regular); font-size: 0.6875rem; letter-spacing: 0.06em; text-transform: uppercase; pointer-events: none; }
+.sys-note { margin-top: clamp(32px, 4vw, 56px); }

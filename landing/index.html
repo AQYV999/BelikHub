@@ -192,7 +192,7 @@
             </div>
             <div class="jr-panel" id="jr-meter" data-stage="meter" data-pillar="govern">
               <h3><span class="jr-no num">5</span> <span data-i18n="jr.meter.name">Household meter and fee</span></h3>
-              <p class="jr-text" data-i18n="jr.meter.happens">An officer photographs the household meter and enters the reading. The resident pays the monthly fee by QRIS or in cash.</p>
+              <p class="jr-text" data-i18n="jr.meter.happens">In the design, an officer photographs the household meter and enters the reading, and the resident pays the monthly fee by QRIS or in cash.</p>
               <p class="jr-text" data-i18n="jr.meter.records"><b>What BelikHub records.</b> The meter reading (one lower than last month is rejected), the payment and a digital receipt.</p>
               <p class="jr-status"><span class="ls-chip ls-chip--demo" data-i18n="chip.demo">Demonstrator</span> <span data-i18n="jr.meter.status">Payments are simulated and no real money moves. A real QRIS merchant account is not in place yet.</span></p>
             </div>
@@ -213,22 +213,8 @@
         </div>
       </div>
 
-        <div class="more more--light">
-          <details>
-            <summary data-i18n="sys.steps-h">The 8-step record behind every task</summary>
-            <ol class="steps8">
-              <li data-pillar="monitor"><span class="s8-no num">01</span><h3 data-i18n="innov.s1-h">Record the condition</h3><p data-i18n="innov.s1-p">An operator enters time, method, parameter, unit and photo. Manual entry comes first; sensors follow.</p></li>
-              <li data-pillar="monitor"><span class="s8-no num">02</span><h3 data-i18n="innov.s2-h">Validate</h3><p data-i18n="innov.s2-p">Units, ranges, duplicates, source and timestamp are checked before a record counts.</p></li>
-              <li data-pillar="monitor"><span class="s8-no num">03</span><h3 data-i18n="innov.s3-h">Triage</h3><p data-i18n="innov.s3-p">The record is compared with an agreed baseline. The result is a recommendation to inspect, not a diagnosis.</p></li>
-              <li data-pillar="govern"><span class="s8-no num">04</span><h3 data-i18n="innov.s4-h">Open a ticket</h3><p data-i18n="innov.s4-p">The problem gets an owner, a priority and a deadline.</p></li>
-              <li data-pillar="govern"><span class="s8-no num">05</span><h3 data-i18n="innov.s5-h">Approve the spend</h3><p data-i18n="innov.s5-p">Cost and funding source are tied to that ticket, not to a general pot.</p></li>
-              <li data-pillar="restore"><span class="s8-no num">06</span><h3 data-i18n="innov.s6-h">Do the work, attach evidence</h3><p data-i18n="innov.s6-p">Who, when, where and what kind of evidence is stored with the work.</p></li>
-              <li data-pillar="restore"><span class="s8-no num">07</span><h3 data-i18n="innov.s7-h">Verify</h3><p data-i18n="innov.s7-p">A reviewer checks the evidence or the site. The ticket closes only after approval.</p></li>
-              <li data-pillar="restore"><span class="s8-no num">08</span><h3 data-i18n="innov.s8-h">Report</h3><p data-i18n="innov.s8-p">A per-spring record of condition, action, cost, evidence and the limits of the data.</p></li>
-            </ol>
-            <p class="scene-note" data-i18n="sc.in.not">We do not claim to be the first, to raise spring discharge, or to have a field-proven sensor. <a href="#impact">What is proven →</a></p>
-          </details>
-        </div>
+        <p class="scene-note sys-note" data-i18n="sys.record">Behind every stage the same record applies: an owner, a cost and checkable evidence, from the first reading to the final report.</p>
+        <p class="scene-note" data-i18n="sc.in.not">We do not claim to be the first, to raise spring discharge, or to have a field-proven sensor. <a href="#impact">What is proven →</a></p>
       </div>
     </section>
 
@@ -239,7 +225,7 @@
       <div class="scene-head">
         <h2 class="display" id="springs-title" data-i18n="spr.title">Five springs, read as one.</h2>
         <p class="lead" data-i18n="spr.lead">Pick a spring on the slope. Height shows elevation, line speed shows discharge.</p>
-        <p class="data-note"><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span> <span data-i18n="spr.note">Schematic positions, sample values. A reading every 15 minutes is a design target.</span></p>
+        <p class="data-note"><span class="ls-chip ls-chip--sim" data-i18n="chip.sim">Sample data</span> <span data-i18n="spr.note">All five spring readings are sample data. A reading every 15 minutes is a design target, not a running service.</span></p>
       </div>
 
       <div class="spr">
@@ -271,6 +257,7 @@
             <g class="sm-pin" data-spring="wonokerto" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Wonokerto" transform="translate(690 340.2)"><circle class="sm-halo" r="23.6"/><circle class="sm-dot" r="13.6"/><circle class="sm-core" r="3"/><text class="sm-name" y="-27.6" text-anchor="middle">Tuk Wonokerto</text></g>
             <g class="sm-pin" data-spring="pandan" role="button" tabindex="0" aria-pressed="false" aria-label="Tuk Pandansari" transform="translate(820 435.2)"><circle class="sm-halo" r="22.2"/><circle class="sm-dot" r="12.2"/><circle class="sm-core" r="3"/><text class="sm-name" y="-26.2" text-anchor="middle">Tuk Pandansari</text></g>
           </svg>
+          <p class="spr-badge"><span data-i18n="spr.badge">Sample data · design target</span></p>
           <button type="button" class="spr-toggle ls-video-toggle" id="spr-flow-toggle" data-playing="true" aria-label="Pause the water-flow animation" data-i18n-attr="aria-label:gerak.pause-the-water-flow">
             <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="4.5" height="16" rx="1"/><rect x="14.5" y="4" width="4.5" height="16" rx="1"/></svg>
             <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
@@ -405,14 +392,14 @@
           <div class="rolepanel" role="tabpanel" id="rpanel-res" aria-labelledby="rtab-res">
           <div class="rp-copy">
             <h3 data-i18n="peran.residents-of-batang">Residents of Batang</h3>
-            <p class="rp-line" data-i18n="sc.role.res">Pay by QRIS, get a receipt, report a leak with a photo.</p>
-            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span><button type="button" class="tip" aria-label="A QRIS code stays valid for 15 minutes. The receipt shows the 70/30 split and can be shared on WhatsApp." data-tip="A QRIS code stays valid for 15 minutes. The receipt shows the 70/30 split and can be shared on WhatsApp." data-i18n-attr="aria-label:plat.tip.res;data-tip:plat.tip.res">i</button></p>
+            <p class="rp-line" data-i18n="sc.role.res">Pay by QRIS and get a receipt (both simulated in the prototype). Report a leak with a photo.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span><button type="button" class="tip" aria-label="Designed: a QRIS code valid for 15 minutes, and a receipt shared on WhatsApp. In the prototype both are simulated. There is no real QRIS merchant account and no WhatsApp link yet." data-tip="Designed: a QRIS code valid for 15 minutes, and a receipt shared on WhatsApp. In the prototype both are simulated. There is no real QRIS merchant account and no WhatsApp link yet." data-i18n-attr="aria-label:plat.tip.res;data-tip:plat.tip.res">i</button></p>
             <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
           </div>
           <div class="rp-screens">
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-home.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.w-home">Home and customer card</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-pay.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.w-pay">Pay the fee by QRIS</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-receipt.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.w-receipt">Digital receipt with the 70/30 split</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-home.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.w-home">Home and customer card</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-pay.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge rp-badge--pay" data-i18n="plat.demo-pay">Demo · not a real payment</span></a><figcaption data-i18n="sc3.cap.w-pay">Pay the fee by QRIS</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/w-receipt.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge rp-badge--pay" data-i18n="plat.demo-pay">Demo · not a real payment</span></a><figcaption data-i18n="sc3.cap.w-receipt">Digital receipt with the 70/30 split</figcaption></figure>
           </div>
         </div>
         <div class="rolepanel" role="tabpanel" id="rpanel-bum" aria-labelledby="rtab-bum" hidden>
@@ -423,35 +410,35 @@
             <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
           </div>
           <div class="rp-screens">
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-dash.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.b-dash">Collection by neighbourhood</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-meter.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.b-meter">Record a meter reading</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-cash.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.b-cash">Record a cash payment</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-dash.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.b-dash">Collection by neighbourhood</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-meter.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.b-meter">Record a meter reading</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/b-cash.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge rp-badge--pay" data-i18n="plat.demo-pay">Demo · not a real payment</span></a><figcaption data-i18n="sc3.cap.b-cash">Record a cash payment</figcaption></figure>
           </div>
         </div>
         <div class="rolepanel" role="tabpanel" id="rpanel-vol" aria-labelledby="rtab-vol" hidden>
           <div class="rp-copy">
             <h3 data-i18n="peran.conservation-volunteers">Conservation volunteers</h3>
-            <p class="rp-line" data-i18n="sc.role.vol">Patrol the forest inside a geofence and report incidents.</p>
-            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span><button type="button" class="tip" aria-label="Start patrol is designed to unlock only inside the protected-forest geofence, and photos are designed to queue offline." data-tip="Start patrol is designed to unlock only inside the protected-forest geofence, and photos are designed to queue offline." data-i18n-attr="aria-label:plat.tip.vol;data-tip:plat.tip.vol">i</button></p>
+            <p class="rp-line" data-i18n="sc.role.vol">Designed to patrol the forest inside a geofence and report incidents. The prototype simulates both.</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.6-digit-code-over">6-digit code over WhatsApp</span><button type="button" class="tip" aria-label="Designed, not built yet: Start patrol unlocks only inside the protected-forest geofence, and photos queue offline and send when the signal returns. Neither is field-tested." data-tip="Designed, not built yet: Start patrol unlocks only inside the protected-forest geofence, and photos queue offline and send when the signal returns. Neither is field-tested." data-i18n-attr="aria-label:plat.tip.vol;data-tip:plat.tip.vol">i</button></p>
             <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
           </div>
           <div class="rp-screens">
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-map.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.r-map">Geofenced patrol map</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-incident.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.r-incident">Report an incident</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-plant.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.r-plant">Seedling planting log</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-map.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.r-map">Geofenced patrol map</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-incident.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.r-incident">Report an incident</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/r-plant.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.r-plant">Seedling planting log</figcaption></figure>
           </div>
         </div>
         <div class="rolepanel" role="tabpanel" id="rpanel-don" aria-labelledby="rtab-don" hidden>
           <div class="rp-copy">
             <h3 data-i18n="peran.green-donors">Green donors</h3>
-            <p class="rp-line" data-i18n="sc.role.don">Adopt a seedling and receive a digital certificate.</p>
-            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.one-time-sign-in">One-time sign-in link by email</span><button type="button" class="tip" aria-label="The sign-in link is valid for 10 minutes. One seedling is a working price of Rp 25,000." data-tip="The sign-in link is valid for 10 minutes. One seedling is a working price of Rp 25,000." data-i18n-attr="aria-label:plat.tip.don;data-tip:plat.tip.don">i</button></p>
+            <p class="rp-line" data-i18n="sc.role.don">Adopt a seedling and receive a digital certificate (simulated, no real payment).</p>
+            <p class="rp-signin"><span class="rp-k" data-i18n="plat.signin">Sign-in</span><span data-i18n="akses.one-time-sign-in">One-time sign-in link by email</span><button type="button" class="tip" aria-label="Designed: a sign-in link valid for 10 minutes and a certificate issued after payment. In the prototype both are simulated and no payment is taken. One seedling is a working price of Rp 25,000." data-tip="Designed: a sign-in link valid for 10 minutes and a certificate issued after payment. In the prototype both are simulated and no payment is taken. One seedling is a working price of Rp 25,000." data-i18n-attr="aria-label:plat.tip.don;data-tip:plat.tip.don">i</button></p>
             <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
           </div>
           <div class="rp-screens">
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-explore.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.d-explore">Choose seedlings</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-checkout.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.d-checkout">Pay and get a certificate</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-impact.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.d-impact">Impact timeline</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-explore.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.d-explore">Choose seedlings</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-checkout.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge rp-badge--pay" data-i18n="plat.demo-pay">Demo · not a real payment</span></a><figcaption data-i18n="sc3.cap.d-checkout">Pay and get a certificate</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/d-impact.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.d-impact">Impact timeline</figcaption></figure>
           </div>
         </div>
         <div class="rolepanel" role="tabpanel" id="rpanel-pdam" aria-labelledby="rtab-pdam" hidden>
@@ -462,12 +449,12 @@
             <a class="rp-open" href="/app" data-i18n="plat.open">Open the app →</a>
           </div>
           <div class="rp-screens">
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/p-agg.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.p-agg">Discharge and turbidity overview</figcaption></figure>
-            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/p-queue.webp" alt="" width="390" height="844" loading="lazy" decoding="async"></a><figcaption data-i18n="sc3.cap.p-queue">Validation queue</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/p-agg.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.p-agg">Discharge and turbidity overview</figcaption></figure>
+            <figure class="rp-shot"><a class="rp-frame" href="/app" tabindex="-1" aria-hidden="true"><img src="/images/app/p-queue.webp" alt="" width="390" height="844" loading="lazy" decoding="async"><span class="rp-badge" data-i18n="plat.demo-data">Demo · sample data</span></a><figcaption data-i18n="sc3.cap.p-queue">Validation queue</figcaption></figure>
           </div>
         </div>
         </div>
-        <p class="data-note plat-note"><span class="ls-chip ls-chip--sim" data-i18n="plat.chip">Prototype screens</span> <span data-i18n="plat.note">Real screens of the prototype, in Indonesian only. Sensor, payment and report states are simulated.</span></p>
+        <p class="data-note plat-note"><span class="ls-chip ls-chip--sim" data-i18n="plat.chip">Prototype screens</span> <span data-i18n="plat.note">Real screens of the prototype, in Indonesian only. Sign-in codes, payments, WhatsApp sharing and offline sync are simulated or still designs.</span></p>
       </div>
     </section>
 
@@ -673,19 +660,19 @@
             <div class="ls-faq">
               <details>
           <summary data-i18n="tanya.how-much-does-a">How much does a resident pay?</summary>
-          <p data-i18n="tanya.rp-15-000-per">Rp&nbsp;15,000 per household connection each month. Of that, Rp&nbsp;10,500 goes to network and BUMDes pipe operations, and Rp&nbsp;4,500 to the upland conservation fund.</p>
+          <p data-i18n="tanya.rp-15-000-per">Rp&nbsp;15,000 per household connection each month, as a working parameter that is not confirmed yet. Of that, Rp&nbsp;10,500 goes to network and BUMDes pipe operations, and Rp&nbsp;4,500 to the upland conservation fund.</p>
         </details>
         <details>
           <summary data-i18n="tanya.what-if-i-don">What if I don't use QRIS?</summary>
-          <p data-i18n="tanya.the-fee-can-be">The fee can be paid in cash to a BUMDes officer. The officer records the payment in the app and a digital receipt reaches the resident on WhatsApp.</p>
+          <p data-i18n="tanya.the-fee-can-be">In the design, the fee can be paid in cash to a BUMDes officer, who records it in the app, and a digital receipt is sent to the resident on WhatsApp. The prototype only simulates the receipt and the WhatsApp step.</p>
         </details>
         <details>
           <summary data-i18n="tanya.what-happens-if-the">What happens if the signal drops while reporting?</summary>
-          <p data-i18n="tanya.the-photo-is-kept">The photo is kept on the phone and sent automatically when the signal returns.</p>
+          <p data-i18n="tanya.the-photo-is-kept">That is how it is designed to work: the photo stays on the phone and is sent when the signal returns. Offline sync is not built or field-tested yet.</p>
         </details>
         <details>
           <summary data-i18n="tanya.what-is-one-seedling">What is one seedling worth, and when is the certificate issued?</summary>
-          <p data-i18n="tanya.one-banyan-or-palm">One banyan or palm seedling is priced at Rp&nbsp;25,000 (a working price), planting and periodic monitoring included. The digital certificate is issued as soon as the QRIS payment is received.</p>
+          <p data-i18n="tanya.one-banyan-or-palm">One banyan or palm seedling has a working price of Rp&nbsp;25,000, planting and periodic monitoring included. In the design, the digital certificate is issued once the QRIS payment is received. In the prototype this is simulated and no real payment is taken.</p>
         </details>
         <details>
           <summary data-i18n="tanya.how-would-a-donor">How would a donor know the seedling is growing?</summary>
